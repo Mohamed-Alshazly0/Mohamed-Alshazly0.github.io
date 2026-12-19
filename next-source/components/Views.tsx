@@ -77,11 +77,11 @@ export function avatarH(name: string, cls?: string, on?: boolean, img?: string, 
   const ini = (Array.from(n.split(/\s+/).map((w) => Array.from(w)[0] || '').join('')).slice(0, 2).join('') || '?').toUpperCase();
   const h = (function (s: string) { let x = 0; for (const ch of s) x = (x * 31 + ch.charCodeAt(0)) % 360; return x; })(n);
   const hasM = !!(avm && AMC2[avm]);
-  const inner = hasM ? avmHTML(AMC2[avm]) : (img ? (isVidU(img) ? avmHTML(img) : '<img class="avi" src="' + img + '" alt="">') : ini);
+  const inner = hasM ? avmHTML(AMC2[avm]) : (img ? (isVidU(img) ? avmHTML(img) : '<img class="avi" src="' + esc(img) + '" alt="">') : ini);
   return '<span class="av ' + (cls || '') + '"' + (avm ? ' data-avm="' + avm + '"' : '') + ' style="background:linear-gradient(135deg,hsl(' + h + ' 70% 55%),hsl(' + ((h + 45) % 360) + ' 70% 42%))"><span class="avw">' + inner + '</span>' + (on === undefined ? '' : '<span class="on' + (on ? '' : ' off') + '"></span>') + '</span>';
 }
 function isVidU(u: any) { const s = String(u || ''); return /^data:video\//.test(s) || (/^https?:/i.test(s) && /\.(mp4|webm)(\?|$)/i.test(s)); }
-function avmHTML(url: string) { return isVidU(url) ? '<video class="avi" src="' + url + '" autoplay muted loop playsinline></video>' : '<img class="avi" src="' + url + '" alt="">'; }
+function avmHTML(url: string) { const u = esc(url); return isVidU(url) ? '<video class="avi" src="' + u + '" autoplay muted loop playsinline></video>' : '<img class="avi" src="' + u + '" alt="">'; }
 function loadAvm(uid: string) {
   if (!uid || uid in AMC2) return;
   AMC2[uid] = '';
@@ -463,10 +463,14 @@ ACT.msgsend = async () => {
   let l = 0; try { l = +localStorage.getItem('rhq_msgts') || 0; } catch (e) {}
   if (Date.now() - l < 60000) { toast('<div>' + tr('Wait a minute before sending another message', 'استنى دقيقة قبل ما تبعت رسالة تانية') + '</div>', 3000); return; }
   const mid = 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-  const mo: any = { t: v.slice(0, 600), ts: Date.now() };
+  const now = Date.now();
+  const mo: any = { t: v.slice(0, 600), ts: now };
   mo.u = S.uid; mo.n = S.name || ''; mo.y = S.year || '';
   try {
-    await DB.put('/msgs/' + mid, mo);
+    // One atomic update: the message and the sender's last-sent stamp. The database
+    // rules require 60s between two messages from the same account, so the limit no
+    // longer lives only in this browser.
+    await DB.patch('', { ['msgs/' + mid]: mo, ['msgLast/' + S.uid]: now });
     try { localStorage.setItem('rhq_msgts', String(Date.now())); } catch (e) {}
     if (x) x.value = '';
     toast('<div>' + tr('Sent to the admins', 'وصلت للمشرفين') + '</div>', 3000);
@@ -1097,7 +1101,7 @@ function admTabs(ADM: any) { const Ts = [['overview', 'Overview', 'نظرة عا
 function admInboxH(A: any) {
   const list = Object.keys(A.msgs || {}).map((k) => Object.assign({ id: k }, (A.msgs || {})[k])).sort((a: any, b: any) => (b.ts || 0) - (a.ts || 0));
   if (!list.length) return '<div class="card empty mt2"><p>' + tr('No messages yet', 'مفيش رسائل لسه') + '</p></div>';
-  return '<div class="mt2">' + list.map((m: any) => '<div class="card mt" style="' + (m.r ? '' : 'border-inline-start:3px solid var(--primary);') + '"><div class="row sb" style="gap:8px;flex-wrap:wrap"><div><b>' + (m.u ? esc(m.n || '?') + (m.y ? ' <small>· ' + esc(admYName(m.y)) + '</small>' : '') : '<span class="tag">' + tr('Anonymous', 'مجهول') + '</span>') + '</b> <small class="sub">' + new Date(m.ts || 0).toLocaleString() + '</small></div>' + (m.r ? '' : '<span class="tag">' + tr('New', 'جديدة') + '</span>') + '</div><p style="white-space:pre-wrap;margin:10px 0">' + esc(String(m.t || '')) + '</p><div class="row" style="gap:8px;flex-wrap:wrap">' + (m.r ? '' : '<button class="btn sm" data-act="msgrd" data-id="' + m.id + '">' + tr('Mark read', 'تمت القراءة') + '</button>') + (m.u ? '<button class="btn sm" data-act="admnote" data-u="' + esc(m.u) + '">' + tr('Reply by notification', 'رد بإشعار') + '</button>' : '') + '<button class="btn sm danger" data-act="msgdel" data-id="' + m.id + '">' + tr('Delete', 'حذف') + '</button></div></div>').join('') + '</div>';
+  return '<div class="mt2">' + list.map((m: any) => '<div class="card mt" style="' + (m.r ? '' : 'border-inline-start:3px solid var(--primary);') + '"><div class="row sb" style="gap:8px;flex-wrap:wrap"><div><b>' + (m.u ? esc(((A.players || {})[m.u] || {}).name || m.n || '?') + (m.y ? ' <small>· ' + esc(admYName(m.y)) + '</small>' : '') : '<span class="tag">' + tr('Anonymous', 'مجهول') + '</span>') + '</b> <small class="sub">' + new Date(m.ts || 0).toLocaleString() + '</small></div>' + (m.r ? '' : '<span class="tag">' + tr('New', 'جديدة') + '</span>') + '</div><p style="white-space:pre-wrap;margin:10px 0">' + esc(String(m.t || '')) + '</p><div class="row" style="gap:8px;flex-wrap:wrap">' + (m.r ? '' : '<button class="btn sm" data-act="msgrd" data-id="' + m.id + '">' + tr('Mark read', 'تمت القراءة') + '</button>') + (m.u ? '<button class="btn sm" data-act="admnote" data-u="' + esc(m.u) + '">' + tr('Reply by notification', 'رد بإشعار') + '</button>' : '') + '<button class="btn sm danger" data-act="msgdel" data-id="' + m.id + '">' + tr('Delete', 'حذف') + '</button></div></div>').join('') + '</div>';
 }
 function admYearSeg(cur: string, act: string, all?: boolean) { return '<div class="seg" style="overflow:auto;max-width:100%">' + (all ? '<button class="' + (cur === 'all' ? 'on' : '') + '" data-act="' + act + '" data-v="all">' + tr('All', 'الكل') + '</button>' : '') + YEARS.map((y) => '<button class="' + (cur === y.k ? 'on' : '') + '" data-act="' + act + '" data-v="' + y.k + '">' + esc(tr(y.en, y.ar)) + '</button>').join('') + '</div>'; }
 function admOverview(ADM: any) {
