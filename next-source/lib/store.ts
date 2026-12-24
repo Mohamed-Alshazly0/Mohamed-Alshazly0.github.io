@@ -3,7 +3,7 @@
 'use client';
 import { getAuthInstance } from './fbauth';
 
-export const DEFAULT_DB = 'https://qabank-6f97a-default-rtdb.firebaseio.com';
+export const DEFAULT_DB = 'https://rafiq-mohamed-default-rtdb.firebaseio.com';
 const K2 = 'rhqb_v2', K1 = 'rhqb_v1';
 
 export const defState = (): any => ({
