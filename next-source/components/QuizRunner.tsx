@@ -58,23 +58,12 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
   function initCur() {
     const g = G.current!;
     const q = g.queue[g.i];
-    g.cur = { q, hint: 0, hcost: 0, done: false, sel: null, xs: {}, wb: false, grp: null, hints: [] };
+    // Flashcard mode for written-answer types (d/c/s): no word-bank grouping,
+    // each question stands alone — show the question, reveal the model answer,
+    // then self-grade with صح / خطأ.
+    g.cur = { q, hint: 0, hcost: 0, done: false, sel: null, xs: {}, wb: false, grp: null, hints: [], fc: false };
     setTaVal('');
-    if (q.t === 'c') {
-      const sg = segs(q);
-      if (sg) {
-        const mem = [{ q, idx: g.i, sg }];
-        for (let j = g.i + 1; j < g.queue.length && mem.length < 4; j++) {
-          const x = g.queue[j];
-          if (x.t !== 'c' || mem.some((m) => m.q.id === x.id)) continue;
-          const s2 = segs(x); if (!s2) continue;
-          const pos = g.i + mem.length;
-          if (j !== pos) { g.queue.splice(pos, 0, g.queue.splice(j, 1)[0]); g.st.splice(pos, 0, g.st.splice(j, 1)[0]); }
-          mem.push({ q: g.queue[pos], idx: pos, sg: s2 });
-        }
-        g.cur.grp = mem;
-      }
-    }
+    if (q.t === 'd' || q.t === 'c' || q.t === 's') return;
     buildWB();
   }
 
@@ -181,6 +170,25 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
     if (g.retried[q.id]) earned = Math.floor(earned / 2);
     finalizeQ(q, r, ok, earned, false);
     c.done = true; c.r = r; c.ok = ok; c.earned = earned; c.shown = false;
+    if (exam) { setTimeout(() => { g.pendingToast && g.pendingToast(); next(); }, 350); rerender(); return; }
+    if (g.pendingToast) { const f = g.pendingToast; g.pendingToast = null; setTimeout(f, 500); }
+    rerender();
+  }
+
+  /* Flashcard self-grade (written-answer types d/c/s only): after the model
+     answer is revealed the user marks their own answer صح or خطأ. Counts
+     exactly like a correct/incorrect MCQ answer: full base points or 0. */
+  function fcGrade(ok: boolean) {
+    stopMic();
+    const g = G.current!; const c = g.cur; const q = c.q;
+    if (c.done || !c.fc) return;
+    const exam = g.mode === 'exam';
+    const base = meta.TYPES[q.t].pts;
+    let earned = ok ? base : 0;
+    if (earned > 0) earned = Math.max(0, earned - c.hcost);
+    if (g.retried[q.id]) earned = Math.floor(earned / 2);
+    finalizeQ(q, { ratio: ok ? 1 : 0, yours: '(self-graded)' }, ok, earned, false);
+    c.done = true; c.r = { ratio: ok ? 1 : 0, g: null }; c.ok = ok; c.earned = earned; c.shown = false;
     if (exam) { setTimeout(() => { g.pendingToast && g.pendingToast(); next(); }, 350); rerender(); return; }
     if (g.pendingToast) { const f = g.pendingToast; g.pendingToast = null; setTimeout(f, 500); }
     rerender();
@@ -319,6 +327,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
   const t = meta.TYPES[q.t];
   const tp = meta.TOPICS[q.tp];
   const exam = g.mode === 'exam';
+  const isFC = q.t === 'd' || q.t === 'c' || q.t === 's'; // flashcard mode: show question, reveal answer, self-grade
   const saved = RF.isSaved(RF.qid(q));
   const dirOf = (s: any) => (AR(s) ? 'rtl' : 'ltr');
 
@@ -402,6 +411,24 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
         )}
 
         <div id="body">
+          {isFC && !c.done && (
+            <div className="wb">
+              {!c.fc ? (
+                <button className="btn big block" onClick={() => { c.fc = true; rerender(); }}>👁 إظهار الإجابة · Show the answer</button>
+              ) : (
+                <>
+                  <div className="model"><div className="lbl">Model answer · الإجابة النموذجية</div>
+                    <p dir="auto">{q.a}</p>{q.aa ? <p className="ar">{q.aa}</p> : null}
+                  </div>
+                  <div className="wnote ar" style={{ marginTop: 12 }}>إجابتك (في دماغك أو على ورقة) كانت صح ولا غلط؟</div>
+                  <div className="row wrap" style={{ gap: 8, marginTop: 8 }}>
+                    <button className="btn big" style={{ flex: 1 }} onClick={() => fcGrade(true)}>✓ صح</button>
+                    <button className="btn big" style={{ flex: 1 }} onClick={() => fcGrade(false)}>✗ خطأ</button>
+                  </div>
+                </>
+              )}
+            </div>
+          )}
           {(q.t === 'd' || q.t === 'c' || q.t === 's') && !wbGrp && wbSeq && (
             <div className="wb">
               <div className="wnote ar">{ARQ(q) ? 'اختار الكلمات بالترتيب لتكوين الإجابة الصحيحة' : 'Tap the words in order to build the correct answer · اختار الكلمات بالترتيب'}</div>
@@ -560,13 +587,13 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
         <div className="acts" id="acts">
           {!c.done && (
             <>
-              {!exam && (
+              {!exam && !isFC && (
                 <>
                   <button className="btn ghost" onClick={hint}>{ic('bulb', 'sm')} Hint · تلميح</button>
                   <button className="btn ghost" onClick={showAns}>{ic('eye', 'sm')} Show · الإجابة</button>
                 </>
               )}
-              {!g.cur.wb && (
+              {!g.cur.wb && !isFC && (
                 <button className="btn big" id="chk"
                   disabled={(q.t === 'm' && c.sel === null) || (q.t === 't' && c.sel === null) || (q.t === 'x' && Object.keys(c.xs).length < (q as any).rows.length)}
                   onClick={check}>{exam ? 'Next · التالي' : 'Check · تحقق'}</button>

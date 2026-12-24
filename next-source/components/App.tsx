@@ -36,7 +36,7 @@ const TITLE_X: Record<string, [string, string]> = {
   contact: ['Message the admins', 'راسل الإدارة'],
   pview: ['Profile', 'الملف الشخصي'], arena: ['Friends Arena', 'ساحة الأصدقاء'],
   results: ['Session History', 'سجل النتائج'],
-  saved: ['Saved', 'المحفوظات'], progress: ['My Progress', 'تقدمي'],
+  saved: ['Saved', 'المحفوظات'], progress: ['My Progress', 'تقدمي'], repeated: ['Most repeated questions', 'الأسئلة الأكثر تكراراً'],
   plan: ['My Plan', 'خطتي'],
 };
 
@@ -47,7 +47,7 @@ export const VIEW_PATH: Record<string, string> = {
   dashboard: '', bebo: 'bebo', study: 'study', subjects: 'subjects', flash: 'flashcards',
   arena: 'arena', board: 'leaderboard', progress: 'progress', plan: 'plan', results: 'results',
   saved: 'saved', profile: 'profile', admin: 'admin', settings: 'settings', daily: 'daily', podcast: 'podcast',
-  badges: 'badges', stats: 'stats', contact: 'message-admin', review: 'review', srs: 'progress',
+  badges: 'badges', stats: 'stats', contact: 'message-admin', review: 'review', srs: 'progress', repeated: 'repeated',
 };
 const PATH_VIEW: Record<string, string> = {};
 Object.keys(VIEW_PATH).forEach((k) => { if (VIEW_PATH[k]) PATH_VIEW[VIEW_PATH[k]] = k; });

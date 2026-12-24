@@ -7,7 +7,7 @@ import { S, save, toast, tr, esc, L, nfmt, lvlOf, dkey, weekKey, fmt, ago, maste
 import { findQuestionById } from '@/lib/data';
 import type { Q, Meta } from '@/lib/data';
 import { loadAllQuestionsP } from '@/lib/datax';
-import { YEARS, curYear, yearLocked, setYear, cfg, saveCfg, initCfg } from '@/lib/cfg';
+import { YEARS, curYear, yearLocked, setYear, cfg, saveCfg, initCfg, chsTopics, syncTopicsFromChs } from '@/lib/cfg';
 import { RF, doSearch } from '@/lib/features';
 import { R2 } from '@/lib/r2';
 import { buildProfile, profileLocal, pushProfile, pushImages, makeThumb, fmtDur } from '@/lib/profile';
@@ -47,11 +47,20 @@ function applyTheme() {
 function subjectsForL(y?: string) { return Object.keys(SUBJECTS()).filter((s) => SUBJECTS()[s].yr === (y || curYear())); }
 function subChaptersL(s: string) { return Object.keys(CHAPTERS()).filter((n) => CHAPTERS()[n].sub === s); }
 function chTopics() { const c = CHAPTERS()[S.ch] || CHAPTERS()[1]; if (!c || !subjectsForL().includes(c.sub)) return []; return c.topics.filter((k) => ALL.some((q) => q.tp === k)); }
+/* Topics of all chapters currently selected for a multi-chapter quiz. */
+function selTopics() { return chsTopics(METAR!).filter((k) => ALL.some((q) => q.tp === k)); }
 function chPool() { const t = chTopics(); return ALL.filter((q) => t.includes(q.tp)); }
 function chCount(n: string) { return ALL.filter((q) => CHAPTERS()[n].topics.includes(q.tp)).length; }
 function topicMastery(tp: string) { const l = ALL.filter((q) => q.tp === tp); return l.length ? Math.round((100 * l.filter((q) => mastered(q.id)).length) / l.length) : 0; }
 function topicAcc(tp: string): number | null { let c = 0, w = 0; ALL.forEach((q) => { if (q.tp === tp && S.q[q.id]) { c += S.q[q.id].c; w += S.q[q.id].w; } }); return c + w ? Math.round((100 * c) / (c + w)) : null; }
 function mistakes() { return ALL.filter((q) => S.q[q.id] && S.q[q.id].ok === false); }
+/* Most-repeated questions of a subject, sorted by repeat count (rp) descending.
+   Questions without rp data (rp absent or 0) are excluded — never invented. */
+function subRepeated(sub: string) {
+  const tps = new Set<string>();
+  subChaptersL(sub).forEach((n) => CHAPTERS()[n].topics.forEach((t) => tps.add(t)));
+  return ALL.filter((q) => tps.has(q.tp) && (q.rp || 0) > 0).sort((a, b) => (b.rp || 0) - (a.rp || 0));
+}
 function poolNow() { return ALL.filter((q) => cfg.topics.has(q.tp) && cfg.types.has(q.t)); }
 function chLabel(n: string) { const same = subChaptersL(CHAPTERS()[n].sub); const i = same.indexOf(String(n)) + 1; const en = CHAPTERS()[n].en.replace(/Chapter \d+/, 'Chapter ' + i), ar = CHAPTERS()[n].ar.replace(/الشابتر \d+/, 'الشابتر ' + i); return (L() === 'ar' ? ar + ' — ' + en : en + ' — ' + ar) + ' (' + chCount(n) + ')'; }
 function chLabelAr(n: string) { const same = subChaptersL(CHAPTERS()[n].sub); const i = same.indexOf(String(n)) + 1; return CHAPTERS()[n].ar.replace(/الشابتر \d+/, 'الشابتر ' + i) + ' (' + chCount(n) + ')'; }
@@ -205,13 +214,13 @@ function HtmlShell({ ctx, html, bind, bump }: { ctx: any; html: string; bind?: (
       const t = e.target as HTMLElement;
       if (t.hasAttribute('data-subsel')) {
         S.sub = (t as HTMLSelectElement).value; S.ch = +subChaptersL(S.sub)[0];
-        cfg.topics = new Set(chTopics()); saveCfg(); save();
+        cfg.chs = new Set([String(S.ch)]); syncTopicsFromChs(METAR!); saveCfg(); save();
         const cs = document.getElementById('chsel') as HTMLSelectElement | null;
         if (cs) cs.innerHTML = subChaptersL(S.sub).map((n) => '<option value="' + n + '"' + (+S.ch === +n ? ' selected' : '') + '>' + esc(chLabel(n)) + '</option>').join('');
         bump();
       } else if (t.hasAttribute('data-chsel')) {
         S.ch = +(t as HTMLSelectElement).value;
-        cfg.topics = new Set(chTopics()); saveCfg(); save(); bump();
+        cfg.chs = new Set([String(S.ch)]); syncTopicsFromChs(METAR!); saveCfg(); save(); bump();
       }
     };
     root.addEventListener('change', h);
@@ -417,12 +426,18 @@ function profileView(P: any, I: any, opts: any) {
 
 /* ================= ACT map ================= */
 const ACT: Record<string, (el: HTMLElement, ctx: any, bump: () => void) => any> = {};
-ACT.subj = (el, ctx) => { cfg.topics = new Set([el.dataset.k!]); cfg.types = new Set(Object.keys(TYPES())); saveCfg(); ctx.go('study'); };
+ACT.subj = (el, ctx) => { const k = el.dataset.k!; cfg.topics = new Set([k]); const ch = Object.keys(CHAPTERS()).find((n) => CHAPTERS()[n].topics.includes(k)); if (ch) cfg.chs = new Set([ch]); cfg.types = new Set(Object.keys(TYPES())); saveCfg(); ctx.go('study'); };
 ACT.tp = (el, ctx, bump) => { const k = el.dataset.k!; cfg.topics.has(k) ? cfg.topics.delete(k) : cfg.topics.add(k); saveCfg(); bump(); };
+/* Multi-chapter quiz: toggle one chapter in the selection (at least one stays). */
+ACT.ch = (el, ctx, bump) => { const k = el.dataset.k!; if (cfg.chs.has(k)) { if (cfg.chs.size > 1) cfg.chs.delete(k); } else cfg.chs.add(k); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
+/* Whole subject: select every chapter of the current subject. */
+ACT.chall = (el, ctx, bump) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; cfg.chs = new Set(subChaptersL(s)); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
 ACT.ty = (el, ctx, bump) => { const k = el.dataset.k!; cfg.types.has(k) ? cfg.types.delete(k) : cfg.types.add(k); saveCfg(); bump(); };
 ACT.md = (el, ctx, bump) => { cfg.mode = el.dataset.k!; saveCfg(); bump(); };
 ACT.go = () => { const p = poolNow(); saveCfg(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
 ACT.qmis = () => { const m = mistakes(); if (!m.length) { toast('<div>مفيش أخطاء محفوظة 🎉</div>', 2500); return; } startSession(m, 'review', Math.min(20, m.length)); };
+/* Start a session from the subject's most-repeated questions (top 20). */
+ACT.rpgo = (el, ctx) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; const list = subRepeated(s); if (!list.length) { toast('<div>لسه مفيش بيانات تكرار للمادة دي.</div>', 2500); return; } startSession(list.slice(0, 20), 'review', Math.min(20, list.length)); };
 ACT.qexam = () => { cfg.mode = 'exam'; startSession(chPool(), 'exam', 20); };
 ACT.rmis = () => { const m = LAST && LAST.bad.length ? LAST.bad : mistakes(); if (!m.length) { toast('<div>مفيش أخطاء 🎉</div>', 2500); return; } startSession(m, 'review', m.length); };
 ACT.rretry = () => { const p = poolNow(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
@@ -697,13 +712,15 @@ function Study({ ctx, arg }: { ctx: any; arg?: any }) {
   useEffect(()=>{if(all&&arg?.q&&BYID[arg.q])startSession([BYID[arg.q]],'review',1);},[all,arg?.q]);
   if (sess) return sess;
   if (!all) return <Skel />;
-  const tk = chTopics(), yk = Object.keys(TYPES());
+  const tk = selTopics(), yk = Object.keys(TYPES());
   const pool = poolNow(); const nn = Math.min(n, pool.length || 1);
-  const html = '<div class="fade"><h1>Study & Practice</h1><div class="sub">Configure your session<span class="ar ar-opt"> · جهّز جلسة المذاكرة</span></div>' + chSelect() + '<div class="grid g21 mt2"><div class="card"><h3>Subjects · المواضيع</h3><div class="grid g2 mt tpv tpv4">' + tk.map((k) => '<button class="check' + (cfg.topics.has(k) ? ' on' : '') + '" data-act="tp" data-k="' + k + '"><i>' + icH('check') + '</i><span>' + T(k).ic + ' ' + T(k).en + '<small class="ar ar-opt" style="display:block;color:var(--muted)">' + T(k).ar + '</small></span></button>').join('') + '</div>' +
+  const subs = subjectsForL(); const eff = subs.includes(S.sub) ? S.sub : subs[0]; const subChs = eff ? subChaptersL(eff) : [];
+  const html = '<div class="fade"><h1>Study & Practice</h1><div class="sub">Configure your session<span class="ar ar-opt"> · جهّز جلسة المذاكرة</span></div>' + chSelect() + '<div class="grid g21 mt2"><div class="card"><h3>📚 Chapters · الشباتر</h3><div class="sub">اختار شابتر أو أكتر، أو المادة كلها — الجلسة هتشمل كل الشباتر اللي اخترتها.</div><div class="row wrap mt"><button class="chip' + (subChs.length && cfg.chs.size === subChs.length ? ' on' : '') + '" data-act="chall">📖 المادة كلها · Whole subject (' + subChs.length + ')</button></div><div class="grid g2 mt tpv tpv4">' + subChs.map((cn) => '<button class="check' + (cfg.chs.has(cn) ? ' on' : '') + '" data-act="ch" data-k="' + cn + '"><i>' + icH('check') + '</i><span>' + esc(chLabelAr(cn)) + '</span></button>').join('') + '</div>' +
+    '<h3 style="margin-top:18px">Subjects · المواضيع</h3><div class="grid g2 mt tpv tpv4">' + tk.map((k) => '<button class="check' + (cfg.topics.has(k) ? ' on' : '') + '" data-act="tp" data-k="' + k + '"><i>' + icH('check') + '</i><span>' + T(k).ic + ' ' + T(k).en + '<small class="ar ar-opt" style="display:block;color:var(--muted)">' + T(k).ar + '</small></span></button>').join('') + '</div>' +
     '<h3 style="margin-top:18px">Question types · نوع الأسئلة</h3><div class="row wrap mt">' + yk.map((k) => '<button class="chip' + (cfg.types.has(k) ? ' on' : '') + '" data-act="ty" data-k="' + k + '">' + (TYPES() as any)[k].en + '</button>').join('') + '</div>' +
     '<h3 style="margin-top:18px">Number of questions · <span id="nv">' + nn + '</span></h3><input type="range" id="nr" min="5" max="' + Math.max(5, Math.min(60, pool.length)) + '" value="' + nn + '" style="margin-top:10px"></div>' +
     '<div class="card"><h3>Mode · الوضع</h3><div class="seg mt"><button class="' + (cfg.mode === 'review' ? 'on' : '') + '" data-act="md" data-k="review">Review</button><button class="' + (cfg.mode === 'exam' ? 'on' : '') + '" data-act="md" data-k="exam">Exam</button></div><div class="note mt">' + (cfg.mode === 'review' ? 'Review: hints, show answer, instant feedback, mistakes repeat. · مراجعة: تلميحات وتصحيح فوري.' : 'Exam: timed, no hints, results at the end. · امتحان: بوقت ومن غير تلميحات.') + '</div>' +
-    '<div class="li" style="margin-top:14px"><div class="t"><b>Session summary</b><span>' + pool.length + ' questions available</span></div></div><div class="li"><div class="t"><b>' + nn + ' questions</b><span>≈ ' + Math.round((pool.slice(0, nn).reduce((a, q) => a + (TYPES() as any)[q.t].sec, 0) / 60) * 0.6) + ' min</span></div></div><button class="btn big block mt2" data-act="go"' + (pool.length ? '' : ' disabled') + '>' + icH('play', 'sm') + ' Start Session</button></div></div></div>';
+    '<div class="li" style="margin-top:14px"><div class="t"><b>Session summary</b><span>' + pool.length + ' questions available</span></div></div><div class="li"><div class="t"><b>' + nn + ' questions</b><span>≈ ' + Math.round((pool.slice(0, nn).reduce((a, q) => a + (TYPES() as any)[q.t].sec, 0) / 60) * 0.6) + ' min</span></div></div><button class="btn big block mt2" data-act="go"' + (pool.length ? '' : ' disabled') + '>' + icH('play', 'sm') + ' Start Session</button><button class="btn ghost block mt" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div></div></div>';
   return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
     const r = root.querySelector('#nr') as HTMLInputElement | null;
     if (r) r.oninput = () => { cfg.n = +r.value; setN(+r.value); saveCfg(); const nv = root.querySelector('#nv'); if (nv) nv.textContent = r.value; };
@@ -771,10 +788,31 @@ function Subjects({ ctx }: { ctx: any }) {
   const [, bump] = useBump();
   if (sess) return sess;
   if (!all) return <Skel />;
-  const html = '<div class="fade"><h1>Subjects</h1><div class="sub">Pick a subject and start<span class="ar ar-opt"> · اختار موضوع وابدأ</span></div>' + subCovers() + chSelect() + '<div class="grid g3 mt2">' + chTopics().map(mastCard).join('') + '</div></div>';
+  const html = '<div class="fade"><h1>Subjects</h1><div class="sub">Pick a subject and start<span class="ar ar-opt"> · اختار موضوع وابدأ</span></div>' + subCovers() + chSelect() + '<div class="row wrap mt2"><button class="btn" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div><div class="grid g3 mt2">' + chTopics().map(mastCard).join('') + '</div></div>';
   return <><SearchCard ctx={ctx} /><HtmlShell ctx={ctx} html={html} bump={bump} /></>;
 }
 
+
+/* ================= most repeated ================= */
+function RepeatedView({ ctx }: { ctx: any }) {
+  const sess = useSession(ctx);
+  const all = useBank(ctx);
+  const [, bump] = useBump();
+  if (sess) return sess;
+  if (!all) return <Skel />;
+  const subs = subjectsForL(); const eff = subs.includes(S.sub) ? S.sub : subs[0];
+  const sm = eff ? SUBJECTS()[eff] : null;
+  const list = eff ? subRepeated(eff) : [];
+  const rows = list.map((q) => {
+    const tp = T(q.tp);
+    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + esc(RF.qText(q)) + '</b><div class="rf-mini">🔥 تكرر ' + nfmt(q.rp || 0) + ' مرات · ' + esc(tp.en) + ' — ' + esc(tp.ar) + '</div></button>';
+  }).join('');
+  const html = '<div class="fade"><h1>🔥 الأسئلة الأكثر تكراراً</h1><div class="sub">' + (sm ? esc(L() === 'ar' ? sm.ar : sm.en) : '') + '<span class="ar ar-opt"> · مرتبة من الأكثر تكراراً للأقل — اضغط على أي سؤال لمراجعته</span></div>' + chSelect() +
+    (list.length
+      ? '<div class="row wrap mt2"><button class="btn big" data-act="rpgo">▶ ابدأ جلسة من الأكثر تكراراً (' + Math.min(20, list.length) + ')</button></div><div class="card mt2 rf-searchcard"><div class="rf-count">' + nfmt(list.length) + ' سؤال</div>' + rows + '</div>'
+      : '<div class="card mt2 empty"><h3>🔥 لسه مفيش بيانات تكرار</h3><p>لسه مفيش أسئلة ببيانات تكرار للمادة دي. الأسئلة الأكثر تكراراً هتظهر هنا لما تتضاف بيانات التكرار من بنوك الأسئلة الجديدة.</p></div>') + '</div>';
+  return <HtmlShell ctx={ctx} html={html} bump={bump} />;
+}
 
 const COVFILE: Record<string, string> = {"ob": "ob", "ped": "ped", "he5": "he5", "rm5": "rm5", "en5": "en5", "pedp": "pedp", "obp": "obp", "ob3": "ob", "obp3": "obp", "ped3": "ped", "pedp3": "pedp", "en3": "en5", "fn4": "fn", "fn1": "fn", "hu4": "hu4", "ps4": "ps4", "mi4": "mi4", "ph4": "ph4", "an4": "anat", "anat": "anat", "psy3": "psy3", "ar1": "ar", "ar2": "ar", "ar3": "ar", "dv3": "dv3", "st2": "st", "stat2": "st", "st3": "st", "cp1": "cp", "cp2": "cp", "cp3": "cp", "isl1": "isl", "isl2": "isl", "isl3": "isl", "chr1": "chr", "chr2": "chr", "chr3": "chr", "app3": "app3", "lsk3": "lsk3", "msn": "msn", "sg2": "sg2", "im2": "im2", "pc1": "pc", "pc2": "pc", "chn": "chn", "msp": "msp", "en2": "en2", "bio2": "bio", "bi1": "bio", "en1": "en1", "math1": "math1", "st1": "st1"};
 const COVG = ['#0b3b8f,#2f6bff', '#6a1b9a,#e040fb', '#00695c,#1de9b6', '#b3541e,#ffb74d', '#1a237e,#5c6bc0', '#ad1457,#ff6090', '#37474f,#78909c'];
@@ -788,7 +826,7 @@ function subCovers() {
   return '<div class="covs">' + cards + '</div><div class="covdots">' + subs.map((k) => '<i class="' + (k === eff ? 'on' : '') + '"></i>').join('') + '</div>';
 }
 ACT.subcover = (el, ctx, bump) => {
-  const k = el.dataset.sub!; S.sub = k; S.ch = +subChaptersL(k)[0]; cfg.topics = new Set(chTopics()); saveCfg(); save();
+  const k = el.dataset.sub!; S.sub = k; S.ch = +subChaptersL(k)[0]; cfg.chs = new Set([String(S.ch)]); syncTopicsFromChs(METAR!); saveCfg(); save();
   window.dispatchEvent(new CustomEvent('rfq-subctx', { detail: k }));
   bump();
 };
@@ -1685,6 +1723,7 @@ const Views: Record<string, any> = {
   arena: ArenaView, board: Board, profile: Profile, pview: PView,
   plan: PlanView, settings: Settings, admin: Admin, results: Results, bebo: BeboView, contact: Contact,
   progress: ProgressTab, srs: Srs, stats: Stats, badges: Badges, saved: SavedView, daily: Daily,
+  repeated: RepeatedView,
 };
 export default Views;
 export { BYID as _BYID, ensureAll, startSession, chSelect, chTopics, loadAvm };
