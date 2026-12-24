@@ -38,7 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Start fetching boot data while the JS bundle downloads */}
         <link rel="preload" href="/data/meta.json" as="fetch" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://cdn.onesignal.com" />
-        <link rel="dns-prefetch" href="https://qabank-6f97a-default-rtdb.firebaseio.com" />
+        <link rel="dns-prefetch" href="https://rafiq-mohamed-default-rtdb.firebaseio.com" />
         {/* OneSignal is not needed for first paint: load it after the page is idle so it
             stays out of the main-thread blocking window on mobile. */}
         <script
