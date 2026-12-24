@@ -23,9 +23,17 @@ export function initCfg(meta: Meta) {
   const topics = chTopicsAll(meta);
   const rc = (S.cfg && S.cfg.topics) ? { mode: S.cfg.mode || 'review', topics: new Set<string>(S.cfg.topics), types: new Set<string>(S.cfg.types), n: S.cfg.n || 20, chs: new Set<string>(S.cfg.chs || []) } : { mode: 'review', topics: new Set(topics), types: new Set(Object.keys(meta.TYPES)), n: 20, chs: new Set<string>() };
   cfg = rc as Cfg;
-  cfg.topics = new Set([...cfg.topics].filter((k) => topics.includes(k)));
-  if (!cfg.topics.size) cfg.topics = new Set(topics);
+  // Repair saved state after a chapter merge: drop chapter selections that no
+  // longer exist and re-point the current chapter, so the session never ends
+  // up with a stale chapter and an empty (or wrong-chapter) topic set.
+  let repaired = false;
+  if (!meta.CHAPTERS[String(S.ch)]) { const first = subChaptersOf(meta, S.sub)[0]; if (first) { S.ch = +first; repaired = true; } }
+  const kept = [...cfg.chs].filter((n) => meta.CHAPTERS[String(n)]);
+  if (kept.length !== cfg.chs.size) repaired = true;
+  cfg.chs = new Set(kept);
   if (!cfg.chs.size) cfg.chs = new Set([String(S.ch)]);
+  cfg.topics = new Set([...cfg.topics].filter((k) => topics.includes(k)));
+  if (!cfg.topics.size || repaired) cfg.topics = new Set(repaired ? chsTopics(meta) : topics);
   RCFG.topics = new Set(topics);
 }
 export function saveCfg() { S.cfg = { mode: cfg.mode, topics: [...cfg.topics], types: [...cfg.types], n: cfg.n, chs: [...cfg.chs] }; save(); }
@@ -36,8 +44,10 @@ export function chsTopics(meta: Meta): string[] {
   return out;
 }
 export function syncTopicsFromChs(meta: Meta) {
-  const t = chsTopics(meta);
-  cfg.topics = new Set(t.length ? t : chTopicsAll(meta));
+  // Empty selection is allowed (the user may uncheck every chapter); topics
+  // then stay empty too, so the session pool is empty and Start stays disabled
+  // until at least one chapter is picked.
+  cfg.topics = new Set(chsTopics(meta));
 }
 export function chTopicsAll(meta: Meta): string[] {
   const c = meta.CHAPTERS[S.ch] || meta.CHAPTERS[Object.keys(meta.CHAPTERS)[0]];
