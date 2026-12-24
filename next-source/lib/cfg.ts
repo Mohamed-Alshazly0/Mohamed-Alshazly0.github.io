@@ -14,20 +14,31 @@ export const YEARS = [
 export function curYear() { return S.year || 'y5'; }
 export function nextUnlock(at?: number) { const d = new Date(at || Date.now()); let u = new Date(d.getFullYear(), 5, 1); if (d >= u) u = new Date(d.getFullYear() + 1, 5, 1); return u; }
 export function yearLocked() { if (!S.year || !S.yearAt) return false; return Date.now() < nextUnlock(S.yearAt).getTime(); }
-export function setYear(y: string) { S.year = y; S.yearAt = Date.now(); const m = metaNow(); const subs = m ? Object.keys(m.SUBJECTS).filter((k) => m.SUBJECTS[k].yr === y) : []; if (subs.length && !subs.includes(S.sub)) { S.sub = subs[0]; const chs = Object.keys(m!.CHAPTERS).filter((n) => m!.CHAPTERS[n].sub === S.sub); if (chs.length) S.ch = +chs[0]; } save(); if (DB.ok() && S.uid) DB.patch('/players/' + S.uid, { year: y, yearAt: S.yearAt }).catch(() => {}); }
+export function setYear(y: string) { S.year = y; S.yearAt = Date.now(); const m = metaNow(); const subs = m ? Object.keys(m.SUBJECTS).filter((k) => m.SUBJECTS[k].yr === y) : []; if (subs.length && !subs.includes(S.sub)) { S.sub = subs[0]; const chs = Object.keys(m!.CHAPTERS).filter((n) => m!.CHAPTERS[n].sub === S.sub); if (chs.length) S.ch = +chs[0]; } cfg.chs = new Set([String(S.ch)]); if (m) syncTopicsFromChs(m); save(); if (DB.ok() && S.uid) DB.patch('/players/' + S.uid, { year: y, yearAt: S.yearAt }).catch(() => {}); }
 
-export interface Cfg { mode: string; topics: Set<string>; types: Set<string>; n: number; }
-export let cfg: Cfg = { mode: 'review', topics: new Set(), types: new Set(['d', 'c', 'm', 't', 's', 'x']), n: 20 };
+export interface Cfg { mode: string; topics: Set<string>; types: Set<string>; n: number; chs: Set<string>; }
+export let cfg: Cfg = { mode: 'review', topics: new Set(), types: new Set(['d', 'c', 'm', 't', 's', 'x']), n: 20, chs: new Set() };
 export let RCFG = { topics: new Set<string>(), types: new Set(['m', 't']), n: 10, timer: 30, cap: 4, ar: true };
 export function initCfg(meta: Meta) {
   const topics = chTopicsAll(meta);
-  const rc = (S.cfg && S.cfg.topics) ? { mode: S.cfg.mode || 'review', topics: new Set<string>(S.cfg.topics), types: new Set<string>(S.cfg.types), n: S.cfg.n || 20 } : { mode: 'review', topics: new Set(topics), types: new Set(Object.keys(meta.TYPES)), n: 20 };
+  const rc = (S.cfg && S.cfg.topics) ? { mode: S.cfg.mode || 'review', topics: new Set<string>(S.cfg.topics), types: new Set<string>(S.cfg.types), n: S.cfg.n || 20, chs: new Set<string>(S.cfg.chs || []) } : { mode: 'review', topics: new Set(topics), types: new Set(Object.keys(meta.TYPES)), n: 20, chs: new Set<string>() };
   cfg = rc as Cfg;
   cfg.topics = new Set([...cfg.topics].filter((k) => topics.includes(k)));
   if (!cfg.topics.size) cfg.topics = new Set(topics);
+  if (!cfg.chs.size) cfg.chs = new Set([String(S.ch)]);
   RCFG.topics = new Set(topics);
 }
-export function saveCfg() { S.cfg = { mode: cfg.mode, topics: [...cfg.topics], types: [...cfg.types], n: cfg.n }; save(); }
+export function saveCfg() { S.cfg = { mode: cfg.mode, topics: [...cfg.topics], types: [...cfg.types], n: cfg.n, chs: [...cfg.chs] }; save(); }
+/* Topics of all currently selected chapters (multi-chapter quiz selection). */
+export function chsTopics(meta: Meta): string[] {
+  const out: string[] = [];
+  [...cfg.chs].forEach((n) => { const c = meta.CHAPTERS[String(n)]; if (c) c.topics.forEach((t) => { if (!out.includes(t)) out.push(t); }); });
+  return out;
+}
+export function syncTopicsFromChs(meta: Meta) {
+  const t = chsTopics(meta);
+  cfg.topics = new Set(t.length ? t : chTopicsAll(meta));
+}
 export function chTopicsAll(meta: Meta): string[] {
   const c = meta.CHAPTERS[S.ch] || meta.CHAPTERS[Object.keys(meta.CHAPTERS)[0]];
   return c ? c.topics.slice() : [];

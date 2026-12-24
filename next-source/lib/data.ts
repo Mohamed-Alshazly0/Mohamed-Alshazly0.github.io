@@ -6,6 +6,9 @@ export interface Q {
   q?: string; qa?: string; a?: string; aa?: string; kw?: string[]; h?: string;
   o?: string[]; oa?: string[]; c?: number; e?: string; ea?: string;
   v?: boolean; tbl?: any;
+  /* rp = repeat count: how many times this question appeared across banks/exams.
+     Absent (or 0) = no repeat data yet for this question. */
+  rp?: number;
 }
 export interface Meta {
   TOPICS: Record<string, { en: string; ar: string; ic: string }>;
