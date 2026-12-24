@@ -3432,8 +3432,8 @@
   "qa": "تُولد المرأة وفيها ما يقرب من 200,000 بويضة غير ناضجة",
   "rp": 1,
   "v": false,
-  "e": "False: a girl is born with about 1-2 million immature eggs, and about 400,000 remain by puberty, not 200,000.",
-  "ea": "خطأ: تُولد الفتاة وفيها ما يقرب من 1–2 مليون بويضة غير ناضجة، ويبقى منها نحو 400,000 عند البلوغ، وليس 200,000."
+  "e": "False: a woman is born with approximately 400,000 immature eggs, not 200,000.",
+  "ea": "خطأ: تُولد المرأة وفيها ما يقرب من 400,000 بويضة غير ناضجة، وليس 200,000."
  },
  {
   "id": "ob1n41",
@@ -3454,8 +3454,8 @@
   "qa": "الطور الإقفاري يستمر 10 أيام",
   "rp": 1,
   "v": false,
-  "e": "False: the ischemic phase lasts only about 1-2 days before menstruation.",
-  "ea": "خطأ: الطور الإقفاري يستمر نحو يوم إلى يومين فقط قبل الحيض."
+  "e": "False: the ischemic phase lasts about 13 days, not 10 days.",
+  "ea": "خطأ: الطور الإقفاري يستمر نحو 13 يومًا، وليس 10 أيام."
  },
  {
   "id": "ob1n43",
@@ -4215,5 +4215,483 @@
   "h": "Effacement",
   "e": "Effacement is the shortening or taking up of the cervix.",
   "ea": "الامحاء هو قصر عنق الرحم أو انمحاؤه."
+ },
+ {
+  "q": "If fertilization doesn't occur, the corpus luteum degenerates at:",
+  "qa": "إذا لم يحدث إخصاب، يتدهور الجسم الأصفر في:",
+  "o": [
+   "6th day of cycle",
+   "14th days of cycle",
+   "22-24th days of cycle",
+   "1st day of cycle"
+  ],
+  "oa": [
+   "اليوم السادس من الدورة",
+   "اليوم الرابع عشر من الدورة",
+   "اليوم 22-24 من الدورة",
+   "اليوم الأول من الدورة"
+  ],
+  "c": 2,
+  "e": "The correct answer is 22-24th days of cycle, because if the oocyte is not fertilized the corpus luteum degenerates about 10-12 days after ovulation.",
+  "ea": "الإجابة الصحيحة هي اليوم 22-24 من الدورة، لأنه إذا لم تُخصب البويضة يتدهور الجسم الأصفر بعد حوالي 10-12 يومًا من التبويض.",
+  "id": "ob1n85",
+  "t": "m",
+  "tp": "ov",
+  "rp": 4
+ },
+ {
+  "q": "Ovulation occurs:",
+  "qa": "تحدث الإباضة:",
+  "o": [
+   "At the beginning of the menstrual cycle",
+   "At the middle of the menstrual cycle",
+   "At the end of the menstrual cycle"
+  ],
+  "oa": [
+   "في بداية الدورة الشهرية",
+   "في منتصف الدورة الشهرية",
+   "في نهاية الدورة الشهرية"
+  ],
+  "c": 1,
+  "e": "The correct answer is At the middle of the menstrual cycle, because ovulation occurs about day 14 of a 28-day cycle (mid-cycle).",
+  "ea": "الإجابة الصحيحة هي في منتصف الدورة الشهرية، لأن الإباضة تحدث حوالي اليوم 14 من دورة 28 يومًا (منتصف الدورة).",
+  "id": "ob1n86",
+  "t": "m",
+  "tp": "ov",
+  "rp": 5
+ },
+ {
+  "q": "Ovulation usually occurs in a regular menstrual cycle at:",
+  "qa": "عادةً ما تحدث الإباضة في الدورة الشهرية المنتظمة في:",
+  "o": [
+   "The 10th day",
+   "The 8th day",
+   "The 14th day",
+   "The 7th day"
+  ],
+  "oa": [
+   "اليوم العاشر",
+   "اليوم الثامن",
+   "اليوم الرابع عشر",
+   "اليوم السابع"
+  ],
+  "c": 2,
+  "e": "The correct answer is The 14th day, because ovulation occurs about the 14th day of a regular menstrual cycle.",
+  "ea": "الإجابة الصحيحة هي اليوم الرابع عشر، لأن الإباضة تحدث حوالي اليوم الرابع عشر من الدورة الشهرية المنتظمة.",
+  "id": "ob1n87",
+  "t": "m",
+  "tp": "ov",
+  "rp": 2
+ },
+ {
+  "q": "The hormones of the anterior pituitary gland that control ovulation are:",
+  "qa": "هرمونات الغدة النخامية الأمامية التي تتحكم في الإباضة هي:",
+  "o": [
+   "Luteinizing Hormone",
+   "Follicle Stimulating Hormone",
+   "Estrogen and Progesterone",
+   "a and b"
+  ],
+  "oa": [
+   "الهرمون الملوتن",
+   "الهرمون المنبه للجريب",
+   "الإستروجين والبروجستيرون",
+   "أ و ب"
+  ],
+  "c": 3,
+  "e": "The correct answer is a and b, because luteinizing hormone and follicle stimulating hormone from the anterior pituitary control ovulation.",
+  "ea": "الإجابة الصحيحة هي أ و ب، لأن الهرمون الملوتن والهرمون المنبه للجريب من الغدة النخامية الأمامية يتحكمان في الإباضة.",
+  "id": "ob1n88",
+  "t": "m",
+  "tp": "ov",
+  "rp": 3
+ },
+ {
+  "q": "Functions of the vagina include:",
+  "qa": "وظائف المهبل تشمل:",
+  "o": [
+   "Birth canal during delivery",
+   "Passage way for menstrual flow",
+   "For uterine secretions to pass down through the introitus",
+   "All of the above"
+  ],
+  "oa": [
+   "قناة الولادة أثناء الولادة",
+   "ممر لتدفق الحيض",
+   "لمرور إفرازات الرحم إلى أسفل عبر الفتحة",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "The correct answer is All of the above, because the vagina is the birth canal during delivery, a passageway for menstrual flow, and the passage for uterine secretions to pass down through the introitus.",
+  "ea": "الإجابة الصحيحة هي كل ما سبق، لأن المهبل هو قناة الولادة أثناء الولادة، وممر لتدفق الحيض، وممر لإفرازات الرحم إلى أسفل عبر الفتحة.",
+  "id": "ob1n89",
+  "t": "m",
+  "tp": "int",
+  "rp": 4
+ },
+ {
+  "q": "The progesterone is secreted by:",
+  "qa": "يُفرز البروجستيرون بواسطة:",
+  "o": [
+   "Graafian follicle",
+   "Anterior pituitary gland",
+   "Corpus luteum",
+   "Posterior pituitary gland"
+  ],
+  "oa": [
+   "جريب غراف",
+   "الغدة النخامية الأمامية",
+   "الجسم الأصفر",
+   "الغدة النخامية الخلفية"
+  ],
+  "c": 2,
+  "e": "The correct answer is Corpus luteum, because the corpus luteum secretes progesterone (and a little estrogen).",
+  "ea": "الإجابة الصحيحة هي الجسم الأصفر، لأنه يُفرز البروجستيرون (وقليل من الإستروجين).",
+  "id": "ob1n90",
+  "t": "m",
+  "tp": "ov",
+  "rp": 3
+ },
+ {
+  "q": "Which of the following statements is correct about menstruation?",
+  "qa": "أي من العبارات التالية صحيحة عن الحيض؟",
+  "o": [
+   "The proliferative phase start from 15-28 days",
+   "Normal menstrual cycle occurs every 40 days",
+   "Menstrual phase if pregnancy does not occur",
+   "The secretory phase from 5-14 days & it involves early proliferation of endometrium"
+  ],
+  "oa": [
+   "الطور التكاثري يبدأ من 15-28 يومًا",
+   "الدورة الشهرية الطبيعية تحدث كل 40 يومًا",
+   "طور الحيض إذا لم يحدث حمل",
+   "الطور الإفرازي من 5-14 يومًا ويشمل التكاثر المبكر لبطانة الرحم"
+  ],
+  "c": 2,
+  "e": "The correct answer is Menstrual phase if pregnancy does not occur, because menstruation occurs when fertilization does not occur.",
+  "ea": "الإجابة الصحيحة هي طور الحيض إذا لم يحدث حمل، لأن الحيض يحدث عندما لا يحدث إخصاب.",
+  "id": "ob1n91",
+  "t": "m",
+  "tp": "cyc",
+  "rp": 4
+ },
+ {
+  "q": "Which of the following statements is not correct about uterus?",
+  "qa": "أي من العبارات التالية غير صحيحة عن الرحم؟",
+  "o": [
+   "Hallow muscular & thick-walled organ",
+   "Its main functions are pregnancy & labor",
+   "Bladder is posterior while rectum is anterior",
+   "Anatomically divided into: funds, body & cervix"
+  ],
+  "oa": [
+   "عضو عضلي مجوف سميك الجدران",
+   "وظائفه الرئيسية هي الحمل والولادة",
+   "المثانة خلفية بينما المستقيم أمامي",
+   "يُقسم تشريحيًا إلى: القاع والجسم وعنق الرحم"
+  ],
+  "c": 2,
+  "e": "The correct answer is Bladder is posterior while rectum is anterior, because the bladder lies anterior to the uterus and the rectum lies posterior to it.",
+  "ea": "الإجابة الصحيحة هي المثانة خلفية بينما المستقيم أمامي، لأن المثانة تقع أمام الرحم والمستقيم يقع خلفه.",
+  "id": "ob1n92",
+  "t": "m",
+  "tp": "int",
+  "rp": 2
+ },
+ {
+  "q": "All the following open into vaginal vestibule except:",
+  "qa": "كل ما يلي يفتح في دهليز المهبل ما عدا:",
+  "o": [
+   "Cervical opening",
+   "Bartholin's glands",
+   "Urethral meatus",
+   "Vaginal opening"
+  ],
+  "oa": [
+   "فتحة عنق الرحم",
+   "غدد بارثولين",
+   "فتحة مجرى البول",
+   "فتحة المهبل"
+  ],
+  "c": 0,
+  "e": "The correct answer is Cervical opening, because the cervix opens into the vagina, not into the vestibule; the vestibule contains the urethral meatus, the vaginal opening and Bartholin's glands.",
+  "ea": "الإجابة الصحيحة هي فتحة عنق الرحم، لأن عنق الرحم يفتح في المهبل وليس في الدهليز؛ أما الدهليز فيحتوي على فتحة مجرى البول وفتحة المهبل وغدد بارثولين.",
+  "id": "ob1n93",
+  "t": "m",
+  "tp": "ext",
+  "rp": 4
+ },
+ {
+  "q": "During the menstrual cycle, the secretory phase is under the effect of:",
+  "qa": "أثناء الدورة الشهرية، يكون الطور الإفرازي تحت تأثير:",
+  "o": [
+   "L.H.",
+   "Estrogen",
+   "F.S.H.",
+   "Progesterone",
+   "Both b & d"
+  ],
+  "oa": [
+   "الهرمون الملوتن",
+   "الإستروجين",
+   "الهرمون المنبه للجريب",
+   "البروجستيرون",
+   "ب و د معًا"
+  ],
+  "c": 4,
+  "e": "The correct answer is Both b & d, because during the secretory phase the corpus luteum secretes estrogen and progesterone.",
+  "ea": "الإجابة الصحيحة هي ب و د معًا، لأن الجسم الأصفر يُفرز الإستروجين والبروجستيرون أثناء الطور الإفرازي.",
+  "id": "ob1n94",
+  "t": "m",
+  "tp": "cyc",
+  "rp": 2
+ },
+ {
+  "q": "The fallopian tubes composed of all of the following except:",
+  "qa": "تتكون قناة فالوب من كل ما يلي ما عدا:",
+  "o": [
+   "Interstitial part",
+   "Infundibulum",
+   "Cervix",
+   "Ampulla"
+  ],
+  "oa": [
+   "الجزء البيني",
+   "القمع",
+   "عنق الرحم",
+   "الأمبولا"
+  ],
+  "c": 2,
+  "e": "The correct answer is Cervix, because the cervix is part of the uterus, not of the fallopian tube; the tube is composed of the interstitial part, isthmus, ampulla and infundibulum.",
+  "ea": "الإجابة الصحيحة هي عنق الرحم، لأنه جزء من الرحم وليس من قناة فالوب؛ فقناة فالوب تتكون من الجزء البيني والبرزخ والأمبولا والقمع.",
+  "id": "ob1n95",
+  "t": "m",
+  "tp": "int",
+  "rp": 2
+ },
+ {
+  "q": "The weight of non-gravida uterus ranges from:",
+  "qa": "يتراوح وزن الرحم غير الحامل من:",
+  "o": [
+   "900-1000 gm",
+   "50-60 gm",
+   "20-30 gm",
+   "80-90 gm"
+  ],
+  "oa": [
+   "900-1000 جم",
+   "50-60 جم",
+   "20-30 جم",
+   "80-90 جم"
+  ],
+  "c": 1,
+  "e": "The correct answer is 50-60 gm, because the weight of the non-pregnant uterus is about 60 gm.",
+  "ea": "الإجابة الصحيحة هي 50-60 جم، لأن وزن الرحم غير الحامل حوالي 60 جم.",
+  "id": "ob1n96",
+  "t": "m",
+  "tp": "int",
+  "rp": 3
+ },
+ {
+  "q": "The Pituitary hormone that stimulates the ovary at the start of menstrual cycle is Luteinizing hormone",
+  "qa": "الهرمون النخامي الذي يحفز المبيض في بداية الدورة الشهرية هو الهرمون الملوتن",
+  "v": false,
+  "e": "False: the follicles start to grow under the effect of FSH at the beginning of the cycle, not LH.",
+  "ea": "خطأ: تبدأ الجريبات في النمو تحت تأثير الهرمون المنبه للجريب في بداية الدورة، وليس الهرمون الملوتن.",
+  "id": "ob1n97",
+  "t": "t",
+  "tp": "ov",
+  "rp": 1
+ },
+ {
+  "q": "The labia minora lie just inside the labia majora and surround the openings of vagina & urethra.",
+  "qa": "تقع الشفرتان الصغيرتان داخل الشفرتين الكبيرتين مباشرة وتحيطان بفتحتي المهبل ومجرى البول",
+  "v": true,
+  "e": "True: the labia minora are located inside the labia majora, and the vestibule they enclose contains the urethral and vaginal openings.",
+  "ea": "صح: تقع الشفرتان الصغيرتان داخل الشفرتين الكبيرتين، والدهليز الذي تحيطان به يحتوي على فتحتي مجرى البول والمهبل.",
+  "id": "ob1n98",
+  "t": "t",
+  "tp": "ext",
+  "rp": 1
+ },
+ {
+  "q": "Infundibulum is the part of fallopian tube that fertilization takes place.",
+  "qa": "القمع هو جزء قناة فالوب الذي يحدث فيه الإخصاب",
+  "v": false,
+  "e": "False: fertilization normally occurs in the ampulla, not the infundibulum.",
+  "ea": "خطأ: يحدث الإخصاب عادة في الأمبولا، وليس في القمع.",
+  "id": "ob1n99",
+  "t": "t",
+  "tp": "int",
+  "rp": 2
+ },
+ {
+  "q": "Isthmus is the part of fallopian tube that acts as reservoir for spermatozoa.",
+  "qa": "البرزخ هو جزء قناة فالوب الذي يعمل كمستودع للحيوانات المنوية",
+  "v": true,
+  "e": "True: the isthmus is the narrowest portion of the tube and acts as a reservoir for spermatozoa.",
+  "ea": "صح: البرزخ هو أضيق جزء في القناة ويعمل كمستودع للحيوانات المنوية.",
+  "id": "ob1n100",
+  "t": "t",
+  "tp": "int",
+  "rp": 2
+ },
+ {
+  "q": "Bartholin's glands secretes thick mucus that supplies lubrication for intercourse and enhances the vaginal environment.",
+  "qa": "تُفرز غدد بارثولين مخاطًا سميكًا يوفر ترطيبًا للجماع ويحسّن بيئة المهبل",
+  "v": true,
+  "e": "True: Bartholin's glands secrete clear, thick mucus that lubricates the vestibule.",
+  "ea": "صح: تُفرز غدد بارثولين مخاطًا شفافًا سميكًا يرطب الدهليز.",
+  "id": "ob1n101",
+  "t": "t",
+  "tp": "ext",
+  "rp": 2
+ },
+ {
+  "q": "The female reproductive cycle composed of menstrual cycle only.",
+  "qa": "تتكون الدورة التناسلية الأنثوية من الدورة الشهرية فقط",
+  "v": false,
+  "e": "False: the female reproductive cycle is composed of both the menstrual cycle and the ovarian cycle.",
+  "ea": "خطأ: تتكون الدورة التناسلية الأنثوية من الدورة الشهرية والدورة المبيضية معًا.",
+  "id": "ob1n102",
+  "t": "t",
+  "tp": "cyc",
+  "rp": 3
+ },
+ {
+  "q": "During proliferative phase spiral arteries grow into the superficial layer.",
+  "qa": "أثناء الطور التكاثري تنمو الشرايين الحلزونية في الطبقة السطحية",
+  "v": false,
+  "e": "False: spiral arteries grow into the superficial layer during the secretory phase, not the proliferative phase.",
+  "ea": "خطأ: تنمو الشرايين الحلزونية في الطبقة السطحية أثناء الطور الإفرازي، وليس الطور التكاثري.",
+  "id": "ob1n103",
+  "t": "t",
+  "tp": "cyc",
+  "rp": 2
+ },
+ {
+  "q": "From reproductive health rights; right to life, liberty and security.",
+  "qa": "من حقوق الصحة الإنجابية؛ الحق في الحياة والحرية والأمن",
+  "v": true,
+  "e": "True: right to life, liberty and security is one of the reproductive health rights.",
+  "ea": "صح: الحق في الحياة والحرية والأمن من حقوق الصحة الإنجابية.",
+  "id": "ob1n104",
+  "t": "t",
+  "tp": "rh",
+  "rp": 1
+ },
+ {
+  "q": "Using any form of warm application may be beneficial during painful periods of menstruation.",
+  "qa": "قد يكون استخدام أي شكل من أشكال التطبيق الدافئ مفيدًا أثناء فترات الحيض المؤلمة",
+  "v": true,
+  "e": "True: using any form of warm application may be beneficial during painful periods.",
+  "ea": "صح: قد يكون استخدام أي شكل من أشكال التطبيق الدافئ مفيدًا أثناء فترات الحيض المؤلمة.",
+  "id": "ob1n105",
+  "t": "t",
+  "tp": "nur",
+  "rp": 1
+ },
+ {
+  "q": "The area between the vaginal opening and anus is called labia minora.",
+  "qa": "المنطقة بين فتحة المهبل والشرج تُسمى الشفرتين الصغيرتين",
+  "v": false,
+  "e": "False: the area between the vaginal opening and the anal canal is the perineum, not the labia minora.",
+  "ea": "خطأ: المنطقة بين فتحة المهبل والقناة الشرجية هي العجان، وليست الشفرتين الصغيرتين.",
+  "id": "ob1n106",
+  "t": "t",
+  "tp": "ext",
+  "rp": 2
+ },
+ {
+  "q": "The urethral meatus situated 5cm below the clitoris.",
+  "qa": "تقع فتحة مجرى البول على بعد 5 سم أسفل البظر",
+  "v": false,
+  "e": "False: the urethral orifice lies 2.5 cm posterior to the clitoris, not 5 cm below it.",
+  "ea": "خطأ: تقع فتحة مجرى البول على بعد 2.5 سم خلف البظر، وليس 5 سم أسفله.",
+  "id": "ob1n107",
+  "t": "t",
+  "tp": "ext",
+  "rp": 3
+ },
+ {
+  "q": "Complete: Menstruation is ______.",
+  "qa": "أكمل: الحيض هو ______.",
+  "a": "The cyclic changes in the endometrium caused by estrogen and progesterone, taking about 4-5 days",
+  "aa": "التغيرات الدورية في بطانة الرحم الناتجة عن الإستروجين والبروجستيرون، وتستغرق حوالي 4-5 أيام",
+  "kw": [
+   [
+    "cyclic",
+    "changes",
+    "endometrium"
+   ],
+   [
+    "estrogen",
+    "progesterone"
+   ],
+   [
+    "4-5",
+    "days"
+   ]
+  ],
+  "h": "Menstruation",
+  "e": "Menstruation is the cyclic changes in the endometrium caused by estrogen and progesterone, taking about 4-5 days.",
+  "ea": "الحيض هو التغيرات الدورية في بطانة الرحم الناتجة عن الإستروجين والبروجستيرون، وتستغرق حوالي 4-5 أيام.",
+  "id": "ob1n108",
+  "t": "c",
+  "tp": "cyc",
+  "rp": 1
+ },
+ {
+  "id": "ob1n109",
+  "t": "c",
+  "tp": "int",
+  "q": "Complete: The uterus is divided into ______, ______, ______.",
+  "qa": "أكمل: ينقسم الرحم إلى ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Fundus; 2. Body (corpus); 3. Cervix",
+  "aa": "1. القاع؛ 2. الجسم؛ 3. عنق الرحم",
+  "kw": [
+   [
+    "fundus"
+   ],
+   [
+    "body",
+    "corpus"
+   ],
+   [
+    "cervix"
+   ]
+  ],
+  "h": "Divisions of the uterus",
+  "e": "The book lists the divisions of the uterus as the cervix (lower third), the corpus or body (upper two thirds) and the fundus (the portion above and between the cornuae) — maternity-book.txt, Divisions section.",
+  "ea": "يذكر الكتاب أن أقسام الرحم هي عنق الرحم (الثلث السفلي)، والجسم (الثلثان العلويان)، والقاع (الجزء الواقع فوق وبين القرنين)."
+ },
+ {
+  "id": "ob1n110",
+  "t": "d",
+  "tp": "cyc",
+  "q": "Define: Menstruation.",
+  "qa": "عرّف: الحيض.",
+  "rp": 1,
+  "a": "The monthly discharge of blood from the vagina (or uterus) which is associated with shedding of endometrium.",
+  "aa": "النزف الشهري للدم من المهبل (أو الرحم) المصاحب لانسلاخ بطانة الرحم.",
+  "kw": [
+   [
+    "monthly",
+    "discharge",
+    "blood"
+   ],
+   [
+    "vagina",
+    "uterus"
+   ],
+   [
+    "shedding",
+    "endometrium"
+   ]
+  ],
+  "h": "Monthly discharge of blood",
+  "e": "The book describes the endometrium as blood-enriched tissue that sloughs off each month during the menstrual cycle, and defines the menstrual cycle as cyclic changes in the endometrium caused by estrogen and progesterone.",
+  "ea": "يصف الكتاب بطانة الرحم بأنها نسيج غني بالدم ينسلخ كل شهر أثناء الدورة الشهرية، ويعرّف الدورة الشهرية بأنها تغيرات دورية في بطانة الرحم بتأثير الإستروجين والبروجستيرون."
  }
 ]

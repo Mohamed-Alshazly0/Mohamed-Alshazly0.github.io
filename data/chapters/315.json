@@ -2007,5 +2007,937 @@
   "h": "Tubal ligation",
   "e": "Tubal ligation is a surgical method of contraception.",
   "ea": "ربط قناتي فالوب وسيلة جراحية لمنع الحمل."
+ },
+ {
+  "t": "m",
+  "tp": "fpb",
+  "q": "Which of the following is a barrier method of contraception?",
+  "qa": "أي مما يلي يُعد وسيلة حاجزة لمنع الحمل؟",
+  "rp": 1,
+  "o": [
+   "IUD",
+   "Oral contraceptive pills",
+   "Condom",
+   "Norplant"
+  ],
+  "oa": [
+   "اللولب",
+   "حبوب منع الحمل الفموية",
+   "الواقي الذكري",
+   "نوربلانت"
+  ],
+  "c": 2,
+  "e": "The correct answer is Condom, because the condom is a barrier method of contraception.",
+  "ea": "الإجابة الصحيحة هي الواقي الذكري، لأنه وسيلة حاجزة لمنع الحمل.",
+  "id": "ob315n51"
+ },
+ {
+  "t": "c",
+  "tp": "fpi",
+  "q": "Complete: Advantages of the IUD include ______, ______ and ______.",
+  "qa": "أكمل: مزايا اللولب تشمل ______، ______ و ______.",
+  "rp": 1,
+  "a": "1. Highly effective, long term and easy to use; 2. No re-supply problems, reversible and inexpensive; 3. Very safe if side effects receive proper care",
+  "aa": "1. فعّال جدًا وطويل المفعول وسهل الاستخدام؛ 2. لا مشاكل في إعادة التموين، وقابل للعكس وغير مكلف؛ 3. آمن جدًا إذا تلقت الآثار الجانبية الرعاية المناسبة",
+  "kw": [
+   [
+    "highly",
+    "effective",
+    "long",
+    "term",
+    "easy",
+    "use"
+   ],
+   [
+    "no",
+    "re-supply",
+    "problems",
+    "reversible",
+    "inexpensive"
+   ],
+   [
+    "very",
+    "safe",
+    "side",
+    "effects",
+    "proper",
+    "care"
+   ]
+  ],
+  "h": "Advantages of the IUD",
+  "e": "The advantages of the IUD are that it is highly effective, long term and easy to use, has no re-supply problems, is reversible and inexpensive, and is very safe if side effects receive proper care.",
+  "ea": "مزايا اللولب هي أنه فعّال جدًا وطويل المفعول وسهل الاستخدام، ولا توجد مشاكل في إعادة التموين، وقابل للعكس وغير مكلف، وآمن جدًا إذا تلقت الآثار الجانبية الرعاية المناسبة.",
+  "id": "ob315n52"
+ },
+ {
+  "t": "t",
+  "tp": "fpb",
+  "q": "Barrier methods of contraception include the condom",
+  "qa": "الطرق الحاجزة لمنع الحمل تشمل الواقي الذكري",
+  "rp": 1,
+  "v": true,
+  "e": "True: the condom is a barrier method of contraception.",
+  "ea": "صح: الواقي الذكري وسيلة حاجزة لمنع الحمل.",
+  "id": "ob315n53"
+ },
+ {
+  "t": "m",
+  "tp": "fph",
+  "q": "Hormonal methods of contraception include all the following except:",
+  "qa": "الطرق الهرمونية لمنع الحمل تشمل كل ما يلي ما عدا:",
+  "rp": 1,
+  "o": [
+   "Condom",
+   "Progesterone-only pills",
+   "Injectable contraceptives",
+   "Combined oral contraceptive pills"
+  ],
+  "oa": [
+   "الواقي الذكري",
+   "حبوب البروجستيرون فقط",
+   "موانع الحمل القابلة للحقن",
+   "حبوب منع الحمل الفموية المركبة"
+  ],
+  "c": 0,
+  "e": "The correct answer is Condom, because the condom is a barrier method, not a hormonal method.",
+  "ea": "الإجابة الصحيحة هي الواقي الذكري، لأنه وسيلة حاجزة وليس طريقة هرمونية.",
+  "id": "ob315n54"
+ },
+ {
+  "t": "s",
+  "tp": "fps",
+  "q": "Give a short account about: Warning signs after tubal ligation.",
+  "qa": "اكتب باختصار عن: العلامات التحذيرية بعد ربط قناتي فالوب.",
+  "rp": 1,
+  "a": "1. Bleeding; 2. Shock; 3. Infection and bowel injury; 4. Fever; 5. Weakness; 6. Rapid pulse; 7. Persistent abdominal pain; 8. Vomiting; 9. Pus and tenderness at the surgical site",
+  "aa": "1. النزيف؛ 2. الصدمة؛ 3. العدوى وإصابة الأمعاء؛ 4. الحمى؛ 5. الضعف؛ 6. النبض السريع؛ 7. ألم بطني مستمر؛ 8. القيء؛ 9. صديد وألم عند موضع الجراحة",
+  "kw": [
+   [
+    "bleeding"
+   ],
+   [
+    "shock"
+   ],
+   [
+    "infection",
+    "bowel",
+    "injury"
+   ],
+   [
+    "fever"
+   ],
+   [
+    "weakness"
+   ],
+   [
+    "rapid",
+    "pulse"
+   ],
+   [
+    "persistent",
+    "abdominal",
+    "pain"
+   ],
+   [
+    "vomiting"
+   ],
+   [
+    "pus",
+    "tenderness",
+    "surgical",
+    "site"
+   ]
+  ],
+  "h": "Warning signs after tubal ligation",
+  "e": "The warning signs after tubal ligation are bleeding, shock, infection and bowel injury, fever, weakness, rapid pulse, persistent abdominal pain, vomiting, and pus and tenderness at the surgical site.",
+  "ea": "العلامات التحذيرية بعد ربط قناتي فالوب هي: النزيف والصدمة والعدوى وإصابة الأمعاء والحمى والضعف والنبض السريع والألم البطني المستمر والقيء والصديد والألم عند موضع الجراحة.",
+  "id": "ob315n55"
+ },
+ {
+  "t": "m",
+  "tp": "fps",
+  "q": "Which of the following contraceptive methods is permanent?",
+  "qa": "أي من وسائل منع الحمل التالية دائمة؟",
+  "rp": 1,
+  "o": [
+   "Tubal ligation",
+   "IUD",
+   "Condom",
+   "Oral contraceptive pills"
+  ],
+  "oa": [
+   "ربط قناتي فالوب",
+   "اللولب",
+   "الواقي الذكري",
+   "حبوب منع الحمل الفموية"
+  ],
+  "c": 0,
+  "e": "The correct answer is Tubal ligation, because tubal ligation is a permanent method of contraception.",
+  "ea": "الإجابة الصحيحة هي ربط قناتي فالوب، لأنه وسيلة دائمة لمنع الحمل.",
+  "id": "ob315n56"
+ },
+ {
+  "t": "t",
+  "tp": "fps",
+  "q": "Male sterilization is more commonly known as tubal ligation",
+  "qa": "التعقيم الذكري يُعرف أكثر باسم ربط قناتي فالوب",
+  "rp": 1,
+  "v": false,
+  "e": "False: male sterilization is vasectomy; tubal ligation is female sterilization.",
+  "ea": "خطأ: التعقيم الذكري هو قطع القناة المنوية (vasectomy)؛ أما ربط قناتي فالوب فهو تعقيم أنثوي.",
+  "id": "ob315n57"
+ },
+ {
+  "id": "ob315n58",
+  "t": "m",
+  "tp": "fpd",
+  "q": "Which of the following is NOT a form of contraception?",
+  "qa": "أي مما يلي ليس وسيلة لمنع الحمل؟",
+  "o": [
+   "Condom",
+   "Tubal ligation",
+   "Hysterectomy",
+   "IUD"
+  ],
+  "oa": [
+   "الواقي الذكري",
+   "ربط قناتي فالوب",
+   "استئصال الرحم",
+   "اللولب"
+  ],
+  "c": 2,
+  "e": "Hysterectomy is the surgical removal of the uterus, not a contraceptive method. The book's family planning methods are hormonal methods, the IUD, barrier methods, and surgical methods (tubal ligation and vasectomy). (Book L4161, L4246, L4296, L4376. The bank's marked answer was not visible in the available text; the published answer is the book's.)",
+  "ea": "استئصال الرحم هو إزالة الرحم جراحيًا وليس وسيلة لمنع الحمل. ووسائل تنظيم الأسرة في الكتاب هي الوسائل الهرمونية واللولب ووسائل الحاجز والوسائل الجراحية (ربط القناتين وقطع القناة المنوية). (الكتاب سطور 4161، 4246، 4296، 4376. إجابة البنك لم تظهر في النص المتاح؛ والإجابة المنشورة هي إجابة الكتاب.)"
+ },
+ {
+  "id": "ob315n59",
+  "t": "m",
+  "tp": "fpi",
+  "q": "Most effective reversible contraceptive method:",
+  "qa": "أكثر وسائل منع الحمل القابلة للعكس فعالية هي:",
+  "o": [
+   "Condom",
+   "IUD",
+   "Oral pills",
+   "Spermicide"
+  ],
+  "oa": [
+   "الواقي الذكري",
+   "اللولب",
+   "حبوب منع الحمل الفموية",
+   "مبيد النطاف"
+  ],
+  "c": 1,
+  "e": "The IUD is highly effective, long term, easy to use, reversible and inexpensive (Book L4299), making it the most effective reversible method among the options. (The bank's marked answer was not visible in the available text; the published answer is the book's.)",
+  "ea": "اللولب عالي الفعالية وطويل المدى وسهل الاستخدام وقابل للعكس وغير مكلف (الكتاب سطر 4299)، فهو أكثر وسيلة قابلة للعكس فعالية بين الخيارات. (إجابة البنك لم تظهر في النص المتاح؛ والإجابة المنشورة هي إجابة الكتاب.)"
+ },
+ {
+  "id": "ob315n60",
+  "t": "t",
+  "tp": "fpi",
+  "q": "The IUD is a highly effective method of contraception",
+  "qa": "اللولب وسيلة فعالة جدًا لمنع الحمل.",
+  "rp": 4,
+  "v": true,
+  "e": "True — the IUD is highly effective, long term, easy to use, reversible and inexpensive. (Book L4299.)",
+  "ea": "صح — اللولب عالي الفعالية وطويل المدى وسهل الاستخدام وقابل للعكس وغير مكلف. (الكتاب سطر 4299.)"
+ },
+ {
+  "id": "ob315n61",
+  "t": "t",
+  "tp": "fph",
+  "q": "The combined oral contraceptive pills should be taken daily at same time",
+  "qa": "يجب تناول حبوب منع الحمل الفموية المركبة يوميًا في نفس الوقت.",
+  "rp": 3,
+  "v": true,
+  "e": "True — pills are taken every day in 21- or 28-day cycles and the whole cycle must be taken on schedule to work most effectively. (Book L4177-4178.)",
+  "ea": "صح — تؤخذ الحبوب كل يوم في دورات 21 أو 28 يومًا ويجب تناول الدورة كاملة في موعدها لتعمل بأعلى فعالية. (الكتاب سطر 4177-4178.)"
+ },
+ {
+  "id": "ob315n62",
+  "t": "t",
+  "tp": "fpi",
+  "q": "The IUD can be used as emergency contraception",
+  "qa": "يمكن استخدام اللولب كوسيلة لمنع الحمل الطارئ.",
+  "rp": 2,
+  "v": true,
+  "e": "True — the copper IUD is an effective emergency contraceptive (bank key, 🔥x2). The book does not discuss emergency use and nothing in it contradicts this.",
+  "ea": "صح — اللولب النحاسي وسيلة فعالة لمنع الحمل الطارئ (مفتاح البنك، تكرر مرتين). الكتاب لا يذكر الاستخدام الطارئ ولا شيء فيه يخالفه."
+ },
+ {
+  "id": "ob315n63",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: Minor side effects of combined oral contraceptive pills include ______, ______, ______, ______, ______, ______.",
+  "qa": "أكمل: الآثار الجانبية البسيطة لحبوب منع الحمل الفموية المركبة تشمل ______، ______، ______، ______، ______، ______.",
+  "rp": 2,
+  "a": "1. Breast tenderness; 2. Nausea; 3. Headache; 4. Vomiting; 5. Weight gain or loss; 6. Spotting between periods",
+  "aa": "1. ألم الثدي؛ 2. الغثيان؛ 3. الصداع؛ 4. القيء؛ 5. زيادة الوزن أو نقصه؛ 6. نزيف خفيف بين الدورات",
+  "kw": [
+   [
+    "minor",
+    "side",
+    "effect",
+    "combin",
+    "oral",
+    "contracept",
+    "pill"
+   ],
+   [
+    "breast",
+    "tenderness"
+   ],
+   [
+    "nausea"
+   ],
+   [
+    "headach"
+   ],
+   [
+    "vomit"
+   ],
+   [
+    "weight",
+    "gain",
+    "loss"
+   ],
+   [
+    "spot",
+    "period"
+   ]
+  ],
+  "h": "Minor side effects of combined oral contraceptives",
+  "e": "Common minor side effects of combined oral contraceptives are breast tenderness, nausea, headache, vomiting, weight gain or loss, and spotting between periods; these often clear up after two or three months of use. (Book L4189-4190.) The bank's variant (1) (nausea, vomiting, weight gain, breakthrough bleeding) is a subset of this list; variant (2) adds 'mood changes', which is not in the book's minor side effects list.",
+  "ea": "الآثار الجانبية البسيطة الشائعة لحبوب منع الحمل الفموية المركبة هي ألم الثدي والغثيان والصداع والقيء وزيادة الوزن أو نقصه والنزيف الخفيف بين الدورات، وغالبًا ما تختفي بعد شهرين أو ثلاثة أشهر من الاستخدام. (الكتاب سطر 4189-4190.)"
+ },
+ {
+  "id": "ob315n64",
+  "t": "t",
+  "tp": "fpb",
+  "q": "Spermicidal products used from 5-10 minutes AFTER each act",
+  "qa": "تُستخدم منتجات قاتلة الحيوانات المنوية بعد 5-10 دقائق من كل جماع.",
+  "v": false,
+  "e": "False — spermicidal products are used 5-10 minutes BEFORE each act of intercourse. (Book L4372.)",
+  "ea": "خطأ — تُستخدم منتجات قاتلة الحيوانات المنوية قبل 5-10 دقائق من كل جماع. (الكتاب سطر 4372.)"
+ },
+ {
+  "id": "ob315n65",
+  "t": "c",
+  "tp": "fps",
+  "q": "Complete: The most effective method of contraception is ______.",
+  "qa": "أكمل: أكثر وسائل منع الحمل فعالية هي ______.",
+  "a": "Sterilization (tubal ligation / vasectomy)",
+  "aa": "التعقيم (ربط قناتي فالوب / قطع القناة المنوية)",
+  "kw": [
+   [
+    "most",
+    "effect",
+    "method",
+    "contracept"
+   ],
+   [
+    "steril",
+    "tubal",
+    "ligat",
+    "vasectomi"
+   ]
+  ],
+  "h": "Most effective contraceptive method",
+  "e": "Sterilization is the most effective method of contraception: tubal ligation is a highly effective permanent method and vasectomy is very effective and permanent. (Book L4377, L4401.)",
+  "ea": "التعقيم هو أكثر وسائل منع الحمل فعالية: ربط القناتين وسيلة دائمة عالية الفعالية، وقطع القناة المنوية فعال جدًا ودائم. (الكتاب سطر 4377، 4401.)"
+ },
+ {
+  "id": "ob315n66",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: The combined oral contraceptive pills contain ______ and ______.",
+  "qa": "أكمل: حبوب منع الحمل الفموية المركبة تحتوي على ______ و ______.",
+  "a": "1. Estrogen; 2. Progesterone",
+  "aa": "1. الإستروجين؛ 2. البروجستيرون",
+  "kw": [
+   [
+    "combin",
+    "oral",
+    "contracept",
+    "pill",
+    "contain"
+   ],
+   [
+    "estrogen"
+   ],
+   [
+    "progesteron"
+   ]
+  ],
+  "h": "Combined oral contraceptive pills content",
+  "e": "The oral contraceptive combines synthetic forms of the hormones progesterone and estrogen. (Book L4174.)",
+  "ea": "تجمع حبوب منع الحمل الفموية بين الشكلين المصنعين من هرموني البروجستيرون والإستروجين. (الكتاب سطر 4174.)"
+ },
+ {
+  "id": "ob315n67",
+  "t": "d",
+  "tp": "fph",
+  "q": "Define: Norplant.",
+  "qa": "عرّف: النوربلانت.",
+  "a": "Long-acting hormonal contraceptive implant inserted under the skin of the upper arm, effective for 3-5 years",
+  "aa": "غرسة هرمونية طويلة المفعول لمنع الحمل تُزرع تحت جلد الجزء العلوي من الذراع، فعالة لمدة 3-5 سنوات",
+  "kw": [
+   [
+    "norplant"
+   ],
+   [
+    "long",
+    "act",
+    "hormon",
+    "contracept",
+    "implant"
+   ],
+   [
+    "skin",
+    "upper",
+    "arm"
+   ],
+   [
+    "3",
+    "5",
+    "year"
+   ]
+  ],
+  "h": "Norplant",
+  "e": "Norplant consists of six tiny silicone rubber capsules containing the progestin levonorgestrel, inserted under the skin of the arm and removed surgically after 5 years; Implanon consists of only one rod and can be left for 3 years — hence the 3–5 year range. (Book L4281-4287.)",
+  "ea": "يتكون النوربلانت من ست كبسولات صغيرة من مطاط السيليكون تحتوي على البروجستين ليفونورجيستريل، تُزرع تحت جلد الذراع وتُزال جراحيًا بعد 5 سنوات؛ أما الإمبلانون فيتكون من خيط واحد فقط ويمكن تركه 3 سنوات — ومن هنا جاء مدى 3-5 سنوات. (الكتاب سطر 4281-4287.)"
+ },
+ {
+  "id": "ob315n68",
+  "t": "c",
+  "tp": "fpd",
+  "q": "Complete: Injectable contraceptive (Depo-Provera) is ______; Copper IUD is ______; Implant is ______; Vasectomy is ______.",
+  "qa": "أكمل: وسيلة منع الحمل بالحقن (ديبو-بروفيرا) هي ______؛ واللولب النحاسي هو ______؛ والغرسة هي ______؛ وقطع القناة المنوية هو ______.",
+  "a": "1. Intramuscular injection every 3 months; 2. Inserted into the uterus, effective 10 years; 3. Inserted under the skin of the upper arm, effective 3-5 years; 4. Permanent sterilization of male",
+  "aa": "1. حقنة عضلية كل 3 أشهر؛ 2. يُدخل في الرحم، فعال لمدة 10 سنوات؛ 3. تُزرع تحت جلد الجزء العلوي من الذراع، فعالة لمدة 3-5 سنوات؛ 4. تعقيم دائم للذكر",
+  "kw": [
+   [
+    "inject",
+    "depo",
+    "provera",
+    "intramuscular",
+    "3 months"
+   ],
+   [
+    "copper",
+    "iud",
+    "uterus",
+    "10 years"
+   ],
+   [
+    "implant",
+    "skin",
+    "upper",
+    "arm"
+   ],
+   [
+    "vasectomi",
+    "perman",
+    "steril",
+    "male"
+   ]
+  ],
+  "h": "Injectable, copper IUD, implant, vasectomy",
+  "e": "Depo-Provera: a three-month intramuscular injection of DMPA (Book L4250). Copper IUD: inserted into the uterus, effective 10 years (bank key; the book describes the IUD as placed in the uterus through the cervical canal, L4290). Implant: inserted under the skin of the upper arm, effective 3-5 years — Norplant 5 years, Implanon 3 years (Book L4281-4287). Vasectomy: permanent sterilization of the male (Book L4401).",
+  "ea": "ديبو-بروفيرا: حقنة عضلية كل 3 أشهر من DMPA (الكتاب سطر 4250). اللولب النحاسي: يُدخل في الرحم، فعال 10 سنوات (مفتاح البنك؛ والكتاب يصف اللولب بأنه يوضع في الرحم عبر قناة عنق الرحم، سطر 4290). الغرسة: تُزرع تحت جلد الجزء العلوي من الذراع، فعالة 3-5 سنوات — النوربلانت 5 سنوات والإمبلانون 3 سنوات (الكتاب سطر 4281-4287). قطع القناة المنوية: تعقيم دائم للذكر (الكتاب سطر 4401)."
+ },
+ {
+  "id": "ob315n69",
+  "t": "s",
+  "tp": "fps",
+  "q": "Give a short account about: Contraindications of vasectomy.",
+  "qa": "اكتب باختصار عن: موانع استخدام قطع القناة المنوية.",
+  "a": "1. Diabetic patient; 2. Anemic patient; 3. Skin infection",
+  "aa": "1. مريض السكري؛ 2. مريض فقر الدم؛ 3. عدوى الجلد",
+  "kw": [
+   [
+    "diabet"
+   ],
+   [
+    "anem"
+   ],
+   [
+    "skin",
+    "infect"
+   ]
+  ],
+  "h": "Contraindications of vasectomy",
+  "e": "Contraindications of vasectomy are diabetes, anemia and skin infection. (Book L4435-4437. The bank's list was not visible in the available text; the published list is the book's.)",
+  "ea": "موانع قطع القناة المنوية هي السكري وفقر الدم وعدوى الجلد. (الكتاب سطر 4435-4437. قائمة البنك لم تظهر في النص المتاح؛ والقائمة المنشورة هي قائمة الكتاب.)"
+ },
+ {
+  "id": "ob315n70",
+  "t": "s",
+  "tp": "fps",
+  "q": "Give a short account about: Complications of vasectomy.",
+  "qa": "اكتب باختصار عن: مضاعفات قطع القناة المنوية.",
+  "a": "1. Local pain and swelling; 2. Scrotal hematoma or infection; 3. Sperm granuloma; 4. Failure rate (sperm in ejaculate)",
+  "aa": "1. ألم وتورم موضعي؛ 2. ورم دموي أو عدوى في كيس الصفن؛ 3. ورم حبيبي منوي؛ 4. معدل فشل (حيوانات منوية في السائل المنوي)",
+  "kw": [
+   [
+    "pain",
+    "swell"
+   ],
+   [
+    "scrotal",
+    "hematoma",
+    "infect"
+   ],
+   [
+    "sperm",
+    "granuloma"
+   ],
+   [
+    "failur",
+    "rate",
+    "sperm",
+    "ejacul"
+   ]
+  ],
+  "h": "Complications of vasectomy",
+  "e": "Complications of vasectomy are local pain and swelling, scrotal hematoma or infection, sperm granuloma, and failure (sperm still in the ejaculate). The book lists bleeding, hematoma and local infection (L4442). Note: the 4th item's parenthetical was cut off in the browser view ('s[perm in ejaculate …]') and is written here as visible.",
+  "ea": "مضاعفات قطع القناة المنوية هي الألم والتورم الموضعي والورم الدموي أو العدوى في كيس الصفن والورم الحبيبي المنوي والفشل (حيوانات منوية ما زالت في السائل المنوي). ويذكر الكتاب النزيف والورم الدموي والعدوى الموضعية (سطر 4442). ملحوظة: الجزء بين القوسين في البند الرابع كان مقطوعًا في عرض المتصفح وكُتب هنا كما ظهر."
+ },
+ {
+  "id": "ob315n71",
+  "t": "m",
+  "tp": "fpb",
+  "q": "Which of the following methods can help in preventing sexually transmitted diseases (STDs)?",
+  "qa": "أي من الوسائل التالية يمكن أن يساعد في الوقاية من الأمراض المنقولة جنسيًا؟",
+  "o": [
+   "Intrauterine Device (IUD)",
+   "Oral Contraceptive pills",
+   "Tubal ligation",
+   "Condoms"
+  ],
+  "oa": [
+   "اللولب",
+   "حبوب منع الحمل الفموية",
+   "ربط قناتي فالوب",
+   "الواقي الذكري"
+  ],
+  "c": 3,
+  "rp": 2,
+  "e": "Condoms protect against sexually transmitted diseases including AIDS. (Book L4355.)",
+  "ea": "الواقي الذكري يحمي من الأمراض المنقولة جنسيًا بما فيها الإيدز. (الكتاب سطر 4355.)"
+ },
+ {
+  "id": "ob315n72",
+  "t": "m",
+  "tp": "fpi",
+  "q": "Which of the following methods of contraception is reversible?",
+  "qa": "أي من وسائل منع الحمل التالية قابلة للعكس؟",
+  "o": [
+   "Vasectomy",
+   "Intrauterine Device (IUD)",
+   "Tubal ligation",
+   "Hysterectomy"
+  ],
+  "oa": [
+   "قطع القناة المنوية",
+   "اللولب",
+   "ربط قناتي فالوب",
+   "استئصال الرحم"
+  ],
+  "c": 1,
+  "e": "The IUD is reversible — highly effective, long term, easy to use and reversible. Vasectomy and tubal ligation are permanent methods, and hysterectomy is not a contraceptive method. (Book L4299, L4377, L4401.)",
+  "ea": "اللولب قابل للعكس — فهو عالي الفعالية وطويل المدى وسهل الاستخدام وقابل للعكس. أما قطع القناة المنوية وربط قناتي فالوب فوسيلتان دائمتان، واستئصال الرحم ليس وسيلة لمنع الحمل. (الكتاب سطور 4299، 4377، 4401.)"
+ },
+ {
+  "id": "ob315n73",
+  "t": "m",
+  "tp": "fpd",
+  "q": "Which of the following is an example of a natural method of family planning?",
+  "qa": "أي مما يلي مثال على وسيلة طبيعية لتنظيم الأسرة؟",
+  "o": [
+   "Intrauterine Device (IUD)",
+   "Oral contraceptive pills",
+   "Breastfeeding",
+   "Depo-Provera"
+  ],
+  "oa": [
+   "اللولب",
+   "حبوب منع الحمل الفموية",
+   "الرضاعة الطبيعية",
+   "ديبو بروفيرا"
+  ],
+  "c": 2,
+  "e": "Breastfeeding (lactational amenorrhea) is a natural method of family planning. The book does not list natural methods explicitly, but this answer is standard and nothing in the book contradicts it.",
+  "ea": "الرضاعة الطبيعية (انقطاع الطمث أثناء الرضاعة) وسيلة طبيعية لتنظيم الأسرة. والكتاب لا يذكر الوسائل الطبيعية صراحة، لكن هذه الإجابة معتمدة ولا شيء في الكتاب يخالفها."
+ },
+ {
+  "id": "ob315n74",
+  "t": "m",
+  "tp": "fps",
+  "q": "___ is a permanent method of contraception in which the fallopian tubes are closed",
+  "qa": "___ وسيلة دائمة لمنع الحمل يتم فيها إغلاق قناتي فالوب",
+  "o": [
+   "Vasectomy",
+   "Intrauterine method (IUD)",
+   "Condom",
+   "Tubal ligation (Female sterilization)"
+  ],
+  "oa": [
+   "قطع القناة المنوية",
+   "اللولب",
+   "الواقي الذكري",
+   "ربط قناتي فالوب (التعقيم الأنثوي)"
+  ],
+  "c": 3,
+  "rp": 2,
+  "e": "Tubal ligation is a permanent method of contraception in which the fallopian tubes are closed. (Book L4377-4380.) Note: the source stem ends 'closed wi[th...]' (truncated in the browser view); the stem is given as visible, with the dangling fragment dropped.",
+  "ea": "ربط قناتي فالوب وسيلة دائمة لمنع الحمل يتم فيها إغلاق قناتي فالوب. (الكتاب سطور 4377-4380.)"
+ },
+ {
+  "id": "ob315n75",
+  "t": "m",
+  "tp": "fpi",
+  "q": "Which of the following contraceptive methods requires trained health personnel to insert?",
+  "qa": "أي من وسائل منع الحمل التالية يتطلب إدخالها طاقمًا صحيًا مدربًا؟",
+  "o": [
+   "Intrauterine Device (IUD)",
+   "Condom",
+   "Oral contraceptive pills",
+   "Tubal ligation"
+  ],
+  "oa": [
+   "اللولب",
+   "الواقي الذكري",
+   "حبوب منع الحمل الفموية",
+   "ربط قناتي فالوب"
+  ],
+  "c": 0,
+  "e": "Insertion and removal of the IUD and follow-up require trained health personnel with appropriate equipment and facilities. (Book L4317.)",
+  "ea": "إدخال اللولب وإزالته والمتابعة تتطلب طاقمًا صحيًا مدربًا ومعدات وتسهيلات مناسبة. (الكتاب سطر 4317.)"
+ },
+ {
+  "id": "ob315n76",
+  "t": "m",
+  "tp": "fpb",
+  "q": "All of the following family planning methods don't protect against sexually transmitted diseases except:",
+  "qa": "كل وسائل تنظيم الأسرة التالية لا تحمي من الأمراض المنقولة جنسيًا ما عدا:",
+  "o": [
+   "Hormonal methods",
+   "IUDs",
+   "Sterilization",
+   "Spermicidal products"
+  ],
+  "oa": [
+   "الوسائل الهرمونية",
+   "اللوالب",
+   "التعقيم",
+   "منتجات قاتلة للحيوانات المنوية"
+  ],
+  "c": 3,
+  "rp": 2,
+  "e": "Spermicidal products protect against sexually transmitted diseases. (Book L4370.) Hormonal methods, IUDs and sterilization do not protect against STDs.",
+  "ea": "منتجات قاتلة للحيوانات المنوية تحمي من الأمراض المنقولة جنسيًا. (الكتاب سطر 4370.) أما الوسائل الهرمونية واللوالب والتعقيم فلا تحمي من الأمراض المنقولة جنسيًا."
+ },
+ {
+  "id": "ob315n77",
+  "t": "m",
+  "tp": "fpd",
+  "q": "It is a way to make a spacing between child and other:",
+  "qa": "هي وسيلة لإحداث تباعد بين طفل وآخر:",
+  "o": [
+   "Family planning",
+   "Abortion",
+   "Breast feeding"
+  ],
+  "oa": [
+   "تنظيم الأسرة",
+   "الإجهاض",
+   "الرضاعة الطبيعية"
+  ],
+  "c": 0,
+  "rp": 2,
+  "e": "Family planning is the practice that helps individuals or couples attain objectives including regulation of the interval between pregnancies. (Book L4115-4122.)",
+  "ea": "تنظيم الأسرة هو الممارسة التي تساعد الأفراد أو الأزواج على تحقيق أهداف منها تنظيم الفترة بين مرات الحمل. (الكتاب سطور 4115-4122.)"
+ },
+ {
+  "id": "ob315n78",
+  "t": "t",
+  "tp": "fpb",
+  "q": "Spermicidal products include foams, creams, jellies, and tablets.",
+  "qa": "تشمل منتجات قاتلة للحيوانات المنوية الرغوات والكريمات والهلام والأقراص.",
+  "rp": 2,
+  "v": true,
+  "e": "True — spermicidal products are foams, creams, jellies, tablets and suppositories. (Book L4365-4368.)",
+  "ea": "صح — منتجات قاتلة للحيوانات المنوية هي الرغوات والكريمات والهلام والأقراص والتحاميل. (الكتاب سطور 4365-4368.)"
+ },
+ {
+  "id": "ob315n79",
+  "t": "t",
+  "tp": "fph",
+  "q": "Contraceptive pills are one of the chemical methods of contraception.",
+  "qa": "حبوب منع الحمل هي إحدى الوسائل الكيميائية لمنع الحمل.",
+  "v": false,
+  "e": "False — contraceptive pills are a hormonal method (they combine synthetic progesterone and estrogen, Book L4174); the chemical methods are the spermicidal products (foams, creams, jellies, tablets, suppositories).",
+  "ea": "خطأ — حبوب منع الحمل وسيلة هرمونية (تجمع بين البروجستيرون والإستروجين المصنعين، الكتاب سطر 4174)؛ أما الوسائل الكيميائية فهي منتجات قاتلة للحيوانات المنوية (الرغوات والكريمات والهلام والأقراص والتحاميل)."
+ },
+ {
+  "id": "ob315n80",
+  "t": "c",
+  "tp": "fpi",
+  "q": "Complete: ______ is a very safe family planning method if side effects receive proper care.",
+  "qa": "أكمل: ______ وسيلة آمنة جدًا لتنظيم الأسرة إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة.",
+  "a": "IUD",
+  "aa": "اللولب",
+  "kw": [
+   [
+    "safe",
+    "famili",
+    "plan",
+    "method",
+    "side",
+    "effect",
+    "proper",
+    "care"
+   ],
+   [
+    "iud"
+   ]
+  ],
+  "h": "IUD safety",
+  "e": "The IUD is a very safe family planning method if side effects receive proper care. (Book L4303.) The bank's marked answer was 'Combined pills (or COCs)'; the book's answer is published and the bank's version is recorded in the review note. Note: the source stem ends 'proper [...]' (truncated in the browser view); 'care' is the word used by the book and by the existing item ob315n14 for the same phrase.",
+  "ea": "اللولب وسيلة آمنة جدًا لتنظيم الأسرة إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة. (الكتاب سطر 4303.) وكانت إجابة البنك 'حبوب منع الحمل المركبة'؛ والإجابة المنشورة هي إجابة الكتاب، وإجابة البنك مسجلة في ملاحظة المراجعة."
+ },
+ {
+  "id": "ob315n81",
+  "t": "t",
+  "tp": "fph",
+  "q": "The contraceptive pill works by preventing ovulation.",
+  "qa": "حبوب منع الحمل تعمل عن طريق منع التبويض.",
+  "rp": 2,
+  "v": true,
+  "e": "True: oral contraceptives stop ovulation by interfering with the cyclical hormonal changes required for ovulation. (Book L4174-4177.) Published as True/False because the bank MCQ's third option was truncated, and the remaining distractor ('prevents sperm from reaching the egg') is partly true — the pill also thickens cervical mucus — so a two-option MCQ would be ambiguous.",
+  "ea": "صحيح: حبوب منع الحمل توقف التبويض عن طريق التدخل في التغيرات الهرمونية الدورية اللازمة للتبويض. (الكتاب سطر 4174-4177.) ونُشر السؤال بصيغة صح/غلط لأن الاختيار الثالث في البنك كان مقصوصًا، والاختيار المتبقي (منع وصول الحيوانات المنوية للبويضة) صحيح جزئيًا — فالحبوب تزيد أيضًا من سماكة مخاط عنق الرحم — فكان سؤال الاختيارات بخيارين فقط غامضًا."
+ },
+ {
+  "id": "ob315n82",
+  "t": "m",
+  "tp": "fpi",
+  "q": "Which of the following methods requires a healthcare professional to insert and remove?",
+  "qa": "أي من الوسائل التالية يتطلب أخصائي رعاية صحية لتركيبها وإزالتها؟",
+  "rp": 2,
+  "o": [
+   "Male condoms",
+   "Oral contraceptive pills",
+   "Intrauterine device (IUD)"
+  ],
+  "oa": [
+   "الواقي الذكري",
+   "حبوب منع الحمل الفموية",
+   "اللولب الرحمي (IUD)"
+  ],
+  "c": 2,
+  "e": "The IUD: insertion and removal and follow-up require trained health personnel with appropriate equipment and facilities. (Book L4317.) The bank's fourth option was truncated in the NotebookLM listing and is omitted, not guessed.",
+  "ea": "اللولب: تركيبه وإزالته ومتابعته تتطلب أخصائي رعاية صحية مدربًا ومعدات ومرافق مناسبة. (الكتاب سطر 4317.) والاختيار الرابع في البنك كان مقصوصًا في قائمة نوتبوك، فحُذف ولم يُخترع."
+ },
+ {
+  "id": "ob315n83",
+  "t": "m",
+  "tp": "fpd",
+  "q": "Benefits of family planning for women include all of the following EXCEPT",
+  "qa": "فوائد تنظيم الأسرة للمرأة تشمل كل ما يلي ما عدا",
+  "rp": 2,
+  "o": [
+   "Decrease maternal mortality and morbidity",
+   "Improve health and quality of life",
+   "None of the above"
+  ],
+  "oa": [
+   "تقليل وفيات ومراضة الأمهات",
+   "تحسين الصحة وجودة الحياة",
+   "لا شيء مما سبق"
+  ],
+  "c": 2,
+  "e": "All the listed items are real benefits for women (Book L4127-4130: decrease maternal mortality and morbidity; improve health and the quality of life; avoidance of hazards and complications of high parity), so 'None of the above' is the correct answer. The bank's third option was truncated in the NotebookLM listing and is omitted, not guessed.",
+  "ea": "كل العناصر المذكورة فوائد حقيقية للمرأة (الكتاب سطر 4127-4130: تقليل وفيات ومراضة الأمهات؛ تحسين الصحة وجودة الحياة؛ تجنب مخاطر ومضاعفات كثرة الحمل)، فالإجابة الصحيحة هي 'لا شيء مما سبق'. والاختيار الثالث في البنك كان مقصوصًا في قائمة نوتبوك، فحُذف ولم يُخترع."
+ },
+ {
+  "id": "ob315n84",
+  "t": "m",
+  "tp": "fpi",
+  "q": "Which of the following is a side effect of IUD?",
+  "qa": "أي مما يلي من الآثار الجانبية للولب؟",
+  "rp": 4,
+  "o": [
+   "Abdominal cramps",
+   "Uterine bleeding",
+   "Risk of pelvic inflammatory disease",
+   "All of the above"
+  ],
+  "oa": [
+   "تقلصات البطن",
+   "نزيف الرحم",
+   "خطر الإصابة بالتهاب الحوض",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above is correct: IUD side effects include abdominal cramps, uterine bleeding and risk of pelvic inflammatory disease. Reworded variant of ob315n19, kept per the user's instruction to keep variants.",
+  "ea": "كل ما سبق صحيح: الآثار الجانبية للولب تشمل تقلصات البطن ونزيف الرحم وخطر الإصابة بالتهاب الحوض. نسخة بصياغة مختلفة من السؤال ob315n19، وأُبقيت عليها بناءً على طلب المستخدم بالاحتفاظ بالنسخ المختلفة."
+ },
+ {
+  "id": "ob315n85",
+  "t": "m",
+  "tp": "fpi",
+  "q": "Copper IUD should be replaced every",
+  "qa": "يجب استبدال اللولب النحاسي كل",
+  "rp": 1,
+  "o": [
+   "3 years",
+   "5 years",
+   "10 years",
+   "15 years"
+  ],
+  "oa": [
+   "3 سنوات",
+   "5 سنوات",
+   "10 سنوات",
+   "15 سنة"
+  ],
+  "c": 2,
+  "e": "10 years: the bank key in the matching item already imported as ob315n68 states the copper IUD is 'effective 10 years'. The book is silent on copper IUD duration; the bank key is uncontradicted.",
+  "ea": "10 سنوات: إجابة البنك في سؤال المطابقة المنشور أصلًا ob315n68 تقول إن اللولب النحاسي 'فعال لمدة 10 سنوات'. والكتاب لا يذكر مدة اللولب النحاسي، وإجابة البنك غير متعارضة معه."
+ },
+ {
+  "id": "ob315n86",
+  "t": "c",
+  "tp": "fpd",
+  "q": "Complete: Vasectomy is ______; Norplant is ______; Mini pills ______; Tubal ligation is ______; IUD is ______.",
+  "qa": "أكمل: قطع القناة المنوية هو ______؛ ونوربلانت هو ______؛ والحبة الصغيرة ______؛ وربط قناة فالوب هو ______؛ واللولب هو ______.",
+  "rp": 3,
+  "a": "1. Permanent method of contraception (male); 2. Six tiny silicone rubber capsules containing the progestin levonorgestrel; 3. Does not affect lactation; 4. Permanent method of contraception; 5. Placed in the uterus through cervical canal",
+  "aa": "1. وسيلة دائمة لمنع الحمل (للذكر)؛ 2. ست كبسولات صغيرة من مطاط السيليكون تحتوي على هرمون الليفونورجيستريل؛ 3. لا تؤثر على الرضاعة؛ 4. وسيلة دائمة لمنع الحمل؛ 5. يُوضع في الرحم عبر قناة عنق الرحم",
+  "kw": [
+   [
+    "vasectomi",
+    "norplant",
+    "mini",
+    "pill",
+    "tubal",
+    "ligat",
+    "iud",
+    "complet"
+   ],
+   [
+    "perman",
+    "method",
+    "contracept",
+    "male"
+   ],
+   [
+    "six",
+    "tiny",
+    "silicon",
+    "rubber",
+    "capsul",
+    "levonorgestrel"
+   ],
+   [
+    "affect",
+    "lactation"
+   ],
+   [
+    "perman",
+    "method",
+    "contracept"
+   ],
+   [
+    "plac",
+    "uterus",
+    "cervical",
+    "canal"
+   ]
+  ],
+  "h": "Vasectomy, Norplant, mini pills, tubal ligation, IUD",
+  "e": "Vasectomy is a permanent surgical method in which the vas deferens is cut, keeping sperm from mixing into the semen. (Book L4401-4403.) Norplant consists of six tiny silicone rubber capsules containing the progestin levonorgestrel, surgically inserted under the skin of the arm. (Book L4281.) The minipill does not affect lactation. (Book L4224.) Tubal ligation is a permanent method of contraception in which the fallopian tubes are closed. (Book L4377-4380.) The IUD is placed in the uterus through the cervical canal. (Book L4290.) Converted from the Matching question Q51c; the full pair list was recovered from NotebookLM 2026-12-24 ~20:27 EET. This replaces the 2-pair version imported earlier in this pass, now superseded by the complete text.",
+  "ea": "قطع القناة المنوية وسيلة جراحية دائمة يُقطع فيها الوعاء الناقل، فيمنع اختلاط الحيوانات المنوية بالسائل المنوي. (الكتاب سطر 4401-4403.) ونوربلانت يتكون من ست كبسولات صغيرة من مطاط السيليكون تحتوي على هرمون الليفونورجيستريل، وتُزرع جراحيًا تحت جلد الذراع. (الكتاب سطر 4281.) والحبة الصغيرة لا تؤثر على الرضاعة. (الكتاب سطر 4224.) وربط قناة فالوب وسيلة دائمة لمنع الحمل تُغلق فيها قناتا فالوب. (الكتاب سطر 4377-4380.) واللولب يُوضع في الرحم عبر قناة عنق الرحم. (الكتاب سطر 4290.) وحُوّل من سؤال المطابقة Q51c؛ والقائمة الكاملة للأزواج استُرجعت من نوتبوك في 2026-12-24. وهذا يحل محل النسخة ذات الزوجين التي أُدخلت في وقت سابق من هذه الجولة، بعد أن أصبح النص الكامل متاحًا."
+ },
+ {
+  "id": "ob315n87",
+  "t": "c",
+  "tp": "fpi",
+  "q": "Complete: IUD is ______; Combined oral contraceptive pills may decrease the quantity of ______; Barrier method ______; Spermicidal products ______.",
+  "qa": "أكمل: اللولب هو ______؛ وحبوب منع الحمل الفموية المركبة قد تقلل كمية ______؛ ووسيلة الحاجز ______؛ والمنتجات المبيدة للحيوانات المنوية ______.",
+  "rp": 2,
+  "a": "1. Very safe if side effects receive proper care; 2. Breast milk; 3. Keeping the sperm from entering the woman's vagina; 4. Protect against sexually transmitted diseases",
+  "aa": "1. آمن جدًا إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة؛ 2. حليب الثدي؛ 3. منع وصول الحيوانات المنوية إلى مهبل المرأة؛ 4. تحمي من الأمراض المنقولة جنسيًا",
+  "kw": [
+   [
+    "iud",
+    "combin",
+    "oral",
+    "contracept",
+    "pill",
+    "barrier",
+    "spermicid",
+    "complet"
+   ],
+   [
+    "safe",
+    "side",
+    "effect",
+    "proper",
+    "care"
+   ],
+   [
+    "breast",
+    "milk"
+   ],
+   [
+    "keep",
+    "sperm",
+    "enter",
+    "vagina"
+   ],
+   [
+    "protect",
+    "sexually",
+    "transmitted",
+    "disease"
+   ]
+  ],
+  "h": "IUD, combined pills, barrier method, spermicidal products",
+  "e": "The IUD is a very safe family planning method if side effects receive proper care. (Book L4303.) Combined oral contraceptives may decrease the quantity of breast milk. (Book L4206.) The condom is a sheath put on the erect penis before intercourse to collect the semen, keeping the sperm from entering the woman's vagina. (Book L4341-4344.) Spermicidal products protect against sexually transmitted diseases. (Book L4370.) Converted from the Matching question Q52; the full pair list was recovered from NotebookLM 2026-12-24 ~20:27 EET. This replaces the 2-pair version imported earlier in this pass, now superseded by the complete text.",
+  "ea": "اللولب وسيلة آمنة جدًا لتنظيم الأسرة إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة. (الكتاب سطر 4303.) وحبوب منع الحمل الفموية المركبة قد تقلل كمية حليب الثدي. (الكتاب سطر 4206.) والواقي الذكري غشاء يُوضع على العضو الذكري المنتصب قبل الجماع ليجمع السائل المنوي، فيمنع وصول الحيوانات المنوية إلى مهبل المرأة. (الكتاب سطر 4341-4344.) والمنتجات المبيدة للحيوانات المنوية تحمي من الأمراض المنقولة جنسيًا. (الكتاب سطر 4370.) وحُوّل من سؤال المطابقة Q52؛ والقائمة الكاملة للأزواج استُرجعت من نوتبوك في 2026-12-24. وهذا يحل محل النسخة ذات الزوجين التي أُدخلت في وقت سابق من هذه الجولة، بعد أن أصبح النص الكامل متاحًا."
+ },
+ {
+  "id": "ob315n88",
+  "t": "c",
+  "tp": "fpi",
+  "q": "Complete: Disadvantages of IUD ______, ______, ______, ______.",
+  "qa": "أكمل: عيوب اللولب ______، ______، ______، ______.",
+  "rp": 3,
+  "a": "1. Menstrual cramping; 2. Heavy bleeding; 3. Painful insertion and removal; 4. Risk of pelvic inflammation",
+  "aa": "1. تقلصات الدورة الشهرية؛ 2. نزيف غزير؛ 3. إدخال وإزالة مؤلمان؛ 4. خطر الإصابة بالتهاب الحوض",
+  "kw": [
+   [
+    "menstrual",
+    "cramping"
+   ],
+   [
+    "heavy",
+    "bleeding"
+   ],
+   [
+    "painful",
+    "insertion",
+    "removal"
+   ],
+   [
+    "pelvic",
+    "inflammation"
+   ]
+  ],
+  "h": "Disadvantages of IUD",
+  "e": "Bank (السس) list of IUD disadvantages: menstrual cramping, heavy bleeding, painful insertion and removal, and risk of pelvic inflammation. The ministry book's list differs (trained personnel, sometimes painful insertion, irregular/heavy bleeding with anemia, severe abdominal cramping) — this is the bank's variant, kept per the variants rule (ob315n6 carries the book's list). None of the 4 bank items is contradicted by the book.",
+  "ea": "قائمة بنك السس لعيوب اللولب: تقلصات الدورة الشهرية، ونزيف غزير، وإدخال وإزالة مؤلمان، وخطر الإصابة بالتهاب الحوض. قائمة كتاب الوزارة مختلفة (طاقم مدرب، إدخال مؤلم أحيانًا، نزيف غير منتظم أو غزير مع فقر الدم، تقلصات شديدة في البطن) — وهذه هي نسخة البنك، محفوظة حسب قاعدة النسخ (ob315n6 يحمل قائمة الكتاب). ولا يتعارض أي بند من بنود البنك الأربعة مع الكتاب."
  }
 ]

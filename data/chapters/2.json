@@ -8594,8 +8594,8 @@
   "qa": "متعددة الولادات الكبرى (جراند مولتيبارا) تعني امرأة تحمل لأول مرة. (امتحان 2025)",
   "rp": 2,
   "v": false,
-  "e": "False — a grand multipara is a woman who has given birth five or more times, not a woman conceiving for the first time.",
-  "ea": "خطأ — متعددة الولادات الكبرى هي امرأة أنجبت خمس مرات أو أكثر، وليست امرأة تحمل لأول مرة."
+  "e": "False — a grand multipara is a woman who has delivered several times before, not a woman conceiving for the first time.",
+  "ea": "خطأ — متعددة الولادات الكبرى هي امرأة أنجبت عدة مرات من قبل، وليست امرأة تحمل لأول مرة."
  },
  {
   "id": "ob2n163",
@@ -10166,5 +10166,458 @@
   "h": "Definition of stillbirth",
   "e": "Stillbirth is a fetus born dead after 20 weeks of gestation.",
   "ea": "ولادة الجنين ميتًا هي ولادة جنين ميت بعد 20 أسبوعًا من الحمل."
+ },
+ {
+  "t": "c",
+  "tp": "apb",
+  "q": "Complete: Types (grades) of placenta previa are ______, ______, ______, ______.",
+  "qa": "أكمل: أنواع (درجات) المشيمة المنزاحة هي ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Lateralis: placenta on the lower uterine segment but does not reach the internal os; 2. Marginalis: placenta reaches the internal os but does not cover it; 3. Incomplete (partialis): covers the internal os when closed but partially when fully dilated; 4. Complete (centralis): completely covers the internal os even when fully dilated",
+  "aa": "1. جانبية: المشيمة في الجزء السفلي من الرحم ولا تصل إلى فتحة عنق الرحم الداخلية؛ 2. هامشية: المشيمة تصل إلى فتحة عنق الرحم الداخلية لكنها لا تغطيها؛ 3. غير كاملة (جزئية): تغطي فتحة عنق الرحم الداخلية عندما تكون مغلقة لكنها تغطيها جزئيًا عند الاتساع الكامل؛ 4. كاملة (مركزية): تغطي فتحة عنق الرحم الداخلية تمامًا حتى عند الاتساع الكامل",
+  "kw": [
+   [
+    "lateralis",
+    "placenta"
+   ],
+   [
+    "marginalis",
+    "placenta"
+   ],
+   [
+    "incomplete",
+    "partialis"
+   ],
+   [
+    "complete",
+    "centralis"
+   ]
+  ],
+  "h": "Types of placenta previa",
+  "e": "The four grades of placenta previa are lateralis, marginalis, incomplete (partialis) and complete (centralis).",
+  "ea": "درجات المشيمة المنزاحة الأربع هي: الجانبية والهامشية وغير الكاملة (الجزئية) والكاملة (المركزية).",
+  "id": "ob2n209"
+ },
+ {
+  "t": "s",
+  "tp": "apb",
+  "q": "Give a short account about: Signs and symptoms of placenta previa.",
+  "qa": "اكتب باختصار عن: علامات وأعراض المشيمة المنزاحة.",
+  "rp": 1,
+  "a": "1. Vaginal bleeding: bright red, painless and recurrent; 2. Fetal parts easy to feel and fetal heart sounds easy to hear; 3. Soft, pain-free uterus",
+  "aa": "1. نزيف مهبلي: أحمر فاتح، غير مؤلم ومتكرر؛ 2. سهولة جس أجزاء الجنين وسماع ضربات قلب الجنين؛ 3. رحم لين غير مؤلم",
+  "kw": [
+   [
+    "vaginal",
+    "bleeding",
+    "bright",
+    "red"
+   ],
+   [
+    "fetal",
+    "parts",
+    "easy",
+    "feel"
+   ],
+   [
+    "soft",
+    "pain-free",
+    "uterus"
+   ]
+  ],
+  "h": "Signs and symptoms of placenta previa",
+  "e": "The signs and symptoms of placenta previa are bright red, painless, recurrent vaginal bleeding, fetal parts easy to feel and fetal heart sounds easy to hear, and a soft, pain-free uterus.",
+  "ea": "علامات وأعراض المشيمة المنزاحة هي: نزيف مهبلي أحمر فاتح غير مؤلم ومتكرر، وسهولة جس أجزاء الجنين وسماع ضربات قلب الجنين، ورحم لين غير مؤلم.",
+  "id": "ob2n210"
+ },
+ {
+  "t": "t",
+  "tp": "sgn",
+  "q": "Chadwick's sign is a brownish pigmentation of the face during pregnancy",
+  "qa": "علامة تشادويك هي تصبغ بني للوجه أثناء الحمل",
+  "rp": 1,
+  "v": false,
+  "e": "False: Chadwick's sign is a bluish discoloration of the cervix and vagina; brownish pigmentation of the face is chloasma.",
+  "ea": "خطأ: علامة تشادويك هي تغير لون عنق الرحم والمهبل إلى الأزرق؛ أما التصبغ البني للوجه فهو الكلف.",
+  "id": "ob2n211"
+ },
+ {
+  "t": "s",
+  "tp": "apb",
+  "q": "Give a short account about: Signs and symptoms of abruptio placenta.",
+  "qa": "اكتب باختصار عن: علامات وأعراض انفصال المشيمة المبكر.",
+  "rp": 1,
+  "a": "1. Abdominal pain; 2. Dark red vaginal bleeding; 3. Tender uterus; 4. Fetal parts hard to feel; 5. No fetal heart heard",
+  "aa": "1. ألم بالبطن؛ 2. نزيف مهبلي أحمر داكن؛ 3. رحم مؤلم عند اللمس؛ 4. صعوبة جس أجزاء الجنين؛ 5. عدم سماع قلب الجنين",
+  "kw": [
+   [
+    "abdominal",
+    "pain"
+   ],
+   [
+    "dark",
+    "red",
+    "vaginal",
+    "bleeding"
+   ],
+   [
+    "tender",
+    "uterus"
+   ],
+   [
+    "fetal",
+    "parts",
+    "hard",
+    "feel"
+   ],
+   [
+    "no",
+    "fetal",
+    "heart",
+    "heard"
+   ]
+  ],
+  "h": "Signs and symptoms of abruptio placenta",
+  "e": "The signs and symptoms of abruptio placenta are abdominal pain, dark red vaginal bleeding, a tender uterus, fetal parts hard to feel, and no fetal heart heard.",
+  "ea": "علامات وأعراض انفصال المشيمة المبكر هي: ألم بالبطن، ونزيف مهبلي أحمر داكن، ورحم مؤلم عند اللمس، وصعوبة جس أجزاء الجنين، وعدم سماع قلب الجنين.",
+  "id": "ob2n212"
+ },
+ {
+  "id": "ob2n213",
+  "t": "m",
+  "tp": "anc",
+  "q": "The schedule of antenatal visit of a pregnant woman at 15 weeks of pregnancy is:",
+  "qa": "جدول زيارات الرعاية قبل الولادة للمرأة الحامل في الأسبوع 15 من الحمل هو:",
+  "rp": 2,
+  "o": [
+   "Visit every 3 months.",
+   "One visit every month.",
+   "Visit every 2 months."
+  ],
+  "oa": [
+   "زيارة كل 3 أشهر.",
+   "زيارة واحدة كل شهر.",
+   "زيارة كل شهرين."
+  ],
+  "c": 1,
+  "e": "Before 28 weeks of gestation antenatal visits take place every 4 weeks, i.e. one visit every month, so at 15 weeks the schedule is one visit every month. (Book L1110-1113.)",
+  "ea": "قبل الأسبوع 28 من الحمل تكون زيارات الرعاية كل 4 أسابيع، أي زيارة واحدة كل شهر، لذلك في الأسبوع 15 يكون الجدول زيارة واحدة كل شهر. (الكتاب سطر 1110-1113.)"
+ },
+ {
+  "id": "ob2n214",
+  "t": "m",
+  "tp": "htn",
+  "q": "In gestational hypertension, the hypertension is manifested by:",
+  "qa": "في ارتفاع ضغط الدم الحملي، يظهر ارتفاع الضغط بـ:",
+  "rp": 3,
+  "o": [
+   "Without proteinuria.",
+   "With proteinuria."
+  ],
+  "oa": [
+   "بدون بروتين في البول.",
+   "مع وجود بروتين في البول."
+  ],
+  "c": 0,
+  "e": "Gestational hypertension is new hypertension presenting at or after 20 weeks gestation without proteinuria or other features of pre-eclampsia. (Book L1592-1595.)",
+  "ea": "ارتفاع ضغط الدم الحملي هو ارتفاع ضغط جديد يظهر في الأسبوع 20 أو بعده بدون بروتين في البول أو أي علامات أخرى لتسمم الحمل. (الكتاب سطر 1592-1595.)"
+ },
+ {
+  "id": "ob2n215",
+  "t": "m",
+  "tp": "apb",
+  "q": "All of the following are signs of concealed type of abruptio placenta EXCEPT:",
+  "qa": "كل ما يلي من علامات النوع المستتر من انفصال المشيمة المبكر ما عدا:",
+  "rp": 2,
+  "o": [
+   "Fetal heart sound can't be heard.",
+   "Lax abdomen.",
+   "Fetal parts can't be felt."
+  ],
+  "oa": [
+   "لا يمكن سماع نبض الجنين.",
+   "بطن رخوة.",
+   "لا يمكن جس أجزاء الجنين."
+  ],
+  "c": 1,
+  "e": "In abruptio placenta the uterus is tender, fetal parts are hard to feel and no fetal heart is heard; a lax abdomen is not a sign. (Book L2264-2272.)",
+  "ea": "في انفصال المشيمة يكون الرحم مؤلمًا عند اللمس، ويصعب جس أجزاء الجنين، ولا يُسمع نبض الجنين؛ والبطن الرخوة ليست من العلامات. (الكتاب سطر 2264-2272.)"
+ },
+ {
+  "id": "ob2n216",
+  "t": "m",
+  "tp": "abo",
+  "q": "Which of the following symptoms occurs with a hydatidiform mole?",
+  "qa": "أي مما يلي من الأعراض يحدث مع الحمل العنقودي؟",
+  "rp": 3,
+  "o": [
+   "Bleeding q21d.",
+   "Fetal motion 6wk.",
+   "Positive pregnancy test result in highly diluted urine 1:500."
+  ],
+  "oa": [
+   "نزيف كل 21 يومًا.",
+   "حركة الجنين في الأسبوع 6.",
+   "نتيجة إيجابية لاختبار الحمل في بول مخفف جدًا 1:500."
+  ],
+  "c": 2,
+  "e": "A positive pregnancy test result in highly diluted urine 1:500 is a sign of hydatidiform mole. (Book L2113.)",
+  "ea": "نتيجة اختبار الحمل الإيجابية في بول مخفف جدًا 1:500 من علامات الحمل العنقودي. (الكتاب سطر 2113.)"
+ },
+ {
+  "id": "ob2n217",
+  "t": "m",
+  "tp": "abo",
+  "q": "Complications of hydatidiform mole (vesicular mole) are:",
+  "qa": "مضاعفات الحمل العنقودي (المولار الحويصلي) هي:",
+  "rp": 2,
+  "o": [
+   "Hemorrhage.",
+   "Perforation.",
+   "Hemorrhage and perforation.",
+   "None of the above."
+  ],
+  "oa": [
+   "النزيف.",
+   "الثقب (انثقاب الرحم).",
+   "النزيف والثقب.",
+   "لا شيء مما سبق."
+  ],
+  "c": 2,
+  "e": "Complications of hydatidiform mole include hemorrhage, shock, perforation, uterine sepsis and choriocarcinoma, so hemorrhage and perforation are both complications. (Book L2115-2122.)",
+  "ea": "مضاعفات الحمل العنقودي تشمل النزيف والصدمة والثقب وعدوى الرحم والكوريوكارسينوما، لذلك فالنزيف والثقب كلاهما من المضاعفات. (الكتاب سطر 2115-2122.)"
+ },
+ {
+  "id": "ob2n218",
+  "t": "m",
+  "tp": "htn",
+  "q": "From complications or prognosis of pre-eclampsia for maternal EXCEPT:",
+  "qa": "من مضاعفات أو إنذار تسمم الحمل بالنسبة للأم ما عدا:",
+  "o": [
+   "Cerebral hemorrhage.",
+   "Renal failure.",
+   "Fetal hypoxia.",
+   "Abruptio placenta."
+  ],
+  "oa": [
+   "النزيف المخي.",
+   "الفشل الكلوي.",
+   "نقص أكسجين الجنين.",
+   "انفصال المشيمة."
+  ],
+  "c": 2,
+  "e": "Maternal complications of pre-eclampsia include cerebral hemorrhage, renal failure and abruptio placenta; fetal hypoxia is listed under fetal complications. (Book L1648-1663.)",
+  "ea": "مضاعفات تسمم الحمل للأم تشمل النزيف المخي والفشل الكلوي وانفصال المشيمة؛ أما نقص أكسجين الجنين فهو من المضاعفات الجنينية. (الكتاب سطر 1648-1663.)"
+ },
+ {
+  "id": "ob2n219",
+  "t": "m",
+  "tp": "trm",
+  "q": "A woman who has never been pregnant is:",
+  "qa": "المرأة التي لم تحمل أبدًا هي:",
+  "o": [
+   "Linea nigra.",
+   "Umbilical souffle.",
+   "Braxton Hicks signs.",
+   "Nulligravida."
+  ],
+  "oa": [
+   "الخط الأسود.",
+   "نفخة السرة.",
+   "علامات براكستون هيكس.",
+   "نليجرافيدا (لم تحمل أبدًا)."
+  ],
+  "c": 3,
+  "e": "Nulligravida is the woman who has never been pregnant. (تصحيح نسا, Related definitions, pp.24-25.)",
+  "ea": "النليجرافيدا هي المرأة التي لم تحمل أبدًا. (تصحيح نسا، التعريفات، ص 24-25.)"
+ },
+ {
+  "id": "ob2n220",
+  "t": "m",
+  "tp": "apb",
+  "q": "Premature separation of a normally situated placenta is:",
+  "qa": "الانفصال المبكر للمشيمة الموجودة في مكانها الطبيعي هو:",
+  "o": [
+   "Abruptio placenta.",
+   "Uterine souffle.",
+   "Placenta previa.",
+   "Decidua."
+  ],
+  "oa": [
+   "انفصال المشيمة المبكر.",
+   "نفخة الرحم.",
+   "المشيمة المنزاحة.",
+   "الساقطة (بطانة الرحم)."
+  ],
+  "c": 0,
+  "e": "Abruptio placenta is premature separation of a normally situated placenta. (Book L2255.)",
+  "ea": "انفصال المشيمة المبكر هو الانفصال المبكر للمشيمة الموجودة في مكانها الطبيعي. (الكتاب سطر 2255.)"
+ },
+ {
+  "id": "ob2n221",
+  "t": "m",
+  "tp": "abo",
+  "q": "Abortion associated with infection is:",
+  "qa": "الإجهاض المصحوب بعدوى هو:",
+  "o": [
+   "Septic abortion.",
+   "Complete abortion.",
+   "Vesicular mole.",
+   "Abruptio placenta."
+  ],
+  "oa": [
+   "الإجهاض الإنتاني.",
+   "الإجهاض الكامل.",
+   "الحمل العنقودي.",
+   "انفصال المشيمة."
+  ],
+  "c": 0,
+  "e": "Septic abortion is any type of abortion complicated by infection. (Book L2014-2016.)",
+  "ea": "الإجهاض الإنتاني هو أي نوع من الإجهاض تصاحبه عدوى. (الكتاب سطر 2014-2016.)"
+ },
+ {
+  "id": "ob2n222",
+  "t": "m",
+  "tp": "trm",
+  "q": "These are marks noted on the abdomen and buttocks caused by increased production of adrenocortical hormones during pregnancy:",
+  "qa": "هذه علامات تُلاحظ على البطن والأرداف نتيجة زيادة إنتاج هرمونات قشرة الغدة الكظرية أثناء الحمل:",
+  "o": [
+   "Chadwick's sign.",
+   "Quickening.",
+   "Leukorrhea.",
+   "Striae gravidarum."
+  ],
+  "oa": [
+   "علامة تشادويك.",
+   "الارتكاض.",
+   "الإفرازات المهبلية البيضاء.",
+   "علامات تمدد الحمل."
+  ],
+  "c": 3,
+  "e": "Striae gravidarum are fine pinkish white or gray lines that appear on the abdomen, breasts, thighs and buttocks during pregnancy. (Book L888-889.)",
+  "ea": "علامات تمدد الحمل هي خطوط وردية بيضاء أو رمادية تظهر على البطن والثديين والفخذين والأرداف أثناء الحمل. (الكتاب سطر 888-889.)"
+ },
+ {
+  "id": "ob2n223",
+  "t": "t",
+  "tp": "phy",
+  "q": "During pregnancy, white blood cell count increases while red blood cell count decreases.",
+  "qa": "أثناء الحمل، يزداد عدد خلايا الدم البيضاء بينما يقل عدد خلايا الدم الحمراء.",
+  "rp": 3,
+  "v": true,
+  "e": "True — hemodilution lowers hemoglobin, hematocrit and red blood cell count, while white blood cells are increased, especially neutrophils. (Book L1360-1363.)",
+  "ea": "صح — تخفيف الدم يخفض الهيموجلوبين والهيماتوكريت وعدد خلايا الدم الحمراء، بينما تزداد خلايا الدم البيضاء خاصة العدلات. (الكتاب سطر 1360-1363.)"
+ },
+ {
+  "id": "ob2n224",
+  "t": "t",
+  "tp": "abo",
+  "q": "Early bleeding during pregnancy means bleeding before 20 weeks of gestation.",
+  "qa": "النزيف المبكر أثناء الحمل يعني النزيف قبل الأسبوع 20 من الحمل.",
+  "rp": 3,
+  "v": true,
+  "e": "True — bleeding in early pregnancy means bleeding before 20 weeks of gestation. (Book L1866-1869.)",
+  "ea": "صح — النزيف في أوائل الحمل يعني النزيف قبل الأسبوع 20 من الحمل. (الكتاب سطر 1866-1869.)"
+ },
+ {
+  "id": "ob2n225",
+  "t": "t",
+  "tp": "trm",
+  "q": "Antenatal means after delivery.",
+  "qa": "الرعاية قبل الولادة (Antenatal) تعني بعد الولادة.",
+  "rp": 4,
+  "v": false,
+  "e": "False — antenatal means before delivery. (Book L862.)",
+  "ea": "خطأ — الرعاية قبل الولادة تعني قبل الولادة وليس بعدها. (الكتاب سطر 862.)"
+ },
+ {
+  "id": "ob2n226",
+  "t": "t",
+  "tp": "phy",
+  "q": "Near the end of the term, the anterior pituitary gland begins to secrete oxytocin.",
+  "qa": "قرب نهاية الحمل، تبدأ الغدة النخامية الأمامية في إفراز الأوكسيتوسين.",
+  "rp": 2,
+  "v": false,
+  "e": "False — near the end of term the posterior pituitary begins to secrete oxytocin; the anterior pituitary secretes prolactin at birth. (Book L1064-1067.)",
+  "ea": "خطأ — قرب نهاية الحمل تبدأ الغدة النخامية الخلفية في إفراز الأوكسيتوسين؛ أما الأمامية فتفرز البرولاكتين عند الولادة. (الكتاب سطر 1064-1067.)"
+ },
+ {
+  "id": "ob2n227",
+  "t": "c",
+  "tp": "trm",
+  "q": "Complete: Match each term with its correct definition: 1- Eclampsia is ______; 2- Abortion is ______; 3- Normal labor is ______; 4- Implantation is ______.",
+  "qa": "أكمل: صِل كل مصطلح بتعريفه الصحيح: 1- تسمم الحمل (Eclampsia) هو ______؛ 2- الإجهاض (Abortion) هو ______؛ 3- الولادة الطبيعية (Normal labor) هي ______؛ 4- الانغراس (Implantation) هو ______.",
+  "a": "1. A life-threatening complication of pregnancy, characterized by high blood pressure, protein in the urine, seizures or coma; 2. Termination of pregnancy before 20 weeks of gestation; 3. Expulsion of a mature viable fetus, presenting with vertex, through the birth canal spontaneously; 4. The process by which the blastocyst penetrates the superficial layer of the endometrium",
+  "aa": "1. مضاعفة خطيرة للحمل تتميز بارتفاع ضغط الدم ووجود البروتين في البول ونوبات تشنج أو غيبوبة؛ 2. إنهاء الحمل قبل 20 أسبوعًا من الحمل؛ 3. خروج جنين مكتمل قابل للحياة بوضعية الرأس عبر قناة الولادة تلقائيًا؛ 4. العملية التي تخترق بها الكيسة الأريمية الطبقة السطحية لبطانة الرحم",
+  "kw": [
+   [
+    "eclampsia",
+    "life-threatening",
+    "seizures"
+   ],
+   [
+    "abortion",
+    "20 weeks"
+   ],
+   [
+    "normal labor",
+    "vertex",
+    "spontaneously"
+   ],
+   [
+    "implantation",
+    "blastocyst",
+    "endometrium"
+   ]
+  ],
+  "h": "Eclampsia, abortion, normal labor, implantation",
+  "e": "From the El-Qazzaz Bank 2024 matching table. The source table lists 5 rows — row 2 (Reproductive health) has no matching definition in the table and is not a pair, so it is excluded; Implantation is row 5 in the source table, not row 3 as in the NotebookLM listing. The bank's abortion wording 'before 24 weeks' is corrected to 'before 20 weeks' per تصحيح نسا (p.48). Eclampsia agrees with existing kd4; abortion with kd9 (corrected to 20 weeks); normal labor with n310d0/ob310n3.",
+  "ea": "من جدول المطابقة في بنك القزاز 2024. جدول المصدر فيه 5 صفوف — الصف الثاني (الصحة الإنجابية) ليس له تعريف مطابق في الجدول وليس زوجًا، فتم استبعاده؛ والانغراس هو الصف الخامس في جدول المصدر وليس الثالث كما في قائمة النوتبوك. صيغة البنك للإجهاض 'قبل 24 أسبوعًا' صُححت إلى 'قبل 20 أسبوعًا' حسب تصحيح نسا (ص48). تعريف تسمم الحمل مطابق لـ kd4؛ وتعريف الإجهاض مطابق لـ kd9 (مصحح إلى 20 أسبوعًا)؛ وتعريف الولادة الطبيعية مطابق لـ n310d0/ob310n3."
+ },
+ {
+  "id": "ob2n228",
+  "t": "m",
+  "tp": "htn",
+  "q": "All of the following are risk factors of pregnancy induced hypertension (PIH) EXCEPT",
+  "qa": "كل ما يلي من عوامل خطر ارتفاع ضغط الدم الناتج عن الحمل ما عدا",
+  "rp": 1,
+  "o": [
+   "Multiple pregnancies",
+   "Polyhydramnios",
+   "Chronic nephritis",
+   "None of the above"
+  ],
+  "oa": [
+   "الحمل المتعدد",
+   "زيادة السائل الأمنيوسي",
+   "التهاب الكلى المزمن",
+   "لا شيء مما سبق"
+  ],
+  "c": 3,
+  "e": "None of the above: the book's own list of PIH risk factors (L1608-1614) explicitly includes chronic nephritis, polyhydramnios and multiple pregnancies, so all three options are real risk factors. NotebookLM's answer D is an inference from the source's risk-factor list, not a printed marked answer (the key option was unprinted/cut in El-Husseiny p.20) — but the ministry book's list independently confirms it.",
+  "ea": "لا شيء مما سبق: قائمة الكتاب نفسها لعوامل خطر ارتفاع ضغط الدم الناتج عن الحمل (سطر 1608-1614) تشمل صراحةً التهاب الكلى المزمن وزيادة السائل الأمنيوسي والحمل المتعدد، فكل الاختيارات الثلاثة عوامل خطر حقيقية. وإجابة نوتبوك D استنتاج من قائمة عوامل الخطر في المصدر، وليست إجابة معلَّمة مطبوعة (خيار الإجابة كان غير مطبوع/مقصوصًا في الحسيني ص 20) — لكن قائمة كتاب الوزارة تؤكدها بشكل مستقل."
+ },
+ {
+  "id": "ob2n229",
+  "t": "m",
+  "tp": "apb",
+  "q": "Classification of late pregnancy complications includes the following except:",
+  "qa": "تصنيف مضاعفات أواخر الحمل يشمل ما يلي ما عدا:",
+  "rp": 5,
+  "o": [
+   "Placenta previa",
+   "Vasa previa",
+   "Abruptio placenta",
+   "Abortion"
+  ],
+  "oa": [
+   "المشيمة المنزاحة",
+   "الأوعية المنزاحة",
+   "انفصال المشيمة المبكر",
+   "الإجهاض"
+  ],
+  "c": 3,
+  "e": "The correct answer is Abortion, because abortion causes bleeding in early pregnancy, not late pregnancy. Stem-wording variant of ob2n83 (same options and answer).",
+  "ea": "الإجابة الصحيحة هي الإجهاض، لأن الإجهاض يسبب النزيف في بداية الحمل وليس في أواخر الحمل."
  }
 ]
