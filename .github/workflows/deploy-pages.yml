@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "next-source/**"
+      - "data/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 permissions:
