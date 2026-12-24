@@ -45,7 +45,11 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
 
   if (!inited.current) {
     inited.current = true;
-    const picks = n >= pool.length ? shuffle(pool) : pick(pool, n);
+    // Most-repeated first: questions with repeat data (rp > 0) come first,
+    // highest rp first, then the rest shuffled as before (weighted pick when sampling).
+    const rep = shuffle(pool.filter((q) => (q.rp || 0) > 0)).sort((a, b) => (b.rp || 0) - (a.rp || 0));
+    const rest = pool.filter((q) => !(q.rp || 0));
+    const picks = n >= pool.length ? [...rep, ...shuffle(rest)] : [...rep.slice(0, n), ...pick(rest, Math.max(0, n - rep.length))];
     picks.forEach((q) => { origMap.current[q.id] = q; });
     const queue = picks.map((q) => prepare(q));
     let secs = 0; queue.forEach((q) => (secs += meta.TYPES[q.t].sec));
