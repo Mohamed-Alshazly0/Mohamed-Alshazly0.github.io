@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SITE = 'https://rafiq-nursing.com';
+const SITE = 'https://mohamed-alshazly0.github.io';
 const OUT = path.join(process.cwd(), 'out');
 const BASE = path.join(OUT, 'index.html');
 
