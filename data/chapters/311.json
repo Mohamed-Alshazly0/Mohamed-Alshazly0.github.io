@@ -1,1 +1,1072 @@
-[{"id":"n311m0","t":"m","tp":"nc1","q":"Vital signs: the FHR in the active phase is checked every:","qa":"متابعة نبض الجنين في الطور النشط كل:","o":["30 minutes","2 hours","4 hours","8 hours"],"oa":["30 دقيقة","ساعتين","4 ساعات","8 ساعات"],"c":0,"e":"FHR every 2 hours in latent phase and every 30 minutes in active phase.","ea":"كل ساعتين في الكامن وكل 30 دقيقة في النشط."},{"id":"n311m1","t":"m","tp":"nc1","q":"Which position should be avoided in labor?","qa":"أي وضع يجب تجنبه أثناء الولادة؟","o":["Walking","Kneeling","Supine","Hands and knees"],"oa":["المشي","الركوع","الاستلقاء على الظهر","اليدين والركبتين"],"c":2,"e":"Supine and sitting may interfere with placental blood flow.","ea":"قد يعيق تدفق دم المشيمة."},{"id":"n311m2","t":"m","tp":"nc1","q":"Tachycardia in fetal distress means FHR more than:","qa":"سرعة قلب الجنين في ضائقة الجنين تعني أكثر من:","o":["100","120","140","160"],"oa":["100","120","140","160"],"c":3,"e":"More than 160 b/min.","ea":"أكثر من 160 نبضة/دقيقة."},{"id":"n311m3","t":"m","tp":"nc2","q":"The newborn's cord is ligated at what distance from the umbilicus?","qa":"يربط الحبل السري على بعد كم من السرة؟","o":["0.5 cm","2-3 cm","10 cm","15 cm"],"oa":["0.5 سم","2-3 سم","10 سم","15 سم"],"c":1,"e":"Two ligatures 2-3 cm from the umbilicus; cut distal to the second.","ea":"2-3 سم."},{"id":"n311m4","t":"m","tp":"nc2","q":"Drops used for the eyes of the newborn:","qa":"القطرة المستخدمة لعين المولود:","o":["Penicillin or tetracycline","Atropine","Saline only","Steroids"],"oa":["بنسلين أو تتراسيكلين","أتروبين","محلول ملحي فقط","كورتيزون"],"c":0,"e":"To prevent eye infection.","ea":"لمنع عدوى العين."},{"id":"n311m5","t":"m","tp":"nc3","q":"Normal blood loss at delivery is:","qa":"الفقد الدموي الطبيعي عند الولادة:","o":["50-100 ml","200-600 ml","1000-1500 ml","2 liters"],"oa":["50-100 مل","200-600 مل","1000-1500 مل","لتران"],"c":1,"e":"200-600 ml.","ea":"200-600 مل."},{"id":"n311m6","t":"m","tp":"nc3","q":"In the fourth stage, a boggy fundus should be:","qa":"في المرحلة الرابعة، الرحم الرخو يجب:","o":["Massaged every 15 minutes until firm","Left alone","Pressed once a day","Heated"],"oa":["تدليكه كل 15 دقيقة حتى يتصلب","تركه","الضغط مرة يوميًا","تسخينه"],"c":0,"e":"If firm, no massage is needed.","ea":"إذا كان صلبًا لا حاجة للتدليك."},{"id":"n311m7","t":"m","tp":"nc3","q":"The ideal time for early family attachment is:","qa":"الوقت الأمثل للارتباط الأسري المبكر:","o":["1 hour after birth","6 hours","24 hours","3 days"],"oa":["ساعة بعد الولادة","6 ساعات","24 ساعة","3 أيام"],"c":0,"e":"One hour after birth.","ea":"بعد ساعة."},{"id":"n311t0","t":"t","tp":"nca","q":"The mother should be encouraged to eat a soft diet and fluids in early labor.","qa":"تشجع الأم على غذاء طري وسوائل في بداية الولادة.","v":true,"e":"For example jelly, honey, juice, milk.","ea":"مثل الجيلي والعسل والعصير واللبن."},{"id":"n311t1","t":"t","tp":"nc1","q":"The bladder is catheterized routinely in labor.","qa":"تتم قسطرة المثانة روتينيًا أثناء الولادة.","v":false,"e":"Only if the woman cannot void after nursing measures fail.","ea":"فقط إذا لم تستطع التبول."},{"id":"n311t2","t":"t","tp":"nc2","q":"The lithotomy position makes aseptic technique easier.","qa":"وضع الليثوتومي ييسر التعقيم.","v":true,"e":"One of its advantages.","ea":"من مزاياه."},{"id":"n311t3","t":"t","tp":"nc2","q":"The Apgar score is done at 1 and 5 minutes.","qa":"يجرى أبجار عند 1 و5 دقائق.","v":true,"e":"Five parameters.","ea":"خمسة عناصر."},{"id":"n311t4","t":"t","tp":"nc3","q":"A distended bladder increases uterine bleeding after delivery.","qa":"امتلاء المثانة يزيد نزف الرحم بعد الولادة.","v":true,"e":"Catheterize for retention when necessary.","ea":"تتم القسطرة عند الاحتباس."},{"id":"n311s0","t":"s","tp":"nca","q":"What does the history taking at admission to labor include?","qa":"ماذا يشمل أخذ التاريخ المرضي عند دخول الولادة؟","a":"Personal history (name, age, address); lifestyle; medical history (cardiac, liver, renal disease); family history (twins, diabetes, hypertension, congenital malformation); surgical history; obstetric history (LMP, EDD, gravidity, parity, previous pregnancies and deliveries); history of current labor (onset, frequency, duration, intensity of contractions, show, status of membranes).","aa":"التاريخ الشخصي؛ نمط الحياة؛ التاريخ المرضي؛ التاريخ العائلي؛ التاريخ الجراحي؛ التاريخ التوليدي (آخر دورة والموعد المتوقع وعدد مرات الحمل والولادة)؛ تاريخ الولادة الحالية (البداية وتكرار وطول وشدة الانقباضات والشو وحالة الأغشية).","kw":[["personal"],["medical"],["family"],["surgical"],["obstetric","lmp"],["current labor","membranes","contractions"]],"h":"Personal, medical, family, surgical, obstetric, current"},{"id":"n311s1","t":"s","tp":"nca","q":"Mention the contraindications of vaginal examination in labor.","qa":"اذكر موانع الفحص المهبلي أثناء الولادة.","a":"Antepartum hemorrhage, premature rupture of membranes, cord prolapse, urinary tract infection, previous history of abortion, obstructed labor.","aa":"نزيف ما قبل الولادة، تمزق الأغشية المبكر، هبوط الحبل السري، عدوى المسالك البولية، تاريخ إجهاض سابق، الولادة المتعسرة.","kw":[["antepartum","hemorrhage"],["rupture of membrane","premature"],["cord prolapse"],["urinary"],["abortion"],["obstructed"]],"h":"Bleeding, PROM, cord prolapse, UTI, abortion, obstruction"},{"id":"n311s2","t":"s","tp":"nca","q":"Mention the investigations done on admission in labor.","qa":"اذكر الفحوصات التي تجرى عند دخول الولادة.","a":"Hematology (Hb, Rh and blood group) and urine analysis (glucose, acetone and albumin).","aa":"تحاليل الدم (الهيموجلوبين والعامل الريزيسي وفصيلة الدم) وتحليل البول (سكر وأسيتون وألبومين).","kw":[["hb","hematology"],["rh","blood group"],["urine","glucose","albumin","acetone"]],"h":"Hb, Rh, blood group, urine"},{"id":"n311s3","t":"s","tp":"nc1","q":"Mention the comfort measures in the first stage of labor.","qa":"اذكر إجراءات الراحة في المرحلة الأولى من الولادة.","a":"Ambulation and position changes (avoid supine and sitting positions); voiding every 2 hours; general hygiene (shower or warm bath, mouth care, keep clothes and bed dry); soft diet and fluids (jelly, honey, juice, milk); pain relief measures.","aa":"المشي وتغيير الأوضاع (تجنب الاستلقاء على الظهر والجلوس)؛ التبول كل ساعتين؛ النظافة العامة؛ غذاء طري وسوائل؛ وسائل تخفيف الألم.","kw":[["ambulation","position"],["void","2 hours"],["hygiene","shower","bath"],["soft diet","fluid"],["pain"]],"h":"Move, void, hygiene, soft diet, pain relief"},{"id":"n311s4","t":"s","tp":"nc1","q":"Why should the woman void every 2 hours in labor?","qa":"لماذا تُشجع الأم على التبول كل ساعتين أثناء الولادة؟","a":"A distended bladder may impede descent of the presenting part, inhibit uterine contractions, and lead to decreased bladder tone or atony after birth.","aa":"لأن المثانة الممتلئة قد تعيق هبوط الجزء المتقدم وتثبط الانقباضات وتؤدي لضعف المثانة بعد الولادة.","kw":[["impede","descent"],["inhibit","contractions"],["atony","bladder tone"]],"h":"Full bladder blocks descent"},{"id":"n311s5","t":"s","tp":"nc1","q":"Mention the non-pharmacological pain relief measures in labor.","qa":"اذكر وسائل تخفيف الألم غير الدوائية أثناء الولادة.","a":"Continuous labor support, hydrotherapy, ambulation and position changes, acupuncture and acupressure, attention focusing and imagery, therapeutic touch and massage, breathing techniques and effleurage.","aa":"الدعم المستمر، العلاج بالماء، المشي وتغيير الأوضاع، الوخز والضغط بالإبر، تركيز الانتباه والتخيل، اللمس العلاجي والتدليك، تقنيات التنفس والتدليك الخفيف.","kw":[["support"],["hydrotherapy"],["position"],["acupressure","acupuncture"],["imagery"],["massage"],["breathing"]],"h":"Support, water, position, pressure, breathing"},{"id":"n311s6","t":"s","tp":"nc1","q":"Mention the three parts of the partograph.","qa":"اذكر أجزاء البارتوجراف الثلاثة.","a":"Part I fetal condition (fetal heart rate, membranes and liquor, moulding); Part II progress of labor (cervical dilatation, descent of the head, uterine contractions); Part III maternal condition (drugs, IV fluids and oxytocin; pulse, BP and temperature; urine volume, protein and acetone).","aa":"الجزء 1 حالة الجنين (نبض الجنين، الأغشية والسائل، تشكل الرأس)؛ الجزء 2 تقدم الولادة (توسع العنق، هبوط الرأس، الانقباضات)؛ الجزء 3 حالة الأم (الأدوية والسوائل والأوكسيتوسين؛ النبض والضغط والحرارة؛ البول).","kw":[["fetal","heart rate"],["progress","dilatation"],["maternal","pulse"]],"h":"Fetal, progress, maternal"},{"id":"n311s7","t":"s","tp":"nc1","q":"Mention the signs of fetal distress and maternal distress in labor.","qa":"اذكر علامات ضائقة الجنين وضائقة الأم أثناء الولادة.","a":"Fetal: bradycardia (less than 100 b/min), tachycardia (more than 160 b/min), meconium-stained amniotic fluid in cephalic presentation, excessive caput succedaneum. Maternal: flushed face, rapid pulse, epigastric pain, rapid respiration, temperature 38 C, dark vomiting, headache, ketone bodies in urine.","aa":"الجنين: بطء القلب (أقل من 100) وسرعته (أكثر من 160) وسائل أمنيوسي ملوث بالعقي مع العرض الرأسي وكابوت زائد. الأم: احمرار الوجه وسرعة النبض وألم أعلى البطن وسرعة التنفس وحرارة 38 وقيء داكن وصداع وكيتونات في البول.","kw":[["bradycardia","100"],["tachycardia","160"],["meconium"],["caput"],["flushing","flushed"],["epigastric"],["ketone"]],"h":"FHR <100 or >160, meconium; flush, fever, ketones"},{"id":"n311s8","t":"s","tp":"nc2","q":"Why is the lithotomy position used in the second stage of labor?","qa":"لماذا يستخدم وضع الليثوتومي في المرحلة الثانية؟","a":"It helps pushing be more effective, lets the woman rest between contractions, makes FHS easy to hear, makes aseptic technique easier, needs no change of position for the 3rd stage, and gives the attendant a better view of the woman's facial expression.","aa":"يجعل الدفع أكثر فاعلية، ويسمح بالراحة بين الانقباضات، وييسر سماع نبض الجنين والتعقيم، ولا يحتاج لتغيير الوضع في المرحلة الثالثة، ويتيح رؤية تعبيرات وجه الأم.","kw":[["pushing"],["rest"],["fhs","heart"],["aseptic"],["3rd stage","third stage"],["facial"]],"h":"Better push, rest, FHS, asepsis"},{"id":"n311s9","t":"s","tp":"nc2","q":"Mention the observations done on the mother and fetus in the second stage.","qa":"اذكر المراقبة للأم والجنين في المرحلة الثانية.","a":"Check the FHS after every contraction; take BP every quarter hour; check pulse every other contraction; observe for bleeding; watch for meconium in non-breech presentation.","aa":"فحص نبض الجنين بعد كل انقباض؛ قياس الضغط كل ربع ساعة؛ النبض كل انقباضين؛ مراقبة النزف؛ ملاحظة العقي في غير العرض المقعدي.","kw":[["fhs","heart"],["bp","quarter","1/4"],["pulse"],["bleeding"],["meconium"]],"h":"FHS, BP, pulse, bleeding, meconium"},{"id":"n311s10","t":"s","tp":"nc2","q":"Describe the nursing role in receiving the newborn.","qa":"اوصف دور الممرضة في استقبال المولود.","a":"Warmth (dry the newborn, radiant heat); respiration (Trendelenburg position, suction of mouth and nose, Apgar score); cord care (two silk ligatures or plastic clamps 2-3 cm from the umbilicus, cut distal to the second); eye care (warm water, penicillin or tetracycline drops); newborn identification (ID bands, footprints or mother's fingerprint).","aa":"الدفء (تجفيف المولود ومصدر حرارة)؛ التنفس (وضع ترندلنبرج وشفط الفم والأنف ومقياس أبجار)؛ الحبل (رباطان حريريان أو مشبكان 2-3 سم من السرة والقطع بعد الثاني)؛ العين (ماء دافئ وقطرة بنسلين أو تتراسيكلين)؛ تحديد الهوية (أساور وبصمة القدم أو بصمة الأم).","kw":[["warm","dry"],["suction","trendelenburg","apgar"],["ligature","clamp","2"],["eye","penicillin","tetracycline"],["identification","id band","footprint"]],"h":"Warm, breathe, cord, eyes, ID"},{"id":"n311s11","t":"s","tp":"nc3","q":"Mention the nursing care during the third stage of labor.","qa":"اذكر الرعاية التمريضية أثناء المرحلة الثالثة.","a":"Assist with placental delivery; inspect the placenta for any missing lobe and the membranes for completeness; examine the cord (2 arteries, 1 vein); give oxytocic as ordered; help repair the episiotomy; be ready for blood or IV fluids; assess uterine contractility and fundal height and firmness; estimate blood loss (normal 200-600 ml); perineal care and sterile pad; health education.","aa":"المساعدة في ولادة المشيمة؛ فحص المشيمة لأي فص ناقص والأغشية؛ فحص الحبل؛ إعطاء الأوكسيتوسين؛ المساعدة في خياطة الإبيزيوتومي؛ الاستعداد للدم والسوائل؛ تقييم انقباض الرحم وارتفاعه وصلابته؛ تقدير الفقد الدموي (200-600 مل)؛ العناية بالعجان وفوطة معقمة؛ التثقيف الصحي.","kw":[["placenta","missing"],["oxytocic"],["episiotomy"],["fundus","contractil"],["200","600","blood loss"],["perineal"]],"h":"Inspect placenta, oxytocic, fundus, blood loss"},{"id":"n311s12","t":"s","tp":"nc3","q":"Describe the nursing role during the fourth stage of labor.","qa":"اوصف دور الممرضة في المرحلة الرابعة.","a":"Vital signs every 15 minutes in the first hour; assess the uterine fundus with each (firm, midline, below the umbilicus; massage every 15 minutes if boggy); assess lochia; check the perineum for hematoma (REEDA); watch danger signs (severe perineal pain, rapid pulse with hypotension, severe headache, distended bladder); comfort measures, hygiene, ice packs, analgesia, warmth, voiding, psychological support; promote early family attachment (ideal at one hour after birth).","aa":"العلامات الحيوية كل 15 دقيقة في الساعة الأولى؛ تقييم الرحم (صلب في المنتصف تحت السرة؛ تدليك كل 15 دقيقة إذا كان رخوًا)؛ تقييم الإفرازات؛ فحص العجان؛ مراقبة علامات الخطر؛ الراحة والنظافة وكمادات الثلج والمسكنات والدفء والتبول والدعم النفسي؛ تعزيز الارتباط الأسري (الأفضل بعد ساعة).","kw":[["15 minutes","vital signs"],["fundus","firm"],["lochia"],["hematoma","reeda","perineal"],["danger","headache"],["ice","analgesia","warmth"],["attachment"]],"h":"VS q15, fundus, lochia, perineum, comfort, bonding"}]
+[
+ {
+  "id": "n311m0",
+  "t": "m",
+  "tp": "nc1",
+  "q": "Vital signs: the FHR in the active phase is checked every:",
+  "qa": "متابعة نبض الجنين في الطور النشط كل:",
+  "o": [
+   "30 minutes",
+   "2 hours",
+   "4 hours",
+   "8 hours"
+  ],
+  "oa": [
+   "30 دقيقة",
+   "ساعتين",
+   "4 ساعات",
+   "8 ساعات"
+  ],
+  "c": 0,
+  "e": "FHR every 2 hours in latent phase and every 30 minutes in active phase.",
+  "ea": "كل ساعتين في الكامن وكل 30 دقيقة في النشط."
+ },
+ {
+  "id": "n311m1",
+  "t": "m",
+  "tp": "nc1",
+  "q": "Which position should be avoided in labor?",
+  "qa": "أي وضع يجب تجنبه أثناء الولادة؟",
+  "o": [
+   "Walking",
+   "Kneeling",
+   "Supine",
+   "Hands and knees"
+  ],
+  "oa": [
+   "المشي",
+   "الركوع",
+   "الاستلقاء على الظهر",
+   "اليدين والركبتين"
+  ],
+  "c": 2,
+  "e": "Supine and sitting may interfere with placental blood flow.",
+  "ea": "قد يعيق تدفق دم المشيمة."
+ },
+ {
+  "id": "n311m2",
+  "t": "m",
+  "tp": "nc1",
+  "q": "Tachycardia in fetal distress means FHR more than:",
+  "qa": "سرعة قلب الجنين في ضائقة الجنين تعني أكثر من:",
+  "o": [
+   "100",
+   "120",
+   "140",
+   "160"
+  ],
+  "oa": [
+   "100",
+   "120",
+   "140",
+   "160"
+  ],
+  "c": 3,
+  "e": "More than 160 b/min.",
+  "ea": "أكثر من 160 نبضة/دقيقة."
+ },
+ {
+  "id": "n311m3",
+  "t": "m",
+  "tp": "nc2",
+  "q": "The newborn's cord is ligated at what distance from the umbilicus?",
+  "qa": "يربط الحبل السري على بعد كم من السرة؟",
+  "o": [
+   "0.5 cm",
+   "2-3 cm",
+   "10 cm",
+   "15 cm"
+  ],
+  "oa": [
+   "0.5 سم",
+   "2-3 سم",
+   "10 سم",
+   "15 سم"
+  ],
+  "c": 1,
+  "e": "Two ligatures 2-3 cm from the umbilicus; cut distal to the second.",
+  "ea": "2-3 سم."
+ },
+ {
+  "id": "n311m4",
+  "t": "m",
+  "tp": "nc2",
+  "q": "Drops used for the eyes of the newborn:",
+  "qa": "القطرة المستخدمة لعين المولود:",
+  "o": [
+   "Penicillin or tetracycline",
+   "Atropine",
+   "Saline only",
+   "Steroids"
+  ],
+  "oa": [
+   "بنسلين أو تتراسيكلين",
+   "أتروبين",
+   "محلول ملحي فقط",
+   "كورتيزون"
+  ],
+  "c": 0,
+  "e": "To prevent eye infection.",
+  "ea": "لمنع عدوى العين."
+ },
+ {
+  "id": "n311m5",
+  "t": "m",
+  "tp": "nc3",
+  "q": "Normal blood loss at delivery is:",
+  "qa": "الفقد الدموي الطبيعي عند الولادة:",
+  "o": [
+   "50-100 ml",
+   "200-600 ml",
+   "1000-1500 ml",
+   "2 liters"
+  ],
+  "oa": [
+   "50-100 مل",
+   "200-600 مل",
+   "1000-1500 مل",
+   "لتران"
+  ],
+  "c": 1,
+  "e": "200-600 ml.",
+  "ea": "200-600 مل."
+ },
+ {
+  "id": "n311m6",
+  "t": "m",
+  "tp": "nc3",
+  "q": "In the fourth stage, a boggy fundus should be:",
+  "qa": "في المرحلة الرابعة، الرحم الرخو يجب:",
+  "o": [
+   "Massaged every 15 minutes until firm",
+   "Left alone",
+   "Pressed once a day",
+   "Heated"
+  ],
+  "oa": [
+   "تدليكه كل 15 دقيقة حتى يتصلب",
+   "تركه",
+   "الضغط مرة يوميًا",
+   "تسخينه"
+  ],
+  "c": 0,
+  "e": "If firm, no massage is needed.",
+  "ea": "إذا كان صلبًا لا حاجة للتدليك."
+ },
+ {
+  "id": "n311m7",
+  "t": "m",
+  "tp": "nc3",
+  "q": "The ideal time for early family attachment is:",
+  "qa": "الوقت الأمثل للارتباط الأسري المبكر:",
+  "o": [
+   "1 hour after birth",
+   "6 hours",
+   "24 hours",
+   "3 days"
+  ],
+  "oa": [
+   "ساعة بعد الولادة",
+   "6 ساعات",
+   "24 ساعة",
+   "3 أيام"
+  ],
+  "c": 0,
+  "e": "One hour after birth.",
+  "ea": "بعد ساعة."
+ },
+ {
+  "id": "n311t0",
+  "t": "t",
+  "tp": "nca",
+  "q": "The mother should be encouraged to eat a soft diet and fluids in early labor.",
+  "qa": "تشجع الأم على غذاء طري وسوائل في بداية الولادة.",
+  "v": true,
+  "e": "For example jelly, honey, juice, milk.",
+  "ea": "مثل الجيلي والعسل والعصير واللبن."
+ },
+ {
+  "id": "n311t1",
+  "t": "t",
+  "tp": "nc1",
+  "q": "The bladder is catheterized routinely in labor.",
+  "qa": "تتم قسطرة المثانة روتينيًا أثناء الولادة.",
+  "v": false,
+  "e": "Only if the woman cannot void after nursing measures fail.",
+  "ea": "فقط إذا لم تستطع التبول."
+ },
+ {
+  "id": "n311t2",
+  "t": "t",
+  "tp": "nc2",
+  "q": "The lithotomy position makes aseptic technique easier.",
+  "qa": "وضع الليثوتومي ييسر التعقيم.",
+  "v": true,
+  "e": "One of its advantages.",
+  "ea": "من مزاياه."
+ },
+ {
+  "id": "n311t3",
+  "t": "t",
+  "tp": "nc2",
+  "q": "The Apgar score is done at 1 and 5 minutes.",
+  "qa": "يجرى أبجار عند 1 و5 دقائق.",
+  "v": true,
+  "e": "Five parameters.",
+  "ea": "خمسة عناصر."
+ },
+ {
+  "id": "n311t4",
+  "t": "t",
+  "tp": "nc3",
+  "q": "A distended bladder increases uterine bleeding after delivery.",
+  "qa": "امتلاء المثانة يزيد نزف الرحم بعد الولادة.",
+  "v": true,
+  "e": "Catheterize for retention when necessary.",
+  "ea": "تتم القسطرة عند الاحتباس."
+ },
+ {
+  "id": "n311s0",
+  "t": "s",
+  "tp": "nca",
+  "q": "What does the history taking at admission to labor include?",
+  "qa": "ماذا يشمل أخذ التاريخ المرضي عند دخول الولادة؟",
+  "a": "Personal history (name, age, address); lifestyle; medical history (cardiac, liver, renal disease); family history (twins, diabetes, hypertension, congenital malformation); surgical history; obstetric history (LMP, EDD, gravidity, parity, previous pregnancies and deliveries); history of current labor (onset, frequency, duration, intensity of contractions, show, status of membranes).",
+  "aa": "التاريخ الشخصي؛ نمط الحياة؛ التاريخ المرضي؛ التاريخ العائلي؛ التاريخ الجراحي؛ التاريخ التوليدي (آخر دورة والموعد المتوقع وعدد مرات الحمل والولادة)؛ تاريخ الولادة الحالية (البداية وتكرار وطول وشدة الانقباضات والشو وحالة الأغشية).",
+  "kw": [
+   [
+    "personal"
+   ],
+   [
+    "medical"
+   ],
+   [
+    "family"
+   ],
+   [
+    "surgical"
+   ],
+   [
+    "obstetric",
+    "lmp"
+   ],
+   [
+    "current labor",
+    "membranes",
+    "contractions"
+   ]
+  ],
+  "h": "Personal, medical, family, surgical, obstetric, current"
+ },
+ {
+  "id": "n311s1",
+  "t": "s",
+  "tp": "nca",
+  "q": "Mention the contraindications of vaginal examination in labor.",
+  "qa": "اذكر موانع الفحص المهبلي أثناء الولادة.",
+  "a": "Antepartum hemorrhage, premature rupture of membranes, cord prolapse, urinary tract infection, previous history of abortion, obstructed labor.",
+  "aa": "نزيف ما قبل الولادة، تمزق الأغشية المبكر، هبوط الحبل السري، عدوى المسالك البولية، تاريخ إجهاض سابق، الولادة المتعسرة.",
+  "kw": [
+   [
+    "antepartum",
+    "hemorrhage"
+   ],
+   [
+    "rupture of membrane",
+    "premature"
+   ],
+   [
+    "cord prolapse"
+   ],
+   [
+    "urinary"
+   ],
+   [
+    "abortion"
+   ],
+   [
+    "obstructed"
+   ]
+  ],
+  "h": "Bleeding, PROM, cord prolapse, UTI, abortion, obstruction"
+ },
+ {
+  "id": "n311s2",
+  "t": "s",
+  "tp": "nca",
+  "q": "Mention the investigations done on admission in labor.",
+  "qa": "اذكر الفحوصات التي تجرى عند دخول الولادة.",
+  "a": "Hematology (Hb, Rh and blood group) and urine analysis (glucose, acetone and albumin).",
+  "aa": "تحاليل الدم (الهيموجلوبين والعامل الريزيسي وفصيلة الدم) وتحليل البول (سكر وأسيتون وألبومين).",
+  "kw": [
+   [
+    "hb",
+    "hematology"
+   ],
+   [
+    "rh",
+    "blood group"
+   ],
+   [
+    "urine",
+    "glucose",
+    "albumin",
+    "acetone"
+   ]
+  ],
+  "h": "Hb, Rh, blood group, urine"
+ },
+ {
+  "id": "n311s3",
+  "t": "s",
+  "tp": "nc1",
+  "q": "Mention the comfort measures in the first stage of labor.",
+  "qa": "اذكر إجراءات الراحة في المرحلة الأولى من الولادة.",
+  "a": "Ambulation and position changes (avoid supine and sitting positions); voiding every 2 hours; general hygiene (shower or warm bath, mouth care, keep clothes and bed dry); soft diet and fluids (jelly, honey, juice, milk); pain relief measures.",
+  "aa": "المشي وتغيير الأوضاع (تجنب الاستلقاء على الظهر والجلوس)؛ التبول كل ساعتين؛ النظافة العامة؛ غذاء طري وسوائل؛ وسائل تخفيف الألم.",
+  "kw": [
+   [
+    "ambulation",
+    "position"
+   ],
+   [
+    "void",
+    "2 hours"
+   ],
+   [
+    "hygiene",
+    "shower",
+    "bath"
+   ],
+   [
+    "soft diet",
+    "fluid"
+   ],
+   [
+    "pain"
+   ]
+  ],
+  "h": "Move, void, hygiene, soft diet, pain relief"
+ },
+ {
+  "id": "n311s4",
+  "t": "s",
+  "tp": "nc1",
+  "q": "Why should the woman void every 2 hours in labor?",
+  "qa": "لماذا تُشجع الأم على التبول كل ساعتين أثناء الولادة؟",
+  "a": "A distended bladder may impede descent of the presenting part, inhibit uterine contractions, and lead to decreased bladder tone or atony after birth.",
+  "aa": "لأن المثانة الممتلئة قد تعيق هبوط الجزء المتقدم وتثبط الانقباضات وتؤدي لضعف المثانة بعد الولادة.",
+  "kw": [
+   [
+    "impede",
+    "descent"
+   ],
+   [
+    "inhibit",
+    "contractions"
+   ],
+   [
+    "atony",
+    "bladder tone"
+   ]
+  ],
+  "h": "Full bladder blocks descent"
+ },
+ {
+  "id": "n311s5",
+  "t": "s",
+  "tp": "nc1",
+  "q": "Mention the non-pharmacological pain relief measures in labor.",
+  "qa": "اذكر وسائل تخفيف الألم غير الدوائية أثناء الولادة.",
+  "a": "Continuous labor support, hydrotherapy, ambulation and position changes, acupuncture and acupressure, attention focusing and imagery, therapeutic touch and massage, breathing techniques and effleurage.",
+  "aa": "الدعم المستمر، العلاج بالماء، المشي وتغيير الأوضاع، الوخز والضغط بالإبر، تركيز الانتباه والتخيل، اللمس العلاجي والتدليك، تقنيات التنفس والتدليك الخفيف.",
+  "kw": [
+   [
+    "support"
+   ],
+   [
+    "hydrotherapy"
+   ],
+   [
+    "position"
+   ],
+   [
+    "acupressure",
+    "acupuncture"
+   ],
+   [
+    "imagery"
+   ],
+   [
+    "massage"
+   ],
+   [
+    "breathing"
+   ]
+  ],
+  "h": "Support, water, position, pressure, breathing"
+ },
+ {
+  "id": "n311s6",
+  "t": "s",
+  "tp": "nc1",
+  "q": "Mention the three parts of the partograph.",
+  "qa": "اذكر أجزاء البارتوجراف الثلاثة.",
+  "a": "Part I fetal condition (fetal heart rate, membranes and liquor, moulding); Part II progress of labor (cervical dilatation, descent of the head, uterine contractions); Part III maternal condition (drugs, IV fluids and oxytocin; pulse, BP and temperature; urine volume, protein and acetone).",
+  "aa": "الجزء 1 حالة الجنين (نبض الجنين، الأغشية والسائل، تشكل الرأس)؛ الجزء 2 تقدم الولادة (توسع العنق، هبوط الرأس، الانقباضات)؛ الجزء 3 حالة الأم (الأدوية والسوائل والأوكسيتوسين؛ النبض والضغط والحرارة؛ البول).",
+  "kw": [
+   [
+    "fetal",
+    "heart rate"
+   ],
+   [
+    "progress",
+    "dilatation"
+   ],
+   [
+    "maternal",
+    "pulse"
+   ]
+  ],
+  "h": "Fetal, progress, maternal"
+ },
+ {
+  "id": "n311s7",
+  "t": "s",
+  "tp": "nc1",
+  "q": "Mention the signs of fetal distress and maternal distress in labor.",
+  "qa": "اذكر علامات ضائقة الجنين وضائقة الأم أثناء الولادة.",
+  "a": "Fetal: bradycardia (less than 100 b/min), tachycardia (more than 160 b/min), meconium-stained amniotic fluid in cephalic presentation, excessive caput succedaneum. Maternal: flushed face, rapid pulse, epigastric pain, rapid respiration, temperature 38 C, dark vomiting, headache, ketone bodies in urine.",
+  "aa": "الجنين: بطء القلب (أقل من 100) وسرعته (أكثر من 160) وسائل أمنيوسي ملوث بالعقي مع العرض الرأسي وكابوت زائد. الأم: احمرار الوجه وسرعة النبض وألم أعلى البطن وسرعة التنفس وحرارة 38 وقيء داكن وصداع وكيتونات في البول.",
+  "kw": [
+   [
+    "bradycardia",
+    "100"
+   ],
+   [
+    "tachycardia",
+    "160"
+   ],
+   [
+    "meconium"
+   ],
+   [
+    "caput"
+   ],
+   [
+    "flushing",
+    "flushed"
+   ],
+   [
+    "epigastric"
+   ],
+   [
+    "ketone"
+   ]
+  ],
+  "h": "FHR <100 or >160, meconium; flush, fever, ketones"
+ },
+ {
+  "id": "n311s8",
+  "t": "s",
+  "tp": "nc2",
+  "q": "Why is the lithotomy position used in the second stage of labor?",
+  "qa": "لماذا يستخدم وضع الليثوتومي في المرحلة الثانية؟",
+  "a": "It helps pushing be more effective, lets the woman rest between contractions, makes FHS easy to hear, makes aseptic technique easier, needs no change of position for the 3rd stage, and gives the attendant a better view of the woman's facial expression.",
+  "aa": "يجعل الدفع أكثر فاعلية، ويسمح بالراحة بين الانقباضات، وييسر سماع نبض الجنين والتعقيم، ولا يحتاج لتغيير الوضع في المرحلة الثالثة، ويتيح رؤية تعبيرات وجه الأم.",
+  "kw": [
+   [
+    "pushing"
+   ],
+   [
+    "rest"
+   ],
+   [
+    "fhs",
+    "heart"
+   ],
+   [
+    "aseptic"
+   ],
+   [
+    "3rd stage",
+    "third stage"
+   ],
+   [
+    "facial"
+   ]
+  ],
+  "h": "Better push, rest, FHS, asepsis"
+ },
+ {
+  "id": "n311s9",
+  "t": "s",
+  "tp": "nc2",
+  "q": "Mention the observations done on the mother and fetus in the second stage.",
+  "qa": "اذكر المراقبة للأم والجنين في المرحلة الثانية.",
+  "a": "Check the FHS after every contraction; take BP every quarter hour; check pulse every other contraction; observe for bleeding; watch for meconium in non-breech presentation.",
+  "aa": "فحص نبض الجنين بعد كل انقباض؛ قياس الضغط كل ربع ساعة؛ النبض كل انقباضين؛ مراقبة النزف؛ ملاحظة العقي في غير العرض المقعدي.",
+  "kw": [
+   [
+    "fhs",
+    "heart"
+   ],
+   [
+    "bp",
+    "quarter",
+    "1/4"
+   ],
+   [
+    "pulse"
+   ],
+   [
+    "bleeding"
+   ],
+   [
+    "meconium"
+   ]
+  ],
+  "h": "FHS, BP, pulse, bleeding, meconium"
+ },
+ {
+  "id": "n311s10",
+  "t": "s",
+  "tp": "nc2",
+  "q": "Describe the nursing role in receiving the newborn.",
+  "qa": "اوصف دور الممرضة في استقبال المولود.",
+  "a": "Warmth (dry the newborn, radiant heat); respiration (Trendelenburg position, suction of mouth and nose, Apgar score); cord care (two silk ligatures or plastic clamps 2-3 cm from the umbilicus, cut distal to the second); eye care (warm water, penicillin or tetracycline drops); newborn identification (ID bands, footprints or mother's fingerprint).",
+  "aa": "الدفء (تجفيف المولود ومصدر حرارة)؛ التنفس (وضع ترندلنبرج وشفط الفم والأنف ومقياس أبجار)؛ الحبل (رباطان حريريان أو مشبكان 2-3 سم من السرة والقطع بعد الثاني)؛ العين (ماء دافئ وقطرة بنسلين أو تتراسيكلين)؛ تحديد الهوية (أساور وبصمة القدم أو بصمة الأم).",
+  "kw": [
+   [
+    "warm",
+    "dry"
+   ],
+   [
+    "suction",
+    "trendelenburg",
+    "apgar"
+   ],
+   [
+    "ligature",
+    "clamp",
+    "2"
+   ],
+   [
+    "eye",
+    "penicillin",
+    "tetracycline"
+   ],
+   [
+    "identification",
+    "id band",
+    "footprint"
+   ]
+  ],
+  "h": "Warm, breathe, cord, eyes, ID"
+ },
+ {
+  "id": "n311s11",
+  "t": "s",
+  "tp": "nc3",
+  "q": "Mention the nursing care during the third stage of labor.",
+  "qa": "اذكر الرعاية التمريضية أثناء المرحلة الثالثة.",
+  "a": "Assist with placental delivery; inspect the placenta for any missing lobe and the membranes for completeness; examine the cord (2 arteries, 1 vein); give oxytocic as ordered; help repair the episiotomy; be ready for blood or IV fluids; assess uterine contractility and fundal height and firmness; estimate blood loss (normal 200-600 ml); perineal care and sterile pad; health education.",
+  "aa": "المساعدة في ولادة المشيمة؛ فحص المشيمة لأي فص ناقص والأغشية؛ فحص الحبل؛ إعطاء الأوكسيتوسين؛ المساعدة في خياطة الإبيزيوتومي؛ الاستعداد للدم والسوائل؛ تقييم انقباض الرحم وارتفاعه وصلابته؛ تقدير الفقد الدموي (200-600 مل)؛ العناية بالعجان وفوطة معقمة؛ التثقيف الصحي.",
+  "kw": [
+   [
+    "placenta",
+    "missing"
+   ],
+   [
+    "oxytocic"
+   ],
+   [
+    "episiotomy"
+   ],
+   [
+    "fundus",
+    "contractil"
+   ],
+   [
+    "200",
+    "600",
+    "blood loss"
+   ],
+   [
+    "perineal"
+   ]
+  ],
+  "h": "Inspect placenta, oxytocic, fundus, blood loss"
+ },
+ {
+  "id": "n311s12",
+  "t": "s",
+  "tp": "nc3",
+  "q": "Describe the nursing role during the fourth stage of labor.",
+  "qa": "اوصف دور الممرضة في المرحلة الرابعة.",
+  "a": "Vital signs every 15 minutes in the first hour; assess the uterine fundus with each (firm, midline, below the umbilicus; massage every 15 minutes if boggy); assess lochia; check the perineum for hematoma (REEDA); watch danger signs (severe perineal pain, rapid pulse with hypotension, severe headache, distended bladder); comfort measures, hygiene, ice packs, analgesia, warmth, voiding, psychological support; promote early family attachment (ideal at one hour after birth).",
+  "aa": "العلامات الحيوية كل 15 دقيقة في الساعة الأولى؛ تقييم الرحم (صلب في المنتصف تحت السرة؛ تدليك كل 15 دقيقة إذا كان رخوًا)؛ تقييم الإفرازات؛ فحص العجان؛ مراقبة علامات الخطر؛ الراحة والنظافة وكمادات الثلج والمسكنات والدفء والتبول والدعم النفسي؛ تعزيز الارتباط الأسري (الأفضل بعد ساعة).",
+  "kw": [
+   [
+    "15 minutes",
+    "vital signs"
+   ],
+   [
+    "fundus",
+    "firm"
+   ],
+   [
+    "lochia"
+   ],
+   [
+    "hematoma",
+    "reeda",
+    "perineal"
+   ],
+   [
+    "danger",
+    "headache"
+   ],
+   [
+    "ice",
+    "analgesia",
+    "warmth"
+   ],
+   [
+    "attachment"
+   ]
+  ],
+  "h": "VS q15, fundus, lochia, perineum, comfort, bonding"
+ },
+ {
+  "id": "ob311n1",
+  "t": "d",
+  "tp": "nca",
+  "q": "Define: Presentation. (Exams 2021, 2026)",
+  "qa": "عرّف: المجيء (Presentation). (امتحانات 2021، 2026)",
+  "rp": 3,
+  "a": "It refers to the first part of the fetus which enters the pelvic brim or inlet and felt by vaginal examination and it may be: (Cephalic: 96% / Breech: 3.5% / Shoulder: 0.5%)",
+  "aa": "هو أول جزء من الجنين يدخل فتحة الحوض (المدخل) ويُحسّ بالفحص المهبلي، وقد يكون: (رأسي: 96% / مقعدي: 3.5% / كتفي: 0.5%)",
+  "kw": [
+   [
+    "first",
+    "part",
+    "fetus",
+    "pelvic",
+    "brim"
+   ],
+   [
+    "cephalic"
+   ],
+   [
+    "breech"
+   ],
+   [
+    "shoulder"
+   ]
+  ],
+  "h": "Definition of presentation",
+  "e": "Presentation is the first fetal part to enter the pelvic inlet, felt on vaginal examination; it is most often cephalic (96%), rarely breech (3.5%) or shoulder (0.5%).",
+  "ea": "المجيء هو أول جزء من الجنين يدخل مدخل الحوض ويُحسّ بالفحص المهبلي؛ وغالبًا ما يكون رأسيًّا (96%)، ونادرًا مقعديًّا (3.5%) أو كتفيًّا (0.5%)."
+ },
+ {
+  "id": "ob311n2",
+  "t": "c",
+  "tp": "nc2",
+  "q": "Complete: Factors affecting labor includes ______, ______, ______, ______, ______. (Exam 2021)",
+  "qa": "أكمل: العوامل المؤثرة في الولادة تشمل ______، ______، ______، ______، ______. (امتحان 2021)",
+  "rp": 2,
+  "a": "1. Passage: bony pelvis & soft tissue; 2. Passenger: fetus, placenta &; 3. Power: primary (uterine (birth canal) membranes contractions) & secondary (bearing down); 4. Psyche (psychological aspect); 5. Prejudice: place & personnel",
+  "aa": "1. الممر (Passage): الحوض العظمي والأنسجة الرخوة؛ 2. المسافر (Passenger): الجنين والمشيمة؛ 3. القوة (Power): أولية (انقباضات الرحم) وثانوية (الدفع لأسفل)؛ 4. النفسية (Psyche) (الجانب النفسي)؛ 5. التحيز (Prejudice): المكان والطاقم",
+  "kw": [
+   [
+    "passage",
+    "pelvis",
+    "soft",
+    "tissue"
+   ],
+   [
+    "passenger",
+    "fetus",
+    "placenta"
+   ],
+   [
+    "power",
+    "uterine",
+    "contraction",
+    "bearing",
+    "down"
+   ],
+   [
+    "psyche",
+    "psychological"
+   ],
+   [
+    "prejudice",
+    "place",
+    "personnel"
+   ]
+  ],
+  "h": "Five factors affecting labor (the five Ps)",
+  "e": "The five factors affecting labor are the passage, the passenger, the power, the psyche, and prejudice (the five Ps).",
+  "ea": "العوامل الخمسة المؤثرة في الولادة هي الممر، والمسافر، والقوة، والنفسية، والتحيز (الـ 5 Ps)."
+ },
+ {
+  "id": "ob311n3",
+  "t": "c",
+  "tp": "nc3",
+  "q": "Complete: The signs of placental separation in the following , ______, ______, ______. (Exams 2019, 2021)",
+  "qa": "أكمل: علامات انفصال المشيمة هي ______، ______، ______. (امتحانات 2019، 2021)",
+  "rp": 3,
+  "a": "1. The uterus becomes smaller, harder, higher, and more; 2. A suprapubic bulge appears globular; 3. The passage of gush of blood per vagina",
+  "aa": "1. يصبح الرحم أصغر حجمًا وأصلب وأعلى موضعًا؛ 2. يظهر انتفاخ كروي فوق العانة؛ 3. خروج دفعة من الدم عن طريق المهبل",
+  "kw": [
+   [
+    "uterus",
+    "smaller",
+    "harder",
+    "higher"
+   ],
+   [
+    "suprapubic",
+    "bulge",
+    "globular"
+   ],
+   [
+    "gush",
+    "blood",
+    "vagina"
+   ]
+  ],
+  "h": "Signs of placental separation",
+  "e": "The signs of placental separation are a smaller, harder, higher uterus, a globular suprapubic bulge, and a gush of blood per vagina.",
+  "ea": "علامات انفصال المشيمة هي أن يصبح الرحم أصغر وأصلب وأعلى، وظهور انتفاخ كروي فوق العانة، وخروج دفعة من الدم عن طريق المهبل."
+ },
+ {
+  "id": "ob311n4",
+  "t": "c",
+  "tp": "nc2",
+  "q": "Complete: Factors affecting bearing down are ______, ______, ______, ______. (Exam 2024)",
+  "qa": "أكمل: العوامل المؤثرة في الدفع لأسفل هي ______، ______، ______، ______. (امتحان 2024)",
+  "rp": 2,
+  "a": "1. Maternal condition (fatigue, severe pain); 2. Fear & anxiety: lead to muscle tension, general fatigue and increased perception of pain; 3. Childbirth education (labor preparation); 4. Motivation for childbearing (unwanted pregnancy, intrauterine fetal death)",
+  "aa": "1. حالة الأم (الإجهاد، الألم الشديد)؛ 2. الخوف والقلق: يؤديان إلى توتر العضلات والإجهاد العام وزيادة الإحساس بالألم؛ 3. التثقيف عن الولادة (التحضير للولادة)؛ 4. الدافع للإنجاب (الحمل غير المرغوب فيه، موت الجنين داخل الرحم)",
+  "kw": [
+   [
+    "maternal",
+    "condition",
+    "fatigue",
+    "pain"
+   ],
+   [
+    "fear",
+    "anxiety",
+    "muscle",
+    "tension"
+   ],
+   [
+    "childbirth",
+    "education",
+    "preparation"
+   ],
+   [
+    "motivation",
+    "childbearing",
+    "unwanted",
+    "pregnancy"
+   ]
+  ],
+  "h": "Factors affecting bearing down",
+  "e": "Bearing down is affected by the mother's condition, fear and anxiety, childbirth education, and motivation for childbearing.",
+  "ea": "يتأثر الدفع لأسفل بحالة الأم، والخوف والقلق، والتثقيف عن الولادة، والدافع للإنجاب."
+ },
+ {
+  "id": "ob311n5",
+  "t": "m",
+  "tp": "nc2",
+  "q": "Bearing down should be encouraged during",
+  "qa": "يجب تشجيع الدفع لأسفل أثناء",
+  "rp": 1,
+  "o": [
+   "Third stage",
+   "Fourth stage",
+   "Second stage",
+   "First stage"
+  ],
+  "oa": [
+   "المرحلة الثالثة",
+   "المرحلة الرابعة",
+   "المرحلة الثانية",
+   "المرحلة الأولى"
+  ],
+  "c": 2,
+  "e": "The correct answer is the second stage, because bearing down helps expel the fetus once the cervix is fully dilated.",
+  "ea": "الإجابة الصحيحة هي المرحلة الثانية، لأن الدفع لأسفل يساعد على خروج الجنين بعد اكتمال اتساع عنق الرحم."
+ },
+ {
+  "id": "ob311n6",
+  "t": "m",
+  "tp": "nc1",
+  "q": "During the 1st stage of labor the nurse should help the woman to assume any of the following positions except (Exam 2023)",
+  "qa": "أثناء المرحلة الأولى من الولادة يجب على الممرضة مساعدة السيدة على اتخاذ أيٍّ من الأوضاع التالية ما عدا (امتحان 2023)",
+  "rp": 2,
+  "o": [
+   "sitting",
+   "Dorsal",
+   "semi-setting",
+   "lateral"
+  ],
+  "oa": [
+   "الجلوس",
+   "الاستلقاء على الظهر (Dorsal)",
+   "شبه الجلوس",
+   "الاستلقاء على الجانب"
+  ],
+  "c": 0,
+  "e": "The correct answer is sitting, which is the position the nurse should not help the woman assume during the first stage of labor.",
+  "ea": "الإجابة الصحيحة هي الجلوس، وهو الوضع الذي يجب ألا تساعد الممرضة السيدة على اتخاذه أثناء المرحلة الأولى من الولادة."
+ },
+ {
+  "id": "ob311n7",
+  "t": "m",
+  "tp": "nc3",
+  "q": "Shultze method of placental separation includes (Exam 2021)",
+  "qa": "طريقة شولتزه (Shultze) لانفصال المشيمة تشمل (امتحان 2021)",
+  "rp": 2,
+  "o": [
+   "Less liability for bleeding",
+   "Retention of membranes",
+   "Separation started at the center",
+   "A&C"
+  ],
+  "oa": [
+   "قلة احتمالية النزيف",
+   "احتباس الأغشية",
+   "بدء الانفصال من المنتصف",
+   "أ وَ ج"
+  ],
+  "c": 3,
+  "e": "The correct answer is A&C: in Schultze's method separation starts at the center and there is less liability for bleeding.",
+  "ea": "الإجابة الصحيحة هي أ وَ ج: ففي طريقة شولتزه يبدأ الانفصال من المنتصف وتقل احتمالية النزيف."
+ },
+ {
+  "id": "ob311n8",
+  "t": "m",
+  "tp": "nc3",
+  "q": "Which method of placental separation is described as the placenta separating from the center first? (Exam 2026)",
+  "qa": "أي طريقة من طرق انفصال المشيمة توصف بأن المشيمة تنفصل من المنتصف أولًا؟ (امتحان 2026)",
+  "rp": 2,
+  "o": [
+   "Duncan's method",
+   "Schultze method",
+   "Expulsion method",
+   "Cord traction method"
+  ],
+  "oa": [
+   "طريقة دنكان",
+   "طريقة شولتزه",
+   "طريقة الطرد",
+   "طريقة شد الحبل السري"
+  ],
+  "c": 1,
+  "e": "The correct answer is the Schultze method, in which the placenta separates from the center first.",
+  "ea": "الإجابة الصحيحة هي طريقة شولتزه، حيث تنفصل المشيمة من المنتصف أولًا."
+ },
+ {
+  "id": "ob311n9",
+  "t": "t",
+  "tp": "nc3",
+  "q": "In Duncan's method of placental separation the edges of placenta separated first (Exam 2023)",
+  "qa": "في طريقة دنكان لانفصال المشيمة تنفصل حواف المشيمة أولًا (امتحان 2023)",
+  "rp": 2,
+  "v": true,
+  "e": "True: in Duncan's method the edges of the placenta separate first, unlike Schultze's method where separation starts at the center.",
+  "ea": "صح: ففي طريقة دنكان تنفصل حواف المشيمة أولًا، على عكس طريقة شولتزه التي يبدأ فيها الانفصال من المنتصف."
+ },
+ {
+  "id": "ob311n10",
+  "t": "t",
+  "tp": "nc2",
+  "q": "The nurse should encourage woman to bear down in between contractions during the1nd stage of labor (Exam 2026)",
+  "qa": "يجب على الممرضة تشجيع السيدة على الدفع لأسفل بين الانقباضات أثناء المرحلة الثانية من الولادة (امتحان 2026)",
+  "rp": 2,
+  "v": false,
+  "e": "False: bearing down should be encouraged during contractions, not in between them, during the second stage of labor.",
+  "ea": "خطأ: يجب تشجيع الدفع لأسفل أثناء الانقباضات وليس بينها، خلال المرحلة الثانية من الولادة."
+ },
+ {
+  "id": "ob311n11",
+  "t": "t",
+  "tp": "nc2",
+  "q": "During 2nd stage of labor push on the uterus to assist women to deliver (Exam 2026)",
+  "qa": "أثناء المرحلة الثانية من الولادة اضغط على الرحم لمساعدة السيدة على الولادة (امتحان 2026)",
+  "rp": 2,
+  "v": false,
+  "e": "False: pushing on the uterus (fundal pressure) during the second stage is not recommended and may cause harm.",
+  "ea": "خطأ: الضغط على الرحم أثناء المرحلة الثانية من الولادة غير مستحب وقد يسبب ضررًا."
+ },
+ {
+  "id": "ob311n12",
+  "t": "t",
+  "tp": "nc3",
+  "q": "The most common placental separation in less bleeding is Shultz method",
+  "qa": "أكثر طرق انفصال المشيمة شيوعًا وأقلها نزيفًا هي طريقة شولتزه",
+  "rp": 1,
+  "v": true,
+  "e": "True: Schultze's method is the most common method of placental separation and carries less liability for bleeding.",
+  "ea": "صح: طريقة شولتزه هي أكثر طرق انفصال المشيمة شيوعًا وأقلها احتمالية للنزيف."
+ },
+ {
+  "id": "ob311n13",
+  "t": "t",
+  "tp": "nc3",
+  "q": "During the 4th stage of labor, the patient should be assessed carefully for uterine atony (Exam 2023)",
+  "qa": "أثناء المرحلة الرابعة من الولادة يجب تقييم المريضة بعناية لاكتشاف وهن الرحم (امتحان 2023)",
+  "rp": 2,
+  "v": true,
+  "e": "True: uterine atony is a major risk in the fourth stage and can cause postpartum hemorrhage, so careful assessment is essential.",
+  "ea": "صح: وهن الرحم خطر كبير في المرحلة الرابعة وقد يسبب نزيف ما بعد الولادة، لذا يجب التقييم بعناية."
+ },
+ {
+  "id": "ob311n14",
+  "t": "t",
+  "tp": "nca",
+  "q": "Position is the first part of the baby can be felt during vaginal examination (Exams 2025, 2026)",
+  "qa": "الوضع (Position) هو أول جزء من الطفل يمكن الإحساس به أثناء الفحص المهبلي (امتحانات 2025، 2026)",
+  "rp": 3,
+  "v": false,
+  "e": "False: the first part of the baby felt on vaginal examination is the presentation, not the position.",
+  "ea": "خطأ: أول جزء من الطفل يُحسّ به أثناء الفحص المهبلي هو المجيء (Presentation) وليس الوضع (Position)."
+ },
+ {
+  "id": "ob311n15",
+  "t": "t",
+  "tp": "nc3",
+  "q": "Presence of pulsation in cord is signs of placental separation",
+  "qa": "وجود نبض في الحبل السري من علامات انفصال المشيمة",
+  "rp": 1,
+  "v": false,
+  "e": "False: pulsation in the cord is not a sign of placental separation; the signs are a smaller, harder, higher uterus, a suprapubic bulge, and a gush of blood.",
+  "ea": "خطأ: وجود نبض في الحبل السري ليس من علامات انفصال المشيمة؛ فعلاماتها هي أن يصبح الرحم أصغر وأصلب وأعلى، وظهور انتفاخ فوق العانة، وخروج دفعة من الدم."
+ },
+ {
+  "id": "ob311n16",
+  "t": "s",
+  "tp": "nc2",
+  "q": "Give a short account about: Nursing role in receiving baby include.",
+  "qa": "اكتب باختصار عن: دور التمريض في استقبال المولود.",
+  "rp": 1,
+  "a": "1. Warmth; 1. min and; 2. Drying the newborn and providing warmth; 2. silk ligatures or plastic clamps; 2. and; 3. Placing the newborn under a radiant heat source; 3. 10 The cord is cut distal to the 2nd ligature to avoid tying cm from the umbilicus an umbilical hernia; 4. Care of respiration; 5. Place the newborn in trendlenburg position; 5. min after delivery; 6. Suction, of the mouth & nose by a catheter connected to a suction pump; 7. Apgar score is done for assessment of the newborn.. It is; 8. Care of the umbilical cord stump the newborn observational check list that includes five parameters (heart rate, respiration, color, muscle tone and reflexes) and it is recorded at; 9. It is ligated by; 11. Examine the umbilical cord structure; 12. Care of the eyes; 13. Clean it with warm water from inner to outside & dry it; 14. Penicillin or tetracycline drops are used to prevent infection of the eyes; 15. Newborn Identification; 16. ID bands; 17. Footprints/ mother‘s fingerprin",
+  "aa": "1. الدفء؛ 2. تجفيف المولود وتوفير الدفء له؛ 3. وضع المولود تحت مصدر حرارة مشعة؛ 4. العناية بالتنفس؛ 5. وضع المولود في وضع ترندلنبرغ؛ 6. شفط الفم والأنف بقسطرة متصلة بمضخة شفط؛ 7. عمل مقياس أبغار لتقييم المولود، وهو قائمة ملاحظة تشمل خمسة مؤشرات (معدل ضربات القلب، والتنفس، واللون، وتوتر العضلات، وردود الأفعال) ويُسجَّل بعد دقيقة و5 دقائق من الولادة؛ 8. العناية بجذع الحبل السري: يُربط بخيوط حريرية أو مشابك بلاستيكية، ويُقطع الحبل بعيدًا عن الرباط الثاني (على بعد 10 سم من السرة) لتجنب الفتق السري؛ 9. فحص تركيب الحبل السري؛ 10. العناية بالعينين: تنظيفها بالماء الدافئ من الداخل إلى الخارج وتجفيفها؛ 11. استخدام قطرات البنسلين أو التتراسيكلين للوقاية من عدوى العينين؛ 12. تعريف المولود: أساور التعريف، وبصمات القدم / بصمة إصبع الأم",
+  "kw": [
+   [
+    "warmth",
+    "drying",
+    "newborn"
+   ],
+   [
+    "radiant",
+    "heat"
+   ],
+   [
+    "respiration",
+    "care"
+   ],
+   [
+    "trendelenburg",
+    "position"
+   ],
+   [
+    "suction",
+    "mouth",
+    "nose"
+   ],
+   [
+    "apgar",
+    "score",
+    "heart",
+    "rate",
+    "respiration",
+    "color",
+    "muscle",
+    "tone",
+    "reflex"
+   ],
+   [
+    "umbilical",
+    "cord",
+    "ligature",
+    "clamp"
+   ],
+   [
+    "eye",
+    "care",
+    "penicillin",
+    "tetracycline"
+   ],
+   [
+    "identification",
+    "band",
+    "footprint"
+   ]
+  ],
+  "h": "Nursing role in receiving the newborn",
+  "e": "Receiving the newborn involves keeping him warm and dry, caring for respiration, suctioning, Apgar scoring, caring for the cord stump and eyes, and identification.",
+  "ea": "يشمل استقبال المولود تدفئته وتجفيفه، والعناية بالتنفس، والشفط، وتقييم أبغار، والعناية بجذع الحبل السري والعينين، وتعريفه."
+ },
+ {
+  "id": "ob311n17",
+  "t": "s",
+  "tp": "nc3",
+  "q": "Differentiate between: Methods of placental separation. (Exam 2025)",
+  "qa": "قارن بين: طرق انفصال المشيمة. (امتحان 2025)",
+  "rp": 2,
+  "a": "Shultze’s method Duncan’s methods • % 97 of cases • % of cases 3 • separation started at the center than at the • theedges of placenta separated first edges as an inverted umbrella • • • more liability fir bleeding • less liability for bleeding • • • retention of membranes • less retention of membranes",
+  "aa": "طريقة شولتزه: • في 97% من الحالات • يبدأ الانفصال من المنتصف • تُخرج المشيمة كالمظلة المقلوبة • احتمالية أقل للنزيف • احتباس أقل للأغشية. طريقة دنكان: • في 3% من الحالات • تنفصل حواف المشيمة أولًا • احتمالية أكبر للنزيف • احتباس أكبر للأغشية",
+  "kw": [
+   [
+    "schultze",
+    "center",
+    "97"
+   ],
+   [
+    "duncan",
+    "edges",
+    "3"
+   ],
+   [
+    "bleeding",
+    "less"
+   ],
+   [
+    "membrane",
+    "retention"
+   ]
+  ],
+  "h": "Comparison between Schultze and Duncan methods",
+  "e": "Schultze's method (97% of cases) starts at the center with less bleeding and less membrane retention, while Duncan's method (3%) starts at the edges with more bleeding and more retention.",
+  "ea": "طريقة شولتزه (97% من الحالات) تبدأ من المنتصف مع نزيف أقل واحتباس أقل للأغشية، بينما طريقة دنكان (3%) تبدأ من الحواف مع نزيف أكبر واحتباس أكبر للأغشية."
+ },
+ {
+  "id": "ob311n18",
+  "t": "c",
+  "tp": "nc3",
+  "q": "Complete: Primary post-partum hemorrhage is ______",
+  "qa": "أكمل: نزيف ما بعد الولادة الأولي هو ______",
+  "rp": 1,
+  "a": "Occurring during first 24 hours after delivery of the Fetus",
+  "aa": "يحدث خلال أول 24 ساعة بعد ولادة الجنين",
+  "kw": [
+   [
+    "primary",
+    "postpartum",
+    "hemorrhage",
+    "24",
+    "hours"
+   ]
+  ],
+  "h": "Definition of primary postpartum hemorrhage",
+  "e": "Primary postpartum hemorrhage occurs during the first 24 hours after delivery of the fetus.",
+  "ea": "نزيف ما بعد الولادة الأولي يحدث خلال أول 24 ساعة بعد ولادة الجنين."
+ }
+]

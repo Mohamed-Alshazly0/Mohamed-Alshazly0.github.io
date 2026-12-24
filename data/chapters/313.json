@@ -1,1 +1,1667 @@
-[{"id":"n313d0","t":"d","tp":"pph","q":"Define: Puerperium and mention its divisions.","qa":"عرّف: النفاس واذكر أقسامه.","a":"The first 6 weeks (40 days) after birth in which the maternal body, especially the genital organs, returns to nearly the pre-pregnancy state. It is divided into immediate (first 24 hours), early (first week) and late (second week to the end of six weeks) postpartum.","aa":"أول 6 أسابيع (40 يومًا) بعد الولادة يعود فيها جسم الأم وخاصة الأعضاء التناسلية إلى حالة ما قبل الحمل تقريبًا. وينقسم إلى فوري (24 ساعة) ومبكر (الأسبوع الأول) ومتأخر (من الأسبوع الثاني حتى 6 أسابيع).","kw":[["6 weeks","40 days"],["pre-pregnancy"],["24 hours","immediate"],["first week","early"],["late"]],"h":"6 weeks: immediate, early, late"},{"id":"n313d1","t":"d","tp":"pph","q":"Define: Involution of the uterus.","qa":"عرّف: ارتداد الرحم.","a":"The changes that the reproductive organs, especially the uterus, undergo after childbirth to return to nearly their pre-pregnancy size and condition.","aa":"التغيرات التي تحدث للأعضاء التناسلية خاصة الرحم بعد الولادة لتعود لحجمها وحالتها تقريبًا قبل الحمل.","kw":[["changes"],["uterus"],["pre-pregnancy size","pre-pregnancy"]],"h":"Uterus returns to normal"},{"id":"n313d2","t":"d","tp":"plo","q":"Define: Lochia.","qa":"عرّف: الإفرازات النفاسية (اللوكيا).","a":"The uterine discharge coming through the vagina during the first 3-4 weeks postpartum; alkaline, more than the menstrual flow, with a fleshy odor; contains blood, fibrin, leucocytes, decidual tissue, vaginal cells and non-pathogenic bacteria.","aa":"إفراز الرحم عبر المهبل خلال أول 3-4 أسابيع بعد الولادة؛ قلوي وأكثر من الطمث وله رائحة لحمية؛ يحتوي على دم وفيبرين وكرات بيضاء وأنسجة وخلايا مهبلية وبكتيريا غير ممرضة.","kw":[["uterine discharge"],["3-4 weeks","3 to 4 weeks"],["alkaline"],["blood","fibrin","leucocytes"]],"h":"Uterine discharge for 3-4 weeks"},{"id":"n313m0","t":"m","tp":"pph","q":"The puerperium lasts:","qa":"يستمر النفاس:","o":["2 weeks","6 weeks (40 days)","3 months","1 year"],"oa":["أسبوعين","6 أسابيع (40 يومًا)","3 شهور","سنة"],"c":1,"e":"The first 6 weeks after birth.","ea":"أول 6 أسابيع."},{"id":"n313m1","t":"m","tp":"pph","q":"The fundus descends after the first day by about:","qa":"ينزل قاع الرحم بعد اليوم الأول بحوالي:","o":["1 cm/day","5 cm/day","0.1 cm/day","Does not descend"],"oa":["1 سم/يوم","5 سم/يوم","0.1 سم/يوم","لا ينزل"],"c":0,"e":"One fingerbreadth per day.","ea":"عرض إصبع يوميًا."},{"id":"n313m2","t":"m","tp":"pph","q":"The weight of the uterus at 6 weeks postpartum is about:","qa":"وزن الرحم بعد 6 أسابيع من الولادة حوالي:","o":["60 g","500 g","1000 g","2000 g"],"oa":["60 جم","500 جم","1000 جم","2000 جم"],"c":0,"e":"1000 g at 24 hours, 500 g at 1 week, 60 g at 6 weeks.","ea":"60 جم."},{"id":"n313m3","t":"m","tp":"plo","q":"Lochia rubra lasts from:","qa":"تستمر اللوكيا الحمراء من:","o":["Day 1 to day 4 (sometimes 7)","Day 10 to 20","Week 4 to 6","Week 6 to 8"],"oa":["اليوم 1 إلى 4 (أحيانًا 7)","اليوم 10 إلى 20","الأسبوع 4 إلى 6","الأسبوع 6 إلى 8"],"c":0,"e":"Red color due to blood and decidual shreds.","ea":"لونها أحمر."},{"id":"n313m4","t":"m","tp":"plo","q":"Lochia alba is:","qa":"اللوكيا البيضاء:","o":["Creamy white with leucocytes and mucus","Bright red","Pink with serum","Green"],"oa":["كريمية بيضاء بها كرات بيضاء ومخاط","حمراء","وردية بمصل","خضراء"],"c":0,"e":"It remains until about the 10th day.","ea":"حتى اليوم 10 تقريبًا."},{"id":"n313m5","t":"m","tp":"pbd","q":"Most non-nursing mothers resume menstruation within:","qa":"معظم الأمهات غير المرضعات تعود لديهن الدورة خلال:","o":["1-2 weeks","7-9 weeks","6 months","2 years"],"oa":["1-2 أسبوع","7-9 أسابيع","6 شهور","سنتين"],"c":1,"e":"Lactating mothers usually not earlier than 3-4 months.","ea":"المرضعات 3-4 شهور."},{"id":"n313m6","t":"m","tp":"pbd","q":"The pulse in the first 24-48 hours postpartum is commonly:","qa":"النبض في أول 24-48 ساعة بعد الولادة عادة:","o":["Physiological bradycardia 60-70","Tachycardia 120","Irregular","Absent"],"oa":["بطء فسيولوجي 60-70","سرعة 120","غير منتظم","غائب"],"c":0,"e":"Due to the rest period after labor.","ea":"بسبب الراحة بعد الولادة."},{"id":"n313m7","t":"m","tp":"pbd","q":"Hypertension over what level suggests postpartum toxemia?","qa":"ارتفاع الضغط فوق أي مستوى يوحي بتسمم ما بعد الولادة؟","o":["120/80","130/85","140/90","100/60"],"oa":["120/80","130/85","140/90","100/60"],"c":2,"e":"Over 140/90 mm Hg.","ea":"فوق 140/90."},{"id":"n313m8","t":"m","tp":"pnc","q":"A temperature of 38 C or above for two consecutive days after the first 24 hours suggests:","qa":"حرارة 38 فأكثر لمدة يومين متتاليين بعد أول 24 ساعة تدل على:","o":["Puerperal infection","Normal involution","Milk secretion","Dehydration only"],"oa":["عدوى نفاسية","ارتداد طبيعي","إدرار اللبن","جفاف فقط"],"c":0,"e":"An early sign of puerperal infection.","ea":"علامة مبكرة للعدوى النفاسية."},{"id":"n313m9","t":"m","tp":"pnc","q":"The daily calorie requirement of a postpartum mother is:","qa":"احتياج الأم النفساء من السعرات يوميًا:","o":["1500","2000","3000-3500","5000"],"oa":["1500","2000","3000-3500","5000"],"c":2,"e":"With 2.5-3 liters of fluids.","ea":"مع 2.5-3 لتر سوائل."},{"id":"n313m10","t":"m","tp":"pnc","q":"Voiding should be encouraged within:","qa":"يجب تشجيع التبول خلال:","o":["6-8 hours after labor","24 hours","48 hours","1 week"],"oa":["6-8 ساعات بعد الولادة","24 ساعة","48 ساعة","أسبوع"],"c":0,"e":"If no urine after 12 hours start simple measures.","ea":"إن لم يتبول بعد 12 ساعة."},{"id":"n313m11","t":"m","tp":"pnc","q":"Non-absorbable perineal sutures are removed on:","qa":"تزال الغرز غير القابلة للامتصاص في:","o":["The 5th or 6th day","The 1st day","The 20th day","The 40th day"],"oa":["اليوم الخامس أو السادس","اليوم الأول","اليوم 20","اليوم 40"],"c":0,"e":"Inspect sutures daily.","ea":"فحص الغرز يوميًا."},{"id":"n313t0","t":"t","tp":"pph","q":"Involution occurs by autolysis and ischemia.","qa":"يحدث ارتداد الرحم بالتحلل الذاتي ونقص التروية.","v":true,"e":"The two processes of involution.","ea":"العمليتان."},{"id":"n313t1","t":"t","tp":"plo","q":"Lochia is acidic in reaction.","qa":"اللوكيا حمضية التفاعل.","v":false,"e":"It is alkaline.","ea":"قلوية."},{"id":"n313t2","t":"t","tp":"pbd","q":"Plasminogen increases during pregnancy, so the mother is protected from clots.","qa":"يزيد البلازمينوجين في الحمل فتحمى الأم من التجلط.","v":false,"e":"Plasminogen does not increase, so she is at risk of thrombus.","ea":"لا يزيد فتزداد خطورة التجلط."},{"id":"n313t3","t":"t","tp":"pbd","q":"The external os of the cervix stays slit-like after vaginal delivery.","qa":"تبقى الفتحة الخارجية لعنق الرحم شقية بعد الولادة المهبلية.","v":true,"e":"The shape of the external os is permanently changed.","ea":"شكلها يتغير للأبد."},{"id":"n313t4","t":"t","tp":"pnc","q":"Supine and semi-sitting positions are recommended in the puerperium.","qa":"يوصى بالاستلقاء على الظهر ونصف الجلوس في النفاس.","v":false,"e":"Both should be avoided.","ea":"يتجنبان."},{"id":"n313t5","t":"t","tp":"pbf","q":"Breastfeeding provides natural contraception.","qa":"الرضاعة الطبيعية تمنع الحمل طبيعيًا.","v":true,"e":"One advantage for the mother.","ea":"من فوائد الأم."},{"id":"n313s0","t":"s","tp":"pph","q":"Mention the two processes of uterine involution.","qa":"اذكر عمليتي ارتداد الرحم.","a":"1) Autolysis (self-digestion): muscle protein is broken down by proteolytic enzymes, absorbed in the blood and excreted in the urine. 2) Ischemia (decreased blood supply): contraction and retraction of the muscle fibers compress the blood vessels; old vessels are obliterated by thrombosis and degenerate.","aa":"1) التحلل الذاتي: تكسر بروتين العضلات بإنزيمات وامتصاصه في الدم وإخراجه في البول. 2) نقص التروية: انقباض وانكماش الألياف العضلية يضغط الأوعية ويقل الدم؛ تنسد الأوعية القديمة بالتجلط وتتحلل.","kw":[["autolysis","self-digestion"],["enzyme"],["ischemia","blood supply"],["thrombosis","obliterat"]],"h":"Autolysis and ischemia"},{"id":"n313s1","t":"s","tp":"pph","q":"Describe the rate of involution of the uterus.","qa":"اوصف معدل ارتداد الرحم.","a":"Immediately after delivery the uterus is as large as a grapefruit, midway between the symphysis pubis and the umbilicus. Within an hour the fundus rises above the umbilicus for about 24 hours (weight about 1000 g). Then it descends about 1 cm (one fingerbreadth) per day, so by the 10th day it is in the pelvic cavity. Weight 500 g at one week and 60 g at 6 weeks.","aa":"بعد الولادة مباشرة يكون الرحم بحجم الجريب فروت بين العانة والسرة. خلال ساعة يرتفع القاع فوق السرة لمدة 24 ساعة تقريبًا (الوزن 1000 جم). ثم ينزل حوالي 1 سم يوميًا فيصبح في اليوم العاشر داخل الحوض. الوزن 500 جم بعد أسبوع و60 جم بعد 6 أسابيع.","kw":[["grapefruit"],["umbilicus"],["1 cm","fingerbreadth"],["10th day","10"],["500"],["60"]],"h":"1 cm/day, pelvic by day 10"},{"id":"n313s2","t":"s","tp":"plo","q":"Mention the types of lochia.","qa":"اذكر أنواع الإفرازات النفاسية.","a":"Lochia rubra: red, blood, decidual shreds, from day 1 to day 4 (sometimes 7). Lochia serosa: pinkish yellow, less blood and more serum, for another 3-4 days. Lochia alba: creamy or white, leucocytes and mucus, remains until about the 10th day.","aa":"اللوكيا الحمراء: دم وأنسجة من اليوم 1 إلى 4 (وأحيانًا 7). المصلية: وردية صفراء أقل دمًا وأكثر مصلاً لمدة 3-4 أيام أخرى. البيضاء: كريمية أو بيضاء بها كرات بيضاء ومخاط حتى اليوم 10 تقريبًا.","kw":[["rubra","red"],["serosa","pink"],["alba","white","creamy"],["4","7","10"]],"h":"Rubra, serosa, alba"},{"id":"n313s3","t":"s","tp":"pbd","q":"Describe the changes of the cervix, vagina and perineum after delivery.","qa":"اوصف تغيرات عنق الرحم والمهبل والعجان بعد الولادة.","a":"Cervix: small tears and edema, rapid healing; at the end of the first week it is firm and the external os is pencil width; the external os stays slit-like. Vagina: diminishes in size but not to the pre-pregnancy state; rugae reappear in the third week; the hymen is permanently torn. Perineum: stretched and thinned, pelvic floor muscles weak, edematous and bruised.","aa":"عنق الرحم: تمزقات صغيرة وورم ويلتئم بسرعة؛ نهاية الأسبوع الأول صلب والفتحة الخارجية بعرض قلم وتبقى شقية. المهبل: يصغر لكن لا يعود كما كان؛ تظهر التجاعيد في الأسبوع الثالث؛ غشاء البكارة ممزق للأبد. العجان: ممدد ورقيق وعضلات قاع الحوض ضعيفة ومتورمة وبها كدمات.","kw":[["cervix","pencil"],["slit"],["vagina","rugae","third week"],["hymen"],["perineum","pelvic floor"]],"h":"Cervix slit-like, rugae at 3 weeks"},{"id":"n313s4","t":"s","tp":"pbd","q":"When do ovulation and menstruation resume after delivery?","qa":"متى يعود التبويض والطمث بعد الولادة؟","a":"Non-nursing mothers resume menstruation within 7-9 weeks. In lactating mothers it usually reappears not earlier than 3-4 months, sometimes as late as 24 months. The first period is profuse and prolonged. Ovulation can start before menstruation, so another pregnancy can occur.","aa":"غير المرضعات خلال 7-9 أسابيع. المرضعات غالبًا بعد 3-4 شهور وأحيانًا حتى 24 شهرًا. أول دورة غزيرة وطويلة. قد يبدأ التبويض قبل الطمث فيمكن حدوث حمل.","kw":[["7","9 weeks"],["3-4 months","3 to 4"],["24"],["profuse"],["ovulation","pregnancy"]],"h":"7-9 weeks vs 3-24 months"},{"id":"n313s5","t":"s","tp":"pbd","q":"Describe the cardiovascular changes after delivery (blood volume, diuresis, diaphoresis, coagulation).","qa":"اوصف التغيرات القلبية الوعائية بعد الولادة.","a":"Normal delivery blood loss is 300-500 ml (500-1000 ml in cesarean). The excess fluid is removed by diuresis (decline in aldosterone, urine up to 3000 ml/day) and diaphoresis (profuse perspiration, often at night). Fibrinogen is increased (protection against hemorrhage) but plasminogen is not, so the mother is at risk of thrombus formation.","aa":"فقد الدم 300-500 مل في الولادة الطبيعية (500-1000 في القيصرية). يزول السائل الزائد بالإدرار (نقص الألدوستيرون وبول حتى 3000 مل/يوم) والتعرق (غالبًا ليلاً). الفيبرينوجين مرتفع (حماية من النزف) دون البلازمينوجين فيزيد خطر التجلط.","kw":[["300","500"],["diuresis","aldosterone"],["diaphoresis","perspiration"],["fibrinogen"],["thrombus","clot"]],"h":"Diuresis, sweating, clot risk"},{"id":"n313s6","t":"s","tp":"pbd","q":"Describe the changes in vital signs in the puerperium.","qa":"اوصف تغيرات العلامات الحيوية في النفاس.","a":"Temperature slightly elevated (0.5 degree in the first 24 hours, up to 38) due to dehydration; later rise by milk engorgement (3rd-4th day), constipation or excitement. Pulse: physiological bradycardia 60-70 b/min for 24-48 hours. Respiration more abdominal. BP: no change; hypotension suggests PPH, hypertension over 140/90 suggests postpartum toxemia.","aa":"الحرارة مرتفعة قليلاً (0.5 درجة في أول 24 ساعة وحتى 38) بسبب الجفاف؛ وبعدها بسبب احتقان الثدي (اليوم 3-4) أو الإمساك أو الانفعال. النبض: بطء فسيولوجي 60-70 لمدة 24-48 ساعة. التنفس بطني. الضغط: لا تغير؛ الانخفاض يوحي بنزف والارتفاع فوق 140/90 يوحي بتسمم.","kw":[["temperature","38"],["engorgement"],["bradycardia","60"],["hypotension","hemorrhage"],["140/90","toxemia"]],"h":"Temp up to 38, pulse 60-70, BP"},{"id":"n313s7","t":"s","tp":"pbd","q":"Mention the causes of constipation in the puerperium.","qa":"اذكر أسباب الإمساك في النفاس.","a":"Intestinal atony, anorexia after labor, loss of body fluids, laxity of the abdominal wall, hemorrhoids, perineal trauma and episiotomy, reflex inhibition, enema in labor.","aa":"ضعف حركة الأمعاء، فقدان الشهية بعد الولادة، فقد السوائل، ارتخاء جدار البطن، البواسير، إصابة العجان والإبيزيوتومي، الحقنة الشرجية أثناء الولادة.","kw":[["atony"],["anorexia"],["fluid"],["abdominal wall","laxity"],["hemorrhoid"],["episiotomy","perineal"]],"h":"Atony, fluid loss, hemorrhoids"},{"id":"n313s8","t":"s","tp":"pbd","q":"What are the complications of urinary retention in the puerperium?","qa":"ما مضاعفات احتباس البول في النفاس؟","a":"Urinary tract infection and postpartum hemorrhage. The bladder has increased capacity and lost tone, and the urethra and bladder may be edematous so the mother does not feel the need to void.","aa":"عدوى المسالك البولية والنزف بعد الولادة. المثانة أكبر سعة وفقدت قوتها وقد تتورم الإحليل والمثانة فلا تشعر الأم بالحاجة للتبول.","kw":[["urinary tract infection","infection"],["hemorrhage"]],"h":"UTI and PPH"},{"id":"n313s9","t":"s","tp":"pbd","q":"Mention the danger signs during the postpartum period for the mother and the baby.","qa":"اذكر علامات الخطر في النفاس للأم وللطفل.","a":"Mother: excessive bleeding, foul-smelling vaginal discharge, fever with or without chills, severe abdominal pain, excessive tiredness or breathlessness, swollen hands, face and legs with severe headache or blurred vision, painful engorged breasts or cracked bleeding nipples. Baby: fever above 38 C, temperature below 35.5 C, breathing above 60/min, severe diarrhea or constipation, repeated or projectile vomiting, bleeding or offensive odor from the cord.","aa":"الأم: نزيف شديد، إفرازات كريهة، حمى، ألم بطن شديد، تعب شديد أو ضيق نفس، تورم مع صداع وتشوش رؤية، ثدي محتقن مؤلم أو حلمات متشققة. الطفل: حمى فوق 38، حرارة أقل من 35.5، تنفس أكثر من 60، إسهال أو إمساك شديد، قيء متكرر أو قذفي، نزف أو رائحة من الحبل.","kw":[["bleeding"],["foul"],["fever"],["abdominal pain"],["headache","blurred"],["breast","nipple"],["38","35.5","60"],["vomiting"],["cord"]],"h":"Bleeding, smell, fever, pain, swelling; baby fever, breathing, vomiting, cord"},{"id":"n313s10","t":"s","tp":"pnc","q":"Mention the immediate nursing care of the mother in the postpartum period.","qa":"اذكر الرعاية التمريضية الفورية للأم في النفاس.","a":"Observation and recording: vital signs twice daily (38 C or above for two consecutive days after the first 24 hours suggests puerperal infection); palpate the uterus daily (firmness, fundal level, involution about 1 cm daily); examine the breasts; inspect the perineum and suture line; check lochia (color, amount, odor, clots); record urine output; examine the legs; assess emotional state (postpartum blues).","aa":"المراقبة والتسجيل: العلامات الحيوية مرتين يوميًا (38 فأكثر لمدة يومين متتاليين بعد أول 24 ساعة تدل على عدوى نفاسية)؛ جس الرحم يوميًا؛ فحص الثديين؛ فحص العجان والغرز؛ فحص اللوكيا؛ تسجيل البول؛ فحص الساقين؛ تقييم الحالة النفسية.","kw":[["vital signs"],["uterus","fundal","1 cm"],["breast"],["perineum"],["lochia"],["urine"],["legs"],["emotional","blues"]],"h":"VS, uterus, breasts, perineum, lochia, urine, legs, mood"},{"id":"n313s11","t":"s","tp":"pnc","q":"Mention the rest, diet and hygiene care in the postpartum period.","qa":"اذكر الراحة والغذاء والنظافة في النفاس.","a":"Rest: 8 hours of sleep at night and a 2-hour afternoon nap. Diet: 3000-3500 cal/day, rich in first-class protein, calcium, iron and vitamins; fluids 2.5-3 liters daily. Hygiene: daily shower; vulva and perineal care with warm water and antiseptic; inspect sutures daily (non-absorbable sutures removed on the 5th or 6th day); breast care before and after feeding.","aa":"الراحة: 8 ساعات نوم ليلاً وقيلولة ساعتين. الغذاء: 3000-3500 سعر غني بالبروتين والكالسيوم والحديد والفيتامينات والسوائل 2.5-3 لتر. النظافة: دش يوميًا؛ العناية بالفرج والعجان بماء دافئ ومطهر؛ فحص الغرز وإزالة غير القابلة للامتصاص في اليوم 5-6؛ العناية بالثدي قبل وبعد الرضاعة.","kw":[["8","2"],["3000","3500"],["2.5","3 liters"],["shower"],["perineal"],["5th","6th","sutures"],["breast care","breast"]],"h":"Sleep 8+2, 3000-3500 cal, 2.5-3 L"},{"id":"n313s12","t":"s","tp":"pnc","q":"Mention the proper positioning and ambulation in the postpartum period.","qa":"اذكر الأوضاع المناسبة والحركة في النفاس.","a":"During the first 8 hours any comfortable position; then prone or lateral positions to facilitate involution and lochia drainage; sitting is recommended; knee-chest position prevents retroversion of the uterus; avoid supine and semi-sitting. Early ambulation prevents blood stasis and deep venous thrombosis; avoid heavy activity.","aa":"أول 8 ساعات أي وضع مريح؛ ثم الانبطاح أو الجانبي لتسهيل ارتداد الرحم وتصريف اللوكيا؛ الجلوس مفيد؛ وضع الركبتين والصدر يمنع ميل الرحم للخلف؛ تجنب الاستلقاء على الظهر ونصف الجلوس. المشي المبكر يمنع الركود والجلطات؛ تجنب المجهود الشديد.","kw":[["8"],["prone","lateral"],["sitting"],["knee-chest","knee chest"],["avoid","supine"],["ambulation","thrombosis"]],"h":"Prone/lateral, early walking"},{"id":"n313s13","t":"s","tp":"pnc","q":"Describe the promotion of bladder and bowel function in the puerperium.","qa":"اذكر تعزيز وظيفة المثانة والأمعاء في النفاس.","a":"Encourage voiding within 6-8 hours after labor; if no urine after 12 hours use simple measures to induce voiding, then aseptic catheterization if it fails. Bowel: there may be no bowel action for a couple of days; glycerin suppository may relieve constipation.","aa":"تشجيع التبول خلال 6-8 ساعات؛ إن لم يحدث بعد 12 ساعة إجراءات بسيطة ثم قسطرة معقمة؛ الأمعاء: قد لا يحدث إخراج لعدة أيام؛ لبوس الجلسرين للإمساك.","kw":[["6-8","6 to 8"],["12"],["catheter"],["glycerin","suppository"]],"h":"Void in 6-8 h, catheter after 12 h"},{"id":"n313s14","t":"s","tp":"pnc","q":"Mention the importance of postnatal exercises.","qa":"اذكر أهمية تمارين ما بعد الولادة.","a":"They promote circulation, lessen the possibility of DVT and restore the muscle tone of the abdominal wall and pelvic floor, and give a sense of wellbeing. Deep breathing and free movements start on the day of delivery; Kegel and pelvic floor exercises later.","aa":"تنشط الدورة الدموية وتقلل الجلطات وتعيد قوة عضلات البطن وقاع الحوض وتعطي إحساسًا بالراحة. تبدأ التمارين بالتنفس العميق في يوم الولادة وكيجل لاحقًا.","kw":[["circulation"],["dvt","thrombosis"],["muscle tone","abdominal","pelvic floor"],["wellbeing","well being"]],"h":"Circulation, DVT, muscle tone"},{"id":"n313s15","t":"s","tp":"pbf","q":"Mention the advantages of breastfeeding for the baby and the mother.","qa":"اذكر فوائد الرضاعة الطبيعية للطفل وللأم.","a":"Baby: immunological protection from infections, provides nutrition, easily digested, less sodium and protein than cow's milk, better calcium absorption, least allergenic, promotes development of facial muscles, jaw and teeth, less overfeeding and obesity, natural laxative effect, psychological needs. Mother: oxytocin release aids involution, strong mother-infant relationship, convenient and cost effective, less breast cancer, natural contraception.","aa":"للطفل: مناعة ضد العدوى، تغذية كاملة، سهل الهضم، صوديوم وبروتين أقل من لبن البقر، امتصاص أفضل للكالسيوم، أقل حساسية، ينمي عضلات الوجه والفك والأسنان، أقل سمنة، ملين طبيعي، يلبي الاحتياج النفسي. للأم: الأوكسيتوسين يساعد ارتداد الرحم، علاقة قوية، سهل واقتصادي، أقل سرطان ثدي، منع حمل طبيعي.","kw":[["immun"],["nutrition"],["digest"],["allergenic"],["oxytocin","involution"],["relationship"],["cancer"],["contraception"]],"h":"Baby immunity; mother involution, bonding"}]
+[
+ {
+  "id": "n313d0",
+  "t": "d",
+  "tp": "pph",
+  "q": "Define: Puerperium and mention its divisions.",
+  "qa": "عرّف: النفاس واذكر أقسامه.",
+  "a": "The first 6 weeks (40 days) after birth in which the maternal body, especially the genital organs, returns to nearly the pre-pregnancy state. It is divided into immediate (first 24 hours), early (first week) and late (second week to the end of six weeks) postpartum.",
+  "aa": "أول 6 أسابيع (40 يومًا) بعد الولادة يعود فيها جسم الأم وخاصة الأعضاء التناسلية إلى حالة ما قبل الحمل تقريبًا. وينقسم إلى فوري (24 ساعة) ومبكر (الأسبوع الأول) ومتأخر (من الأسبوع الثاني حتى 6 أسابيع).",
+  "kw": [
+   [
+    "6 weeks",
+    "40 days"
+   ],
+   [
+    "pre-pregnancy"
+   ],
+   [
+    "24 hours",
+    "immediate"
+   ],
+   [
+    "first week",
+    "early"
+   ],
+   [
+    "late"
+   ]
+  ],
+  "h": "6 weeks: immediate, early, late"
+ },
+ {
+  "id": "n313d1",
+  "t": "d",
+  "tp": "pph",
+  "q": "Define: Involution of the uterus.",
+  "qa": "عرّف: ارتداد الرحم.",
+  "a": "The changes that the reproductive organs, especially the uterus, undergo after childbirth to return to nearly their pre-pregnancy size and condition.",
+  "aa": "التغيرات التي تحدث للأعضاء التناسلية خاصة الرحم بعد الولادة لتعود لحجمها وحالتها تقريبًا قبل الحمل.",
+  "kw": [
+   [
+    "changes"
+   ],
+   [
+    "uterus"
+   ],
+   [
+    "pre-pregnancy size",
+    "pre-pregnancy"
+   ]
+  ],
+  "h": "Uterus returns to normal"
+ },
+ {
+  "id": "n313d2",
+  "t": "d",
+  "tp": "plo",
+  "q": "Define: Lochia.",
+  "qa": "عرّف: الإفرازات النفاسية (اللوكيا).",
+  "a": "The uterine discharge coming through the vagina during the first 3-4 weeks postpartum; alkaline, more than the menstrual flow, with a fleshy odor; contains blood, fibrin, leucocytes, decidual tissue, vaginal cells and non-pathogenic bacteria.",
+  "aa": "إفراز الرحم عبر المهبل خلال أول 3-4 أسابيع بعد الولادة؛ قلوي وأكثر من الطمث وله رائحة لحمية؛ يحتوي على دم وفيبرين وكرات بيضاء وأنسجة وخلايا مهبلية وبكتيريا غير ممرضة.",
+  "kw": [
+   [
+    "uterine discharge"
+   ],
+   [
+    "3-4 weeks",
+    "3 to 4 weeks"
+   ],
+   [
+    "alkaline"
+   ],
+   [
+    "blood",
+    "fibrin",
+    "leucocytes"
+   ]
+  ],
+  "h": "Uterine discharge for 3-4 weeks"
+ },
+ {
+  "id": "n313m0",
+  "t": "m",
+  "tp": "pph",
+  "q": "The puerperium lasts:",
+  "qa": "يستمر النفاس:",
+  "o": [
+   "2 weeks",
+   "6 weeks (40 days)",
+   "3 months",
+   "1 year"
+  ],
+  "oa": [
+   "أسبوعين",
+   "6 أسابيع (40 يومًا)",
+   "3 شهور",
+   "سنة"
+  ],
+  "c": 1,
+  "e": "The first 6 weeks after birth.",
+  "ea": "أول 6 أسابيع."
+ },
+ {
+  "id": "n313m1",
+  "t": "m",
+  "tp": "pph",
+  "q": "The fundus descends after the first day by about:",
+  "qa": "ينزل قاع الرحم بعد اليوم الأول بحوالي:",
+  "o": [
+   "1 cm/day",
+   "5 cm/day",
+   "0.1 cm/day",
+   "Does not descend"
+  ],
+  "oa": [
+   "1 سم/يوم",
+   "5 سم/يوم",
+   "0.1 سم/يوم",
+   "لا ينزل"
+  ],
+  "c": 0,
+  "e": "One fingerbreadth per day.",
+  "ea": "عرض إصبع يوميًا."
+ },
+ {
+  "id": "n313m2",
+  "t": "m",
+  "tp": "pph",
+  "q": "The weight of the uterus at 6 weeks postpartum is about:",
+  "qa": "وزن الرحم بعد 6 أسابيع من الولادة حوالي:",
+  "o": [
+   "60 g",
+   "500 g",
+   "1000 g",
+   "2000 g"
+  ],
+  "oa": [
+   "60 جم",
+   "500 جم",
+   "1000 جم",
+   "2000 جم"
+  ],
+  "c": 0,
+  "e": "1000 g at 24 hours, 500 g at 1 week, 60 g at 6 weeks.",
+  "ea": "60 جم."
+ },
+ {
+  "id": "n313m3",
+  "t": "m",
+  "tp": "plo",
+  "q": "Lochia rubra lasts from:",
+  "qa": "تستمر اللوكيا الحمراء من:",
+  "o": [
+   "Day 1 to day 4 (sometimes 7)",
+   "Day 10 to 20",
+   "Week 4 to 6",
+   "Week 6 to 8"
+  ],
+  "oa": [
+   "اليوم 1 إلى 4 (أحيانًا 7)",
+   "اليوم 10 إلى 20",
+   "الأسبوع 4 إلى 6",
+   "الأسبوع 6 إلى 8"
+  ],
+  "c": 0,
+  "e": "Red color due to blood and decidual shreds.",
+  "ea": "لونها أحمر."
+ },
+ {
+  "id": "n313m4",
+  "t": "m",
+  "tp": "plo",
+  "q": "Lochia alba is:",
+  "qa": "اللوكيا البيضاء:",
+  "o": [
+   "Creamy white with leucocytes and mucus",
+   "Bright red",
+   "Pink with serum",
+   "Green"
+  ],
+  "oa": [
+   "كريمية بيضاء بها كرات بيضاء ومخاط",
+   "حمراء",
+   "وردية بمصل",
+   "خضراء"
+  ],
+  "c": 0,
+  "e": "It remains until about the 10th day.",
+  "ea": "حتى اليوم 10 تقريبًا."
+ },
+ {
+  "id": "n313m5",
+  "t": "m",
+  "tp": "pbd",
+  "q": "Most non-nursing mothers resume menstruation within:",
+  "qa": "معظم الأمهات غير المرضعات تعود لديهن الدورة خلال:",
+  "o": [
+   "1-2 weeks",
+   "7-9 weeks",
+   "6 months",
+   "2 years"
+  ],
+  "oa": [
+   "1-2 أسبوع",
+   "7-9 أسابيع",
+   "6 شهور",
+   "سنتين"
+  ],
+  "c": 1,
+  "e": "Lactating mothers usually not earlier than 3-4 months.",
+  "ea": "المرضعات 3-4 شهور."
+ },
+ {
+  "id": "n313m6",
+  "t": "m",
+  "tp": "pbd",
+  "q": "The pulse in the first 24-48 hours postpartum is commonly:",
+  "qa": "النبض في أول 24-48 ساعة بعد الولادة عادة:",
+  "o": [
+   "Physiological bradycardia 60-70",
+   "Tachycardia 120",
+   "Irregular",
+   "Absent"
+  ],
+  "oa": [
+   "بطء فسيولوجي 60-70",
+   "سرعة 120",
+   "غير منتظم",
+   "غائب"
+  ],
+  "c": 0,
+  "e": "Due to the rest period after labor.",
+  "ea": "بسبب الراحة بعد الولادة."
+ },
+ {
+  "id": "n313m7",
+  "t": "m",
+  "tp": "pbd",
+  "q": "Hypertension over what level suggests postpartum toxemia?",
+  "qa": "ارتفاع الضغط فوق أي مستوى يوحي بتسمم ما بعد الولادة؟",
+  "o": [
+   "120/80",
+   "130/85",
+   "140/90",
+   "100/60"
+  ],
+  "oa": [
+   "120/80",
+   "130/85",
+   "140/90",
+   "100/60"
+  ],
+  "c": 2,
+  "e": "Over 140/90 mm Hg.",
+  "ea": "فوق 140/90."
+ },
+ {
+  "id": "n313m8",
+  "t": "m",
+  "tp": "pnc",
+  "q": "A temperature of 38 C or above for two consecutive days after the first 24 hours suggests:",
+  "qa": "حرارة 38 فأكثر لمدة يومين متتاليين بعد أول 24 ساعة تدل على:",
+  "o": [
+   "Puerperal infection",
+   "Normal involution",
+   "Milk secretion",
+   "Dehydration only"
+  ],
+  "oa": [
+   "عدوى نفاسية",
+   "ارتداد طبيعي",
+   "إدرار اللبن",
+   "جفاف فقط"
+  ],
+  "c": 0,
+  "e": "An early sign of puerperal infection.",
+  "ea": "علامة مبكرة للعدوى النفاسية."
+ },
+ {
+  "id": "n313m9",
+  "t": "m",
+  "tp": "pnc",
+  "q": "The daily calorie requirement of a postpartum mother is:",
+  "qa": "احتياج الأم النفساء من السعرات يوميًا:",
+  "o": [
+   "1500",
+   "2000",
+   "3000-3500",
+   "5000"
+  ],
+  "oa": [
+   "1500",
+   "2000",
+   "3000-3500",
+   "5000"
+  ],
+  "c": 2,
+  "e": "With 2.5-3 liters of fluids.",
+  "ea": "مع 2.5-3 لتر سوائل."
+ },
+ {
+  "id": "n313m10",
+  "t": "m",
+  "tp": "pnc",
+  "q": "Voiding should be encouraged within:",
+  "qa": "يجب تشجيع التبول خلال:",
+  "o": [
+   "6-8 hours after labor",
+   "24 hours",
+   "48 hours",
+   "1 week"
+  ],
+  "oa": [
+   "6-8 ساعات بعد الولادة",
+   "24 ساعة",
+   "48 ساعة",
+   "أسبوع"
+  ],
+  "c": 0,
+  "e": "If no urine after 12 hours start simple measures.",
+  "ea": "إن لم يتبول بعد 12 ساعة."
+ },
+ {
+  "id": "n313m11",
+  "t": "m",
+  "tp": "pnc",
+  "q": "Non-absorbable perineal sutures are removed on:",
+  "qa": "تزال الغرز غير القابلة للامتصاص في:",
+  "o": [
+   "The 5th or 6th day",
+   "The 1st day",
+   "The 20th day",
+   "The 40th day"
+  ],
+  "oa": [
+   "اليوم الخامس أو السادس",
+   "اليوم الأول",
+   "اليوم 20",
+   "اليوم 40"
+  ],
+  "c": 0,
+  "e": "Inspect sutures daily.",
+  "ea": "فحص الغرز يوميًا."
+ },
+ {
+  "id": "n313t0",
+  "t": "t",
+  "tp": "pph",
+  "q": "Involution occurs by autolysis and ischemia.",
+  "qa": "يحدث ارتداد الرحم بالتحلل الذاتي ونقص التروية.",
+  "v": true,
+  "e": "The two processes of involution.",
+  "ea": "العمليتان."
+ },
+ {
+  "id": "n313t1",
+  "t": "t",
+  "tp": "plo",
+  "q": "Lochia is acidic in reaction.",
+  "qa": "اللوكيا حمضية التفاعل.",
+  "v": false,
+  "e": "It is alkaline.",
+  "ea": "قلوية."
+ },
+ {
+  "id": "n313t2",
+  "t": "t",
+  "tp": "pbd",
+  "q": "Plasminogen increases during pregnancy, so the mother is protected from clots.",
+  "qa": "يزيد البلازمينوجين في الحمل فتحمى الأم من التجلط.",
+  "v": false,
+  "e": "Plasminogen does not increase, so she is at risk of thrombus.",
+  "ea": "لا يزيد فتزداد خطورة التجلط."
+ },
+ {
+  "id": "n313t3",
+  "t": "t",
+  "tp": "pbd",
+  "q": "The external os of the cervix stays slit-like after vaginal delivery.",
+  "qa": "تبقى الفتحة الخارجية لعنق الرحم شقية بعد الولادة المهبلية.",
+  "v": true,
+  "e": "The shape of the external os is permanently changed.",
+  "ea": "شكلها يتغير للأبد."
+ },
+ {
+  "id": "n313t4",
+  "t": "t",
+  "tp": "pnc",
+  "q": "Supine and semi-sitting positions are recommended in the puerperium.",
+  "qa": "يوصى بالاستلقاء على الظهر ونصف الجلوس في النفاس.",
+  "v": false,
+  "e": "Both should be avoided.",
+  "ea": "يتجنبان."
+ },
+ {
+  "id": "n313t5",
+  "t": "t",
+  "tp": "pbf",
+  "q": "Breastfeeding provides natural contraception.",
+  "qa": "الرضاعة الطبيعية تمنع الحمل طبيعيًا.",
+  "v": true,
+  "e": "One advantage for the mother.",
+  "ea": "من فوائد الأم."
+ },
+ {
+  "id": "n313s0",
+  "t": "s",
+  "tp": "pph",
+  "q": "Mention the two processes of uterine involution.",
+  "qa": "اذكر عمليتي ارتداد الرحم.",
+  "a": "1) Autolysis (self-digestion): muscle protein is broken down by proteolytic enzymes, absorbed in the blood and excreted in the urine. 2) Ischemia (decreased blood supply): contraction and retraction of the muscle fibers compress the blood vessels; old vessels are obliterated by thrombosis and degenerate.",
+  "aa": "1) التحلل الذاتي: تكسر بروتين العضلات بإنزيمات وامتصاصه في الدم وإخراجه في البول. 2) نقص التروية: انقباض وانكماش الألياف العضلية يضغط الأوعية ويقل الدم؛ تنسد الأوعية القديمة بالتجلط وتتحلل.",
+  "kw": [
+   [
+    "autolysis",
+    "self-digestion"
+   ],
+   [
+    "enzyme"
+   ],
+   [
+    "ischemia",
+    "blood supply"
+   ],
+   [
+    "thrombosis",
+    "obliterat"
+   ]
+  ],
+  "h": "Autolysis and ischemia"
+ },
+ {
+  "id": "n313s1",
+  "t": "s",
+  "tp": "pph",
+  "q": "Describe the rate of involution of the uterus.",
+  "qa": "اوصف معدل ارتداد الرحم.",
+  "a": "Immediately after delivery the uterus is as large as a grapefruit, midway between the symphysis pubis and the umbilicus. Within an hour the fundus rises above the umbilicus for about 24 hours (weight about 1000 g). Then it descends about 1 cm (one fingerbreadth) per day, so by the 10th day it is in the pelvic cavity. Weight 500 g at one week and 60 g at 6 weeks.",
+  "aa": "بعد الولادة مباشرة يكون الرحم بحجم الجريب فروت بين العانة والسرة. خلال ساعة يرتفع القاع فوق السرة لمدة 24 ساعة تقريبًا (الوزن 1000 جم). ثم ينزل حوالي 1 سم يوميًا فيصبح في اليوم العاشر داخل الحوض. الوزن 500 جم بعد أسبوع و60 جم بعد 6 أسابيع.",
+  "kw": [
+   [
+    "grapefruit"
+   ],
+   [
+    "umbilicus"
+   ],
+   [
+    "1 cm",
+    "fingerbreadth"
+   ],
+   [
+    "10th day",
+    "10"
+   ],
+   [
+    "500"
+   ],
+   [
+    "60"
+   ]
+  ],
+  "h": "1 cm/day, pelvic by day 10"
+ },
+ {
+  "id": "n313s2",
+  "t": "s",
+  "tp": "plo",
+  "q": "Mention the types of lochia.",
+  "qa": "اذكر أنواع الإفرازات النفاسية.",
+  "a": "Lochia rubra: red, blood, decidual shreds, from day 1 to day 4 (sometimes 7). Lochia serosa: pinkish yellow, less blood and more serum, for another 3-4 days. Lochia alba: creamy or white, leucocytes and mucus, remains until about the 10th day.",
+  "aa": "اللوكيا الحمراء: دم وأنسجة من اليوم 1 إلى 4 (وأحيانًا 7). المصلية: وردية صفراء أقل دمًا وأكثر مصلاً لمدة 3-4 أيام أخرى. البيضاء: كريمية أو بيضاء بها كرات بيضاء ومخاط حتى اليوم 10 تقريبًا.",
+  "kw": [
+   [
+    "rubra",
+    "red"
+   ],
+   [
+    "serosa",
+    "pink"
+   ],
+   [
+    "alba",
+    "white",
+    "creamy"
+   ],
+   [
+    "4",
+    "7",
+    "10"
+   ]
+  ],
+  "h": "Rubra, serosa, alba"
+ },
+ {
+  "id": "n313s3",
+  "t": "s",
+  "tp": "pbd",
+  "q": "Describe the changes of the cervix, vagina and perineum after delivery.",
+  "qa": "اوصف تغيرات عنق الرحم والمهبل والعجان بعد الولادة.",
+  "a": "Cervix: small tears and edema, rapid healing; at the end of the first week it is firm and the external os is pencil width; the external os stays slit-like. Vagina: diminishes in size but not to the pre-pregnancy state; rugae reappear in the third week; the hymen is permanently torn. Perineum: stretched and thinned, pelvic floor muscles weak, edematous and bruised.",
+  "aa": "عنق الرحم: تمزقات صغيرة وورم ويلتئم بسرعة؛ نهاية الأسبوع الأول صلب والفتحة الخارجية بعرض قلم وتبقى شقية. المهبل: يصغر لكن لا يعود كما كان؛ تظهر التجاعيد في الأسبوع الثالث؛ غشاء البكارة ممزق للأبد. العجان: ممدد ورقيق وعضلات قاع الحوض ضعيفة ومتورمة وبها كدمات.",
+  "kw": [
+   [
+    "cervix",
+    "pencil"
+   ],
+   [
+    "slit"
+   ],
+   [
+    "vagina",
+    "rugae",
+    "third week"
+   ],
+   [
+    "hymen"
+   ],
+   [
+    "perineum",
+    "pelvic floor"
+   ]
+  ],
+  "h": "Cervix slit-like, rugae at 3 weeks"
+ },
+ {
+  "id": "n313s4",
+  "t": "s",
+  "tp": "pbd",
+  "q": "When do ovulation and menstruation resume after delivery?",
+  "qa": "متى يعود التبويض والطمث بعد الولادة؟",
+  "a": "Non-nursing mothers resume menstruation within 7-9 weeks. In lactating mothers it usually reappears not earlier than 3-4 months, sometimes as late as 24 months. The first period is profuse and prolonged. Ovulation can start before menstruation, so another pregnancy can occur.",
+  "aa": "غير المرضعات خلال 7-9 أسابيع. المرضعات غالبًا بعد 3-4 شهور وأحيانًا حتى 24 شهرًا. أول دورة غزيرة وطويلة. قد يبدأ التبويض قبل الطمث فيمكن حدوث حمل.",
+  "kw": [
+   [
+    "7",
+    "9 weeks"
+   ],
+   [
+    "3-4 months",
+    "3 to 4"
+   ],
+   [
+    "24"
+   ],
+   [
+    "profuse"
+   ],
+   [
+    "ovulation",
+    "pregnancy"
+   ]
+  ],
+  "h": "7-9 weeks vs 3-24 months"
+ },
+ {
+  "id": "n313s5",
+  "t": "s",
+  "tp": "pbd",
+  "q": "Describe the cardiovascular changes after delivery (blood volume, diuresis, diaphoresis, coagulation).",
+  "qa": "اوصف التغيرات القلبية الوعائية بعد الولادة.",
+  "a": "Normal delivery blood loss is 300-500 ml (500-1000 ml in cesarean). The excess fluid is removed by diuresis (decline in aldosterone, urine up to 3000 ml/day) and diaphoresis (profuse perspiration, often at night). Fibrinogen is increased (protection against hemorrhage) but plasminogen is not, so the mother is at risk of thrombus formation.",
+  "aa": "فقد الدم 300-500 مل في الولادة الطبيعية (500-1000 في القيصرية). يزول السائل الزائد بالإدرار (نقص الألدوستيرون وبول حتى 3000 مل/يوم) والتعرق (غالبًا ليلاً). الفيبرينوجين مرتفع (حماية من النزف) دون البلازمينوجين فيزيد خطر التجلط.",
+  "kw": [
+   [
+    "300",
+    "500"
+   ],
+   [
+    "diuresis",
+    "aldosterone"
+   ],
+   [
+    "diaphoresis",
+    "perspiration"
+   ],
+   [
+    "fibrinogen"
+   ],
+   [
+    "thrombus",
+    "clot"
+   ]
+  ],
+  "h": "Diuresis, sweating, clot risk"
+ },
+ {
+  "id": "n313s6",
+  "t": "s",
+  "tp": "pbd",
+  "q": "Describe the changes in vital signs in the puerperium.",
+  "qa": "اوصف تغيرات العلامات الحيوية في النفاس.",
+  "a": "Temperature slightly elevated (0.5 degree in the first 24 hours, up to 38) due to dehydration; later rise by milk engorgement (3rd-4th day), constipation or excitement. Pulse: physiological bradycardia 60-70 b/min for 24-48 hours. Respiration more abdominal. BP: no change; hypotension suggests PPH, hypertension over 140/90 suggests postpartum toxemia.",
+  "aa": "الحرارة مرتفعة قليلاً (0.5 درجة في أول 24 ساعة وحتى 38) بسبب الجفاف؛ وبعدها بسبب احتقان الثدي (اليوم 3-4) أو الإمساك أو الانفعال. النبض: بطء فسيولوجي 60-70 لمدة 24-48 ساعة. التنفس بطني. الضغط: لا تغير؛ الانخفاض يوحي بنزف والارتفاع فوق 140/90 يوحي بتسمم.",
+  "kw": [
+   [
+    "temperature",
+    "38"
+   ],
+   [
+    "engorgement"
+   ],
+   [
+    "bradycardia",
+    "60"
+   ],
+   [
+    "hypotension",
+    "hemorrhage"
+   ],
+   [
+    "140/90",
+    "toxemia"
+   ]
+  ],
+  "h": "Temp up to 38, pulse 60-70, BP"
+ },
+ {
+  "id": "n313s7",
+  "t": "s",
+  "tp": "pbd",
+  "q": "Mention the causes of constipation in the puerperium.",
+  "qa": "اذكر أسباب الإمساك في النفاس.",
+  "a": "Intestinal atony, anorexia after labor, loss of body fluids, laxity of the abdominal wall, hemorrhoids, perineal trauma and episiotomy, reflex inhibition, enema in labor.",
+  "aa": "ضعف حركة الأمعاء، فقدان الشهية بعد الولادة، فقد السوائل، ارتخاء جدار البطن، البواسير، إصابة العجان والإبيزيوتومي، الحقنة الشرجية أثناء الولادة.",
+  "kw": [
+   [
+    "atony"
+   ],
+   [
+    "anorexia"
+   ],
+   [
+    "fluid"
+   ],
+   [
+    "abdominal wall",
+    "laxity"
+   ],
+   [
+    "hemorrhoid"
+   ],
+   [
+    "episiotomy",
+    "perineal"
+   ]
+  ],
+  "h": "Atony, fluid loss, hemorrhoids"
+ },
+ {
+  "id": "n313s8",
+  "t": "s",
+  "tp": "pbd",
+  "q": "What are the complications of urinary retention in the puerperium?",
+  "qa": "ما مضاعفات احتباس البول في النفاس؟",
+  "a": "Urinary tract infection and postpartum hemorrhage. The bladder has increased capacity and lost tone, and the urethra and bladder may be edematous so the mother does not feel the need to void.",
+  "aa": "عدوى المسالك البولية والنزف بعد الولادة. المثانة أكبر سعة وفقدت قوتها وقد تتورم الإحليل والمثانة فلا تشعر الأم بالحاجة للتبول.",
+  "kw": [
+   [
+    "urinary tract infection",
+    "infection"
+   ],
+   [
+    "hemorrhage"
+   ]
+  ],
+  "h": "UTI and PPH"
+ },
+ {
+  "id": "n313s9",
+  "t": "s",
+  "tp": "pbd",
+  "q": "Mention the danger signs during the postpartum period for the mother and the baby.",
+  "qa": "اذكر علامات الخطر في النفاس للأم وللطفل.",
+  "a": "Mother: excessive bleeding, foul-smelling vaginal discharge, fever with or without chills, severe abdominal pain, excessive tiredness or breathlessness, swollen hands, face and legs with severe headache or blurred vision, painful engorged breasts or cracked bleeding nipples. Baby: fever above 38 C, temperature below 35.5 C, breathing above 60/min, severe diarrhea or constipation, repeated or projectile vomiting, bleeding or offensive odor from the cord.",
+  "aa": "الأم: نزيف شديد، إفرازات كريهة، حمى، ألم بطن شديد، تعب شديد أو ضيق نفس، تورم مع صداع وتشوش رؤية، ثدي محتقن مؤلم أو حلمات متشققة. الطفل: حمى فوق 38، حرارة أقل من 35.5، تنفس أكثر من 60، إسهال أو إمساك شديد، قيء متكرر أو قذفي، نزف أو رائحة من الحبل.",
+  "kw": [
+   [
+    "bleeding"
+   ],
+   [
+    "foul"
+   ],
+   [
+    "fever"
+   ],
+   [
+    "abdominal pain"
+   ],
+   [
+    "headache",
+    "blurred"
+   ],
+   [
+    "breast",
+    "nipple"
+   ],
+   [
+    "38",
+    "35.5",
+    "60"
+   ],
+   [
+    "vomiting"
+   ],
+   [
+    "cord"
+   ]
+  ],
+  "h": "Bleeding, smell, fever, pain, swelling; baby fever, breathing, vomiting, cord"
+ },
+ {
+  "id": "n313s10",
+  "t": "s",
+  "tp": "pnc",
+  "q": "Mention the immediate nursing care of the mother in the postpartum period.",
+  "qa": "اذكر الرعاية التمريضية الفورية للأم في النفاس.",
+  "a": "Observation and recording: vital signs twice daily (38 C or above for two consecutive days after the first 24 hours suggests puerperal infection); palpate the uterus daily (firmness, fundal level, involution about 1 cm daily); examine the breasts; inspect the perineum and suture line; check lochia (color, amount, odor, clots); record urine output; examine the legs; assess emotional state (postpartum blues).",
+  "aa": "المراقبة والتسجيل: العلامات الحيوية مرتين يوميًا (38 فأكثر لمدة يومين متتاليين بعد أول 24 ساعة تدل على عدوى نفاسية)؛ جس الرحم يوميًا؛ فحص الثديين؛ فحص العجان والغرز؛ فحص اللوكيا؛ تسجيل البول؛ فحص الساقين؛ تقييم الحالة النفسية.",
+  "kw": [
+   [
+    "vital signs"
+   ],
+   [
+    "uterus",
+    "fundal",
+    "1 cm"
+   ],
+   [
+    "breast"
+   ],
+   [
+    "perineum"
+   ],
+   [
+    "lochia"
+   ],
+   [
+    "urine"
+   ],
+   [
+    "legs"
+   ],
+   [
+    "emotional",
+    "blues"
+   ]
+  ],
+  "h": "VS, uterus, breasts, perineum, lochia, urine, legs, mood"
+ },
+ {
+  "id": "n313s11",
+  "t": "s",
+  "tp": "pnc",
+  "q": "Mention the rest, diet and hygiene care in the postpartum period.",
+  "qa": "اذكر الراحة والغذاء والنظافة في النفاس.",
+  "a": "Rest: 8 hours of sleep at night and a 2-hour afternoon nap. Diet: 3000-3500 cal/day, rich in first-class protein, calcium, iron and vitamins; fluids 2.5-3 liters daily. Hygiene: daily shower; vulva and perineal care with warm water and antiseptic; inspect sutures daily (non-absorbable sutures removed on the 5th or 6th day); breast care before and after feeding.",
+  "aa": "الراحة: 8 ساعات نوم ليلاً وقيلولة ساعتين. الغذاء: 3000-3500 سعر غني بالبروتين والكالسيوم والحديد والفيتامينات والسوائل 2.5-3 لتر. النظافة: دش يوميًا؛ العناية بالفرج والعجان بماء دافئ ومطهر؛ فحص الغرز وإزالة غير القابلة للامتصاص في اليوم 5-6؛ العناية بالثدي قبل وبعد الرضاعة.",
+  "kw": [
+   [
+    "8",
+    "2"
+   ],
+   [
+    "3000",
+    "3500"
+   ],
+   [
+    "2.5",
+    "3 liters"
+   ],
+   [
+    "shower"
+   ],
+   [
+    "perineal"
+   ],
+   [
+    "5th",
+    "6th",
+    "sutures"
+   ],
+   [
+    "breast care",
+    "breast"
+   ]
+  ],
+  "h": "Sleep 8+2, 3000-3500 cal, 2.5-3 L"
+ },
+ {
+  "id": "n313s12",
+  "t": "s",
+  "tp": "pnc",
+  "q": "Mention the proper positioning and ambulation in the postpartum period.",
+  "qa": "اذكر الأوضاع المناسبة والحركة في النفاس.",
+  "a": "During the first 8 hours any comfortable position; then prone or lateral positions to facilitate involution and lochia drainage; sitting is recommended; knee-chest position prevents retroversion of the uterus; avoid supine and semi-sitting. Early ambulation prevents blood stasis and deep venous thrombosis; avoid heavy activity.",
+  "aa": "أول 8 ساعات أي وضع مريح؛ ثم الانبطاح أو الجانبي لتسهيل ارتداد الرحم وتصريف اللوكيا؛ الجلوس مفيد؛ وضع الركبتين والصدر يمنع ميل الرحم للخلف؛ تجنب الاستلقاء على الظهر ونصف الجلوس. المشي المبكر يمنع الركود والجلطات؛ تجنب المجهود الشديد.",
+  "kw": [
+   [
+    "8"
+   ],
+   [
+    "prone",
+    "lateral"
+   ],
+   [
+    "sitting"
+   ],
+   [
+    "knee-chest",
+    "knee chest"
+   ],
+   [
+    "avoid",
+    "supine"
+   ],
+   [
+    "ambulation",
+    "thrombosis"
+   ]
+  ],
+  "h": "Prone/lateral, early walking"
+ },
+ {
+  "id": "n313s13",
+  "t": "s",
+  "tp": "pnc",
+  "q": "Describe the promotion of bladder and bowel function in the puerperium.",
+  "qa": "اذكر تعزيز وظيفة المثانة والأمعاء في النفاس.",
+  "a": "Encourage voiding within 6-8 hours after labor; if no urine after 12 hours use simple measures to induce voiding, then aseptic catheterization if it fails. Bowel: there may be no bowel action for a couple of days; glycerin suppository may relieve constipation.",
+  "aa": "تشجيع التبول خلال 6-8 ساعات؛ إن لم يحدث بعد 12 ساعة إجراءات بسيطة ثم قسطرة معقمة؛ الأمعاء: قد لا يحدث إخراج لعدة أيام؛ لبوس الجلسرين للإمساك.",
+  "kw": [
+   [
+    "6-8",
+    "6 to 8"
+   ],
+   [
+    "12"
+   ],
+   [
+    "catheter"
+   ],
+   [
+    "glycerin",
+    "suppository"
+   ]
+  ],
+  "h": "Void in 6-8 h, catheter after 12 h"
+ },
+ {
+  "id": "n313s14",
+  "t": "s",
+  "tp": "pnc",
+  "q": "Mention the importance of postnatal exercises.",
+  "qa": "اذكر أهمية تمارين ما بعد الولادة.",
+  "a": "They promote circulation, lessen the possibility of DVT and restore the muscle tone of the abdominal wall and pelvic floor, and give a sense of wellbeing. Deep breathing and free movements start on the day of delivery; Kegel and pelvic floor exercises later.",
+  "aa": "تنشط الدورة الدموية وتقلل الجلطات وتعيد قوة عضلات البطن وقاع الحوض وتعطي إحساسًا بالراحة. تبدأ التمارين بالتنفس العميق في يوم الولادة وكيجل لاحقًا.",
+  "kw": [
+   [
+    "circulation"
+   ],
+   [
+    "dvt",
+    "thrombosis"
+   ],
+   [
+    "muscle tone",
+    "abdominal",
+    "pelvic floor"
+   ],
+   [
+    "wellbeing",
+    "well being"
+   ]
+  ],
+  "h": "Circulation, DVT, muscle tone"
+ },
+ {
+  "id": "n313s15",
+  "t": "s",
+  "tp": "pbf",
+  "q": "Mention the advantages of breastfeeding for the baby and the mother.",
+  "qa": "اذكر فوائد الرضاعة الطبيعية للطفل وللأم.",
+  "a": "Baby: immunological protection from infections, provides nutrition, easily digested, less sodium and protein than cow's milk, better calcium absorption, least allergenic, promotes development of facial muscles, jaw and teeth, less overfeeding and obesity, natural laxative effect, psychological needs. Mother: oxytocin release aids involution, strong mother-infant relationship, convenient and cost effective, less breast cancer, natural contraception.",
+  "aa": "للطفل: مناعة ضد العدوى، تغذية كاملة، سهل الهضم، صوديوم وبروتين أقل من لبن البقر، امتصاص أفضل للكالسيوم، أقل حساسية، ينمي عضلات الوجه والفك والأسنان، أقل سمنة، ملين طبيعي، يلبي الاحتياج النفسي. للأم: الأوكسيتوسين يساعد ارتداد الرحم، علاقة قوية، سهل واقتصادي، أقل سرطان ثدي، منع حمل طبيعي.",
+  "kw": [
+   [
+    "immun"
+   ],
+   [
+    "nutrition"
+   ],
+   [
+    "digest"
+   ],
+   [
+    "allergenic"
+   ],
+   [
+    "oxytocin",
+    "involution"
+   ],
+   [
+    "relationship"
+   ],
+   [
+    "cancer"
+   ],
+   [
+    "contraception"
+   ]
+  ],
+  "h": "Baby immunity; mother involution, bonding"
+ },
+ {
+  "id": "ob313n1",
+  "t": "d",
+  "tp": "pph",
+  "q": "Define: Puerperium.",
+  "qa": "عرّف: فترة النفاس.",
+  "rp": 1,
+  "a": "it is the first six weeks following the birth of the infant in which maternal body in general and genital organs in particular return to pre-pregnancy state",
+  "aa": "هي الأسابيع الستة الأولى بعد ولادة الطفل، حيث يعود جسم الأم عامةً والأعضاء التناسلية خاصةً إلى حالتها قبل الحمل.",
+  "kw": [
+   [
+    "first",
+    "six",
+    "weeks"
+   ],
+   [
+    "birth",
+    "infant"
+   ],
+   [
+    "return",
+    "pre-pregnancy",
+    "state"
+   ]
+  ],
+  "h": "Definition of puerperium",
+  "e": "Puerperium is the first six weeks after the birth of the infant, during which the mother's body in general and the genital organs in particular return to the pre-pregnancy state.",
+  "ea": "فترة النفاس هي الأسابيع الستة الأولى بعد ولادة الطفل، حيث يعود جسم الأم عامةً والأعضاء التناسلية خاصةً إلى حالتها قبل الحمل."
+ },
+ {
+  "id": "ob313n2",
+  "t": "d",
+  "tp": "plo",
+  "q": "Define: Lochia Lochia —.",
+  "qa": "عرّف: الهلابة (Lochia).",
+  "rp": 1,
+  "a": "It is the uterine discharge coming through the vagina during the first 3-4 weeks or the post partum",
+  "aa": "هي الإفرازات الرحمية الخارجة عبر المهبل خلال الأسابيع الثلاثة إلى الأربعة الأولى بعد الولادة.",
+  "kw": [
+   [
+    "uterine",
+    "discharge"
+   ],
+   [
+    "vagina"
+   ],
+   [
+    "first",
+    "weeks"
+   ],
+   [
+    "postpartum"
+   ]
+  ],
+  "h": "Definition of lochia",
+  "e": "Lochia is the uterine discharge coming through the vagina during the first 3-4 weeks of the postpartum period.",
+  "ea": "الهلابة هي الإفرازات الرحمية الخارجة عبر المهبل خلال الأسابيع الثلاثة إلى الأربعة الأولى بعد الولادة."
+ },
+ {
+  "id": "ob313n3",
+  "t": "d",
+  "tp": "plo",
+  "q": "Define: Lochia rubra.",
+  "qa": "عرّف: الهلابة الحمراء (Lochia rubra).",
+  "rp": 1,
+  "a": "Red in color due to the presence of a fair amount of blood, shreds of the decidua, large amount of chorion, aminiotic fluid, lanugo hair, vernix caseosa, and. Lasts from the 1st post partum days, to the 4th day (and sometimes to 7th day).",
+  "aa": "حمراء اللون بسبب وجود كمية معقولة من الدم وقطع من الساقط وكمية كبيرة من المشيمة والسائل الأمنيوسي وشعر اللانوجو والطلاء الجبني. تستمر من اليوم الأول بعد الولادة حتى اليوم الرابع (وأحيانًا حتى اليوم السابع).",
+  "kw": [
+   [
+    "red",
+    "blood"
+   ],
+   [
+    "decidua"
+   ],
+   [
+    "chorion"
+   ],
+   [
+    "amniotic",
+    "fluid"
+   ],
+   [
+    "lanugo"
+   ],
+   [
+    "vernix"
+   ],
+   [
+    "first",
+    "fourth",
+    "day"
+   ]
+  ],
+  "h": "Definition of lochia rubra",
+  "e": "Lochia rubra is red due to blood, shreds of decidua, chorion, amniotic fluid, lanugo hair and vernix caseosa, and lasts from the 1st postpartum day to the 4th day (sometimes to the 7th day).",
+  "ea": "الهلابة الحمراء حمراء اللون بسبب الدم وقطع الساقط والمشيمة والسائل الأمنيوسي وشعر اللانوجو والطلاء الجبني، وتستمر من اليوم الأول بعد الولادة حتى اليوم الرابع (وأحيانًا حتى اليوم السابع)."
+ },
+ {
+  "id": "ob313n4",
+  "t": "d",
+  "tp": "plo",
+  "q": "Define: Lochia serosa. (Exam 2021)",
+  "qa": "عرّف: الهلابة المصلية (Lochia serosa). (امتحان 2021)",
+  "rp": 2,
+  "a": "Pinkish yellow discharge containing less blood and more serum. Extends for another 3 to 4 days",
+  "aa": "إفراز وردي مائل إلى الأصفر يحتوي على دم أقل ومصل أكثر. يستمر لمدة 3 إلى 4 أيام أخرى.",
+  "kw": [
+   [
+    "pinkish",
+    "yellow"
+   ],
+   [
+    "less",
+    "blood"
+   ],
+   [
+    "more",
+    "serum"
+   ],
+   [
+    "3",
+    "4",
+    "days"
+   ]
+  ],
+  "h": "Definition of lochia serosa",
+  "e": "Lochia serosa is a pinkish-yellow discharge containing less blood and more serum, extending for another 3 to 4 days.",
+  "ea": "الهلابة المصلية إفراز وردي مائل إلى الأصفر يحتوي على دم أقل ومصل أكثر، ويستمر لمدة 3 إلى 4 أيام أخرى."
+ },
+ {
+  "id": "ob313n5",
+  "t": "d",
+  "tp": "plo",
+  "q": "Define: Lochia alba.",
+  "qa": "عرّف: الهلابة البيضاء (Lochia alba).",
+  "rp": 1,
+  "a": "Creamy or white colored discharge containing leucocytes and mucus. It remains the 10th day postpartum",
+  "aa": "إفراز كريمي أو أبيض اللون يحتوي على كريات بيضاء ومخاط. يبقى حتى اليوم العاشر بعد الولادة.",
+  "kw": [
+   [
+    "creamy",
+    "white"
+   ],
+   [
+    "leucocytes"
+   ],
+   [
+    "mucus"
+   ],
+   [
+    "10th",
+    "day"
+   ]
+  ],
+  "h": "Definition of lochia alba",
+  "e": "Lochia alba is a creamy or white discharge containing leucocytes and mucus, remaining until the 10th day postpartum.",
+  "ea": "الهلابة البيضاء إفراز كريمي أو أبيض اللون يحتوي على كريات بيضاء ومخاط، ويبقى حتى اليوم العاشر بعد الولادة."
+ },
+ {
+  "id": "ob313n6",
+  "t": "d",
+  "tp": "pph",
+  "q": "Define: Involution of the uterus.",
+  "qa": "عرّف: انكماش الرحم (Involution of the uterus).",
+  "rp": 1,
+  "a": "It refers to changes that reproductive organs, especially the uterus, under go after",
+  "aa": "يشير إلى التغيرات التي تطرأ على الأعضاء التناسلية، وخاصة الرحم، بعد الولادة.",
+  "kw": [
+   [
+    "changes"
+   ],
+   [
+    "reproductive",
+    "organs"
+   ],
+   [
+    "uterus"
+   ],
+   [
+    "after",
+    "delivery"
+   ]
+  ],
+  "h": "Definition of uterine involution",
+  "e": "Involution of the uterus refers to the changes that the reproductive organs, especially the uterus, undergo after delivery.",
+  "ea": "انكماش الرحم يشير إلى التغيرات التي تطرأ على الأعضاء التناسلية، وخاصة الرحم، بعد الولادة."
+ },
+ {
+  "id": "ob313n7",
+  "t": "c",
+  "tp": "pph",
+  "q": "Complete: Subinvolution of uterus is ______.",
+  "qa": "أكمل: ضعف انكماش الرحم هو ______.",
+  "rp": 1,
+  "a": "delayed or incomplete involution of the uterus after delivery",
+  "aa": "تأخر أو عدم اكتمال انكماش الرحم بعد الولادة",
+  "kw": [
+   [
+    "subinvolution"
+   ],
+   [
+    "uterus"
+   ],
+   [
+    "involution"
+   ]
+  ],
+  "h": "Subinvolution of the uterus",
+  "e": "Subinvolution is delayed or incomplete involution of the uterus after delivery.",
+  "ea": "ضعف انكماش الرحم هو تأخر أو عدم اكتمال انكماش الرحم بعد الولادة."
+ },
+ {
+  "id": "ob313n8",
+  "t": "m",
+  "tp": "pph",
+  "q": "The puerperium period is (Exams 2022, 2023, 2025)",
+  "qa": "فترة النفاس هي (امتحانات 2022، 2023، 2025)",
+  "rp": 4,
+  "o": [
+   "The first 6 weeks following the birth of an infant",
+   "The first 5 weeks following the birth of an infant",
+   "The first 8 weeks following the birth of an infant",
+   "The first 7 weeks following the birth of an infant"
+  ],
+  "oa": [
+   "الأسابيع الستة الأولى بعد ولادة الطفل",
+   "الأسابيع الخمسة الأولى بعد ولادة الطفل",
+   "الأسابيع الثمانية الأولى بعد ولادة الطفل",
+   "الأسابيع السبعة الأولى بعد ولادة الطفل"
+  ],
+  "c": 0,
+  "e": "The puerperium is the first 6 weeks following the birth of an infant.",
+  "ea": "فترة النفاس هي الأسابيع الستة الأولى بعد ولادة الطفل."
+ },
+ {
+  "id": "ob313n9",
+  "t": "m",
+  "tp": "plo",
+  "q": "Lochia alba remains (Exam 2023)",
+  "qa": "تبقى الهلابة البيضاء حتى (امتحان 2023)",
+  "rp": 2,
+  "o": [
+   "3rd day",
+   "4th day",
+   "10 th day"
+  ],
+  "oa": [
+   "اليوم الثالث",
+   "اليوم الرابع",
+   "اليوم العاشر"
+  ],
+  "c": 2,
+  "e": "Lochia alba remains until the 10th day postpartum.",
+  "ea": "تبقى الهلابة البيضاء حتى اليوم العاشر بعد الولادة."
+ },
+ {
+  "id": "ob313n10",
+  "t": "m",
+  "tp": "pnc",
+  "q": "Danger signs during post-partum period for the mother include the following except (Exam 2023)",
+  "qa": "تشمل علامات الخطر أثناء فترة ما بعد الولادة للأم ما يلي ما عدا (امتحان 2023)",
+  "rp": 2,
+  "o": [
+   "Foul smelling vaginal discharge",
+   "Severe diarrhea or constipation",
+   "Excessive vaginal bleeding",
+   "Severe abdominal pain"
+  ],
+  "oa": [
+   "إفرازات مهبلية كريهة الرائحة",
+   "إسهال شديد أو إمساك",
+   "نزيف مهبلي مفرط",
+   "ألم شديد في البطن"
+  ],
+  "c": 1,
+  "e": "Severe diarrhea or constipation is not a danger sign during the postpartum period; the other options are danger signs.",
+  "ea": "الإسهال الشديد أو الإمساك ليس من علامات الخطر في فترة ما بعد الولادة، بينما الخيارات الأخرى من علامات الخطر."
+ },
+ {
+  "id": "ob313n11",
+  "t": "m",
+  "tp": "plo",
+  "q": "Characteristics of lochia serosa are (Exam 2026)",
+  "qa": "من خصائص الهلابة المصلية (امتحان 2026)",
+  "rp": 2,
+  "o": [
+   "Pinkish yellow discharge",
+   "Creamy or white colored",
+   "Lasts from the 1stto 4thpostpartum days",
+   "Red in color"
+  ],
+  "oa": [
+   "إفراز وردي مائل إلى الأصفر",
+   "كريمي أو أبيض اللون",
+   "يستمر من اليوم الأول إلى اليوم الرابع بعد الولادة",
+   "أحمر اللون"
+  ],
+  "c": 0,
+  "e": "Lochia serosa is a pinkish-yellow discharge.",
+  "ea": "الهلابة المصلية إفراز وردي مائل إلى الأصفر."
+ },
+ {
+  "id": "ob313n12",
+  "t": "m",
+  "tp": "pbf",
+  "q": "Advantage of breast feeding for the mother contain all the following except",
+  "qa": "تشمل فوائد الرضاعة الطبيعية للأم كل ما يلي ما عدا",
+  "rp": 1,
+  "o": [
+   "Natural contraception",
+   "Immunological properties help prevent infection",
+   "Less incidence of breast cancer",
+   "Cost effective"
+  ],
+  "oa": [
+   "وسيلة طبيعية لمنع الحمل",
+   "خصائص مناعية تساعد على منع العدوى",
+   "انخفاض معدل الإصابة بسرطان الثدي",
+   "اقتصادية التكلفة"
+  ],
+  "c": 1,
+  "e": "Immunological properties that help prevent infection are an advantage for the baby, not for the mother.",
+  "ea": "الخصائص المناعية التي تساعد على منع العدوى فائدة للطفل وليست للأم."
+ },
+ {
+  "id": "ob313n13",
+  "t": "m",
+  "tp": "pph",
+  "q": "It is bleeding occur after the first 24 hours of delivery and up to the end of puerperium this means",
+  "qa": "هو نزيف يحدث بعد أول 24 ساعة من الولادة وحتى نهاية فترة النفاس، وهذا يعني",
+  "rp": 1,
+  "o": [
+   "Ante natal hemorrhage",
+   "Secondary post partum hemorrhage",
+   "Primary post partum hemorrhage"
+  ],
+  "oa": [
+   "نزيف قبل الولادة",
+   "نزيف ما بعد الولادة الثانوي",
+   "نزيف ما بعد الولادة الأولي"
+  ],
+  "c": 1,
+  "e": "Bleeding after the first 24 hours of delivery up to the end of puerperium is secondary postpartum hemorrhage.",
+  "ea": "النزيف الذي يحدث بعد أول 24 ساعة من الولادة وحتى نهاية فترة النفاس هو نزيف ما بعد الولادة الثانوي."
+ },
+ {
+  "id": "ob313n14",
+  "t": "m",
+  "tp": "pph",
+  "q": "Immediately following delivery, the uterus can be palpated at (Exam 2026)",
+  "qa": "مباشرة بعد الولادة، يمكن جس الرحم عند (امتحان 2026)",
+  "rp": 2,
+  "o": [
+   "The pelvic cavity umbilicus",
+   "The level of the umbilicus",
+   "Midway between the symphysis pubis and"
+  ],
+  "oa": [
+   "تجويف الحوض عند السرة",
+   "عند مستوى السرة",
+   "في منتصف المسافة بين الارتفاق العاني والسرة"
+  ],
+  "c": 2,
+  "e": "Immediately following delivery, the uterus can be palpated midway between the symphysis pubis and the umbilicus.",
+  "ea": "مباشرة بعد الولادة، يمكن جس الرحم في منتصف المسافة بين الارتفاق العاني والسرة."
+ },
+ {
+  "id": "ob313n15",
+  "t": "m",
+  "tp": "pbf",
+  "q": "A nurse is teaching a postpartum client about breast-feeding. Which of the following instructions should the nurse include?",
+  "qa": "تقوم ممرضة بتعليم عميلة في فترة ما بعد الولادة عن الرضاعة الطبيعية. أي من التعليمات التالية يجب أن تشملها الممرضة؟",
+  "rp": 1,
+  "o": [
+   "The diet should include additional fluids",
+   "Birth control measures are unnecessary while breast- feeding.",
+   "Prenatal vitamins should be discontinued",
+   "Soap should be used to cleanse the breasts"
+  ],
+  "oa": [
+   "يجب أن يشمل النظام الغذائي سوائل إضافية",
+   "وسائل منع الحمل غير ضرورية أثناء الرضاعة الطبيعية",
+   "يجب إيقاف الفيتامينات قبل الولادة",
+   "يجب استخدام الصابون لتنظيف الثديين"
+  ],
+  "c": 0,
+  "e": "The diet should include additional fluids to support milk production.",
+  "ea": "يجب أن يشمل النظام الغذائي سوائل إضافية لدعم إنتاج الحليب."
+ },
+ {
+  "id": "ob313n16",
+  "t": "m",
+  "tp": "pph",
+  "q": "Rugae (small skin folds in the lower part) reappear in the third week postpartum in the (Exam 2026)",
+  "qa": "تظهر الطيات (ثنيات جلدية صغيرة في الجزء السفلي) مرة أخرى في الأسبوع الثالث بعد الولادة في (امتحان 2026)",
+  "rp": 2,
+  "o": [
+   "Vagina",
+   "Perineum",
+   "Uterus",
+   "Cervix"
+  ],
+  "oa": [
+   "المهبل",
+   "العجان",
+   "الرحم",
+   "عنق الرحم"
+  ],
+  "c": 0,
+  "e": "Vaginal rugae reappear in the third week postpartum.",
+  "ea": "تظهر طيات المهبل مرة أخرى في الأسبوع الثالث بعد الولادة."
+ },
+ {
+  "id": "ob313n17",
+  "t": "t",
+  "tp": "plo",
+  "q": "Lochia alba: is a red Creamy vaginal discharge at the end of puerperium (Exam 2025)",
+  "qa": "الهلابة البيضاء: إفراز مهبلي أحمر كريمي في نهاية فترة النفاس (امتحان 2025)",
+  "rp": 2,
+  "v": false,
+  "e": "False: lochia alba is a creamy or white discharge, not red.",
+  "ea": "خطأ: الهلابة البيضاء إفراز كريمي أو أبيض اللون وليست حمراء."
+ },
+ {
+  "id": "ob313n18",
+  "t": "t",
+  "tp": "pph",
+  "q": "Postpartum exercises will strength the pelvic floor, and help to prevent uterine prolapse in later life (Exam 2023)",
+  "qa": "تمارين ما بعد الولادة تقوّي قاع الحوض وتساعد على منع هبوط الرحم في مراحل لاحقة من الحياة (امتحان 2023)",
+  "rp": 2,
+  "v": true,
+  "e": "True: postpartum exercises strengthen the pelvic floor and help prevent uterine prolapse later in life.",
+  "ea": "صح: تمارين ما بعد الولادة تقوّي قاع الحوض وتساعد على منع هبوط الرحم في مراحل لاحقة من الحياة."
+ },
+ {
+  "id": "ob313n19",
+  "t": "t",
+  "tp": "pph",
+  "q": "During postpartum, endometrial regeneration is completed by 1st week",
+  "qa": "أثناء فترة ما بعد الولادة، يكتمل تجدد بطانة الرحم بحلول الأسبوع الأول",
+  "rp": 1,
+  "v": false,
+  "e": "False: endometrial regeneration is not completed by the first week; it takes longer.",
+  "ea": "خطأ: تجدد بطانة الرحم لا يكتمل بحلول الأسبوع الأول، بل يستغرق وقتًا أطول."
+ },
+ {
+  "id": "ob313n20",
+  "t": "t",
+  "tp": "pph",
+  "q": "During postpartum, vaginal rugea reappears in the third week",
+  "qa": "أثناء فترة ما بعد الولادة، تظهر طيات المهبل مرة أخرى في الأسبوع الثالث",
+  "rp": 1,
+  "v": true,
+  "e": "True: vaginal rugae reappear in the third week postpartum.",
+  "ea": "صح: تظهر طيات المهبل مرة أخرى في الأسبوع الثالث بعد الولادة."
+ },
+ {
+  "id": "ob313n21",
+  "t": "t",
+  "tp": "pph",
+  "q": "Early postpartum period means the first 24 hours after delivery",
+  "qa": "فترة ما بعد الولادة المبكرة تعني أول 24 ساعة بعد الولادة",
+  "rp": 1,
+  "v": false,
+  "e": "False: the early postpartum period is not defined as the first 24 hours after delivery.",
+  "ea": "خطأ: فترة ما بعد الولادة المبكرة لا تُعرَّف بأنها أول 24 ساعة بعد الولادة."
+ },
+ {
+  "id": "ob313n22",
+  "t": "t",
+  "tp": "pbf",
+  "q": "In lactating mothers, menstruation usually reappears not earlier than 3-4 months (Exam 2026)",
+  "qa": "لدى الأمهات المرضعات، عادةً لا يعود الطمث قبل 3-4 أشهر (امتحان 2026)",
+  "rp": 2,
+  "v": true,
+  "e": "True: in lactating mothers menstruation usually does not reappear earlier than 3-4 months.",
+  "ea": "صح: لدى الأمهات المرضعات عادةً لا يعود الطمث قبل 3-4 أشهر."
+ },
+ {
+  "id": "ob313n23",
+  "t": "t",
+  "tp": "pph",
+  "q": "Immediately following delivery, the size of uterus as large grapefruit and can be palpated at the symphysis pubis",
+  "qa": "مباشرة بعد الولادة، يكون حجم الرحم كحجم ثمرة الجريب فروت ويمكن جسّه عند الارتفاق العاني",
+  "rp": 1,
+  "v": false,
+  "e": "False: immediately after delivery the uterus is as large as a grapefruit, but it is palpated at the level of the umbilicus, not at the symphysis pubis.",
+  "ea": "خطأ: مباشرة بعد الولادة يكون الرحم بحجم ثمرة الجريب فروت، لكن يُجس عند مستوى السرة وليس عند الارتفاق العاني."
+ },
+ {
+  "id": "ob313n24",
+  "t": "t",
+  "tp": "pbd",
+  "q": "During postpartum, there is tendency to atony of the gastrointestinal tract",
+  "qa": "أثناء فترة ما بعد الولادة، توجد ميل إلى وهن الجهاز الهضمي",
+  "rp": 1,
+  "v": true,
+  "e": "True: there is a tendency to atony of the gastrointestinal tract during the postpartum period.",
+  "ea": "صح: توجد ميل إلى وهن الجهاز الهضمي أثناء فترة ما بعد الولادة."
+ },
+ {
+  "id": "ob313n25",
+  "t": "t",
+  "tp": "pph",
+  "q": "Immediately after birth fundus can be palpated just above symphsis pubis",
+  "qa": "مباشرة بعد الولادة يمكن جس قاع الرحم فوق الارتفاق العاني مباشرة",
+  "rp": 1,
+  "v": false,
+  "e": "False: immediately after birth the fundus is palpated at the level of the umbilicus, not just above the symphysis pubis.",
+  "ea": "خطأ: مباشرة بعد الولادة يُجس قاع الرحم عند مستوى السرة وليس فوق الارتفاق العاني مباشرة."
+ },
+ {
+  "id": "ob313n26",
+  "t": "t",
+  "tp": "pnc",
+  "q": "Care of the new born is one of the Nursing care during Postpartum Period (Exam 2025)",
+  "qa": "رعاية المولود الجديد من ضمن الرعاية التمريضية أثناء فترة ما بعد الولادة (امتحان 2025)",
+  "rp": 2,
+  "v": true,
+  "e": "True: care of the newborn is part of nursing care during the postpartum period.",
+  "ea": "صح: رعاية المولود الجديد جزء من الرعاية التمريضية أثناء فترة ما بعد الولادة."
+ },
+ {
+  "id": "ob313n27",
+  "t": "t",
+  "tp": "pph",
+  "q": "Puerperium is the first 8 weeks following the birth of infant",
+  "qa": "فترة النفاس هي الأسابيع الثمانية الأولى بعد ولادة الطفل",
+  "rp": 1,
+  "v": false,
+  "e": "False: puerperium is the first 6 weeks following the birth of an infant, not 8 weeks.",
+  "ea": "خطأ: فترة النفاس هي الأسابيع الستة الأولى بعد ولادة الطفل وليست ثمانية أسابيع."
+ },
+ {
+  "id": "ob313n28",
+  "t": "t",
+  "tp": "pph",
+  "q": "Depression in early postnatal period is due to the sudden changes in hormones level (Exam 2026)",
+  "qa": "الاكتئاب في فترة ما بعد الولادة المبكرة يرجع إلى التغيرات المفاجئة في مستوى الهرمونات (امتحان 2026)",
+  "rp": 2,
+  "v": true,
+  "e": "True: depression in the early postnatal period is due to sudden changes in hormone levels.",
+  "ea": "صح: الاكتئاب في فترة ما بعد الولادة المبكرة يرجع إلى التغيرات المفاجئة في مستوى الهرمونات."
+ },
+ {
+  "id": "ob313n29",
+  "t": "t",
+  "tp": "plo",
+  "q": "Lochia alba is pinkish yellow discharge containing less blood",
+  "qa": "الهلابة البيضاء إفراز وردي مائل إلى الأصفر يحتوي على دم أقل",
+  "rp": 1,
+  "v": false,
+  "e": "False: lochia alba is a creamy or white discharge; the pinkish-yellow discharge with less blood is lochia serosa.",
+  "ea": "خطأ: الهلابة البيضاء إفراز كريمي أو أبيض اللون، أما الإفراز الوردي المائل إلى الأصفر الذي يحتوي على دم أقل فهو الهلابة المصلية."
+ },
+ {
+  "id": "ob313n30",
+  "t": "t",
+  "tp": "plo",
+  "q": "Lochia color has change from red to white color at the end of puerperium",
+  "qa": "يتغير لون الهلابة من الأحمر إلى الأبيض في نهاية فترة النفاس",
+  "rp": 1,
+  "v": true,
+  "e": "True: lochia changes from red to white by the end of puerperium.",
+  "ea": "صح: يتغير لون الهلابة من الأحمر إلى الأبيض في نهاية فترة النفاس."
+ },
+ {
+  "id": "ob313n31",
+  "t": "t",
+  "tp": "pbf",
+  "q": "In lactating mother the menstruation resume within 7 to 9 weeks after delivery (Exam 2026)",
+  "qa": "لدى الأم المرضعة يعود الطمث خلال 7 إلى 9 أسابيع بعد الولادة (امتحان 2026)",
+  "rp": 2,
+  "v": false,
+  "e": "False: in a lactating mother menstruation usually does not resume before 3-4 months.",
+  "ea": "خطأ: لدى الأم المرضعة عادةً لا يعود الطمث قبل 3-4 أشهر."
+ },
+ {
+  "id": "ob313n32",
+  "t": "t",
+  "tp": "plo",
+  "q": "Lochia is alkaline in reaction",
+  "qa": "الهلابة قلوية التفاعل",
+  "rp": 1,
+  "v": true,
+  "e": "True: lochia is alkaline in reaction.",
+  "ea": "صح: الهلابة قلوية التفاعل."
+ },
+ {
+  "id": "ob313n33",
+  "t": "t",
+  "tp": "pph",
+  "q": "Increase in plasminogen is not necessary for lysis of blood clots postpartum necessary for clot lysis (Exam 2026)",
+  "qa": "زيادة البلازمينوجين ليست ضرورية لتحلل الجلطات الدموية بعد الولادة (امتحان 2026)",
+  "rp": 2,
+  "v": false,
+  "e": "False: an increase in plasminogen is necessary for the lysis of blood clots postpartum.",
+  "ea": "خطأ: زيادة البلازمينوجين ضرورية لتحلل الجلطات الدموية بعد الولادة."
+ },
+ {
+  "id": "ob313n34",
+  "t": "t",
+  "tp": "pph",
+  "q": "In post-partum period menstruation is generally profuse and prolonged (Exam 2022)",
+  "qa": "في فترة ما بعد الولادة يكون الطمث غزيرًا وطويلًا عمومًا (امتحان 2022)",
+  "rp": 2,
+  "v": true,
+  "e": "True: in the postpartum period menstruation is generally profuse and prolonged.",
+  "ea": "صح: في فترة ما بعد الولادة يكون الطمث غزيرًا وطويلًا عمومًا."
+ },
+ {
+  "id": "ob313n35",
+  "t": "t",
+  "tp": "pph",
+  "q": "After delivery of the placenta, production of estrogen and progesterone increases they fall sharply (Exam 2026)",
+  "qa": "بعد ولادة المشيمة، يزداد إنتاج الإستروجين والبروجستيرون ثم ينخفضان انخفاضًا حادًا (امتحان 2026)",
+  "rp": 2,
+  "v": false,
+  "e": "False: after delivery of the placenta, estrogen and progesterone production does not increase; it falls sharply.",
+  "ea": "خطأ: بعد ولادة المشيمة لا يزداد إنتاج الإستروجين والبروجستيرون، بل ينخفض انخفاضًا حادًا."
+ },
+ {
+  "id": "ob313n36",
+  "t": "s",
+  "tp": "pbf",
+  "q": "Give a short account about: List Advantages of breast feeding for the mother.",
+  "qa": "اكتب باختصار عن: اذكر فوائد الرضاعة الطبيعية للأم.",
+  "rp": 1,
+  "a": "1. Oxytocin release aids uterine; 2. Strong mother-infant relationship; 3. Convenient; always available; no involution preparation; 4. Cost effective; 5. Less incidence of cancer breast; 6. Natural contraception",
+  "aa": "1. إفراز الأوكسيتوسين يساعد على انكماش الرحم؛ 2. علاقة قوية بين الأم والطفل؛ 3. مريحة؛ متوفرة دائمًا؛ لا تحتاج إلى تحضير؛ 4. اقتصادية التكلفة؛ 5. انخفاض معدل الإصابة بسرطان الثدي؛ 6. وسيلة طبيعية لمنع الحمل",
+  "kw": [
+   [
+    "oxytocin",
+    "uterine"
+   ],
+   [
+    "mother-infant",
+    "relationship"
+   ],
+   [
+    "convenient",
+    "available"
+   ],
+   [
+    "cost",
+    "effective"
+   ],
+   [
+    "cancer",
+    "breast"
+   ],
+   [
+    "natural",
+    "contraception"
+   ]
+  ],
+  "h": "Advantages of breastfeeding for the mother",
+  "e": "Breastfeeding benefits the mother through oxytocin release aiding uterine involution, a strong mother-infant bond, convenience, low cost, less breast cancer, and natural contraception.",
+  "ea": "تفيد الرضاعة الطبيعية الأم من خلال إفراز الأوكسيتوسين الذي يساعد على انكماش الرحم، وعلاقة قوية بين الأم والطفل، والراحة، وانخفاض التكلفة، وانخفاض سرطان الثدي، ومنع الحمل الطبيعي."
+ },
+ {
+  "id": "ob313n37",
+  "t": "s",
+  "tp": "pph",
+  "q": "Give a short account about: List important of exercise during postpartum period.",
+  "qa": "اكتب باختصار عن: اذكر أهمية التمارين أثناء فترة ما بعد الولادة.",
+  "rp": 1,
+  "a": "1. Promotes circulation; 2. Lessen the possibility of DVT and restore the muscle tone of the abdominal wall and pelvic floor; 3. Give the patient a sense of wellbeing; 4. Deep breathing and free movements in the bed started at the day of the delivery; 5. On the second day the following exercises may be done; 6. Breathing exercises provided for NVD; 7. Pelvic floor tone. Several exercises may be performed e.g. kagel exercises",
+  "aa": "1. تعزز الدورة الدموية؛ 2. تقلل احتمالية حدوث تجلط الأوردة العميقة وتعيد قوة عضلات جدار البطن وقاع الحوض؛ 3. تمنح المريضة شعورًا بالراحة؛ 4. التنفس العميق والحركات الحرة في السرير تبدأ في يوم الولادة؛ 5. في اليوم الثاني يمكن أداء التمارين التالية؛ 6. تمارين التنفس المقدمة للولادة المهبلية الطبيعية؛ 7. قوة قاع الحوض. يمكن أداء عدة تمارين مثل تمارين كيجل",
+  "kw": [
+   [
+    "promote",
+    "circulation"
+   ],
+   [
+    "dvt",
+    "muscle",
+    "tone",
+    "abdominal",
+    "pelvic"
+   ],
+   [
+    "wellbeing"
+   ],
+   [
+    "deep",
+    "breathing",
+    "movements"
+   ],
+   [
+    "second",
+    "day",
+    "exercises"
+   ],
+   [
+    "breathing",
+    "exercises",
+    "nvd"
+   ],
+   [
+    "pelvic",
+    "floor",
+    "kegel"
+   ]
+  ],
+  "h": "Importance of exercise during the postpartum period",
+  "e": "Postpartum exercise promotes circulation, reduces DVT risk, restores abdominal and pelvic floor muscle tone, gives a sense of wellbeing, and includes breathing and Kegel exercises starting from the day of delivery.",
+  "ea": "تمارين ما بعد الولادة تعزز الدورة الدموية وتقلل خطر تجلط الأوردة العميقة وتعيد قوة عضلات جدار البطن وقاع الحوض وتمنح شعورًا بالراحة، وتشمل تمارين التنفس وكيجل بدءًا من يوم الولادة."
+ },
+ {
+  "id": "ob313n38",
+  "t": "s",
+  "tp": "pbf",
+  "q": "Give a short account about: Nursing care of the mother in the postpartum period. (Exam 2025)",
+  "qa": "اكتب باختصار عن: الرعاية التمريضية للأم في فترة ما بعد الولادة. (امتحان 2025)",
+  "rp": 2,
+  "a": "1. Assess vital signs, fundal height/firmness, lochia,; 2. Promote bladder/bowel elimination perineum & breasts; 3. Encourage early ambulation & postpartum exercises; 4. Support breastfeeding & nutrition; 5. Provide psychological support & danger-sign education",
+  "aa": "1. تقييم العلامات الحيوية وارتفاع قاع الرحم وصلابته والهلابة؛ 2. تعزيز التبول والتبرز والعناية بالعجان والثديين؛ 3. تشجيع المشي المبكر وتمارين ما بعد الولادة؛ 4. دعم الرضاعة الطبيعية والتغذية؛ 5. تقديم الدعم النفسي والتثقيف حول علامات الخطر",
+  "kw": [
+   [
+    "assess",
+    "vital",
+    "signs",
+    "fundal",
+    "lochia"
+   ],
+   [
+    "bladder",
+    "bowel",
+    "perineum",
+    "breasts"
+   ],
+   [
+    "early",
+    "ambulation",
+    "exercises"
+   ],
+   [
+    "breastfeeding",
+    "nutrition"
+   ],
+   [
+    "psychological",
+    "support",
+    "danger",
+    "signs"
+   ]
+  ],
+  "h": "Nursing care of the mother in the postpartum period",
+  "e": "Postpartum nursing care includes assessing vital signs, fundal height and lochia, promoting elimination and perineal and breast care, encouraging early ambulation and exercises, supporting breastfeeding and nutrition, and providing psychological support and danger-sign education.",
+  "ea": "تشمل الرعاية التمريضية بعد الولادة تقييم العلامات الحيوية وارتفاع قاع الرحم والهلابة، وتعزيز التبول والتبرز والعناية بالعجان والثديين، وتشجيع المشي المبكر والتمارين، ودعم الرضاعة الطبيعية والتغذية، وتقديم الدعم النفسي والتثقيف حول علامات الخطر."
+ }
+]

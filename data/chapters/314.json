@@ -1,1 +1,2059 @@
-[{"id":"n314d0","t":"d","tp":"ppa","q":"Define: Primary postpartum hemorrhage.","qa":"عرّف: النزف الأولي بعد الولادة.","a":"An abnormal loss of more than 500 ml of blood from the genital tract during the first 24 hours after delivery of the fetus, affecting the general condition of the mother.","aa":"فقد غير طبيعي لأكثر من 500 مل من الدم من الجهاز التناسلي خلال أول 24 ساعة بعد ولادة الجنين ويؤثر على الحالة العامة للأم.","kw":[["500"],["24 hours","first 24"],["genital tract"]],"h":"More than 500 ml in 24 h"},{"id":"n314d1","t":"d","tp":"pps","q":"Define: Secondary postpartum hemorrhage.","qa":"عرّف: النزف الثانوي بعد الولادة.","a":"Bleeding that occurs after the first 24 hours of delivery and up to the end of the puerperium.","aa":"نزف يحدث بعد أول 24 ساعة من الولادة وحتى نهاية النفاس.","kw":[["after","24 hours"],["end of the puerperium","puerperium"]],"h":"After 24 h to end of puerperium"},{"id":"n314d2","t":"d","tp":"psp","q":"Define: Puerperal sepsis.","qa":"عرّف: حمى النفاس.","a":"An infection of the genital tract that occurs at any time between the onset of rupture of membranes or labor and the 40th day after delivery or abortion.","aa":"عدوى في الجهاز التناسلي تحدث في أي وقت بين بدء تمزق الأغشية أو الولادة واليوم الأربعين بعد الولادة أو الإجهاض.","kw":[["infection"],["genital tract"],["rupture of membranes","labor"],["40"]],"h":"Genital infection up to day 40"},{"id":"n314m0","t":"m","tp":"ppa","q":"Primary PPH is blood loss of more than:","qa":"النزف الأولي بعد الولادة هو فقد دم أكثر من:","o":["100 ml","300 ml","500 ml","1500 ml"],"oa":["100 مل","300 مل","500 مل","1500 مل"],"c":2,"e":"More than 500 ml in the first 24 hours.","ea":"أكثر من 500 مل في 24 ساعة."},{"id":"n314m1","t":"m","tp":"ppa","q":"The commonest cause of primary PPH is:","qa":"أشيع سبب للنزف الأولي هو:","o":["Atonic uterus","Infection","Choriocarcinoma","Retained products only"],"oa":["ارتخاء الرحم","العدوى","الورم المشيمي","بقايا الحمل فقط"],"c":0,"e":"Then trauma and blood diseases.","ea":"ثم الإصابات وأمراض الدم."},{"id":"n314m2","t":"m","tp":"ppa","q":"Which is a cause of uterine atony?","qa":"أي مما يلي سبب لارتخاء الرحم؟","o":["Prolonged labor","Empty bladder","Early ambulation","Breastfeeding"],"oa":["ولادة طويلة","مثانة فارغة","المشي المبكر","الرضاعة الطبيعية"],"c":0,"e":"The uterine muscle becomes exhausted.","ea":"تتعب العضلة."},{"id":"n314m3","t":"m","tp":"ppa","q":"In atonic PPH the uterus is:","qa":"في النزف بسبب ارتخاء الرحم يكون الرحم:","o":["Boggy and soft","Hard and contracted","Small and hard","Not palpable"],"oa":["رخو ولين","صلب ومنقبض","صغير وصلب","غير محسوس"],"c":0,"e":"Hard and contracted is in trauma.","ea":"الصلب في الإصابة."},{"id":"n314m4","t":"m","tp":"ppa","q":"Bimanual compression is a:","qa":"الضغط اليدوي المزدوج هو:","o":["Curative measure for PPH","Preventive measure","Sign of PPH","Cause of PPH"],"oa":["إجراء علاجي للنزف","إجراء وقائي","علامة للنزف","سبب للنزف"],"c":0,"e":"The uterus is firmly squeezed between two hands.","ea":"يضغط الرحم بين اليدين."},{"id":"n314m5","t":"m","tp":"pps","q":"Secondary PPH occurs:","qa":"النزف الثانوي يحدث:","o":["After 24 hours up to end of puerperium","Within 1 hour","During labor","Before labor"],"oa":["بعد 24 ساعة وحتى نهاية النفاس","خلال ساعة","أثناء الولادة","قبل الولادة"],"c":0,"e":"Definition of secondary PPH.","ea":"تعريف النزف الثانوي."},{"id":"n314m6","t":"m","tp":"pps","q":"The oxytocic drug given in secondary PPH is:","qa":"الدواء المقبض للرحم في النزف الثانوي:","o":["Ergometrine","Penicillin","Insulin","Aspirin"],"oa":["إرجوميترين","بنسلين","أنسولين","أسبرين"],"c":0,"e":"IV or IM.","ea":"وريدي أو عضلي."},{"id":"n314m7","t":"m","tp":"psp","q":"Puerperal sepsis fever is:","qa":"حرارة حمى النفاس هي:","o":["38.5 C for two consecutive days","37 C once","40 C once","36 C"],"oa":["38.5 لمدة يومين متتاليين","37 مرة واحدة","40 مرة واحدة","36"],"c":0,"e":"Within the first 6 weeks postpartum.","ea":"خلال أول 6 أسابيع."},{"id":"n314m8","t":"m","tp":"psp","q":"Which is a sign of puerperal sepsis?","qa":"أي مما يلي علامة لحمى النفاس؟","o":["Foul-smelling lochia","Scanty odorless lochia","Hypothermia only","Weight loss"],"oa":["لوكيا كريهة الرائحة","لوكيا قليلة بلا رائحة","انخفاض الحرارة فقط","نقص الوزن"],"c":0,"e":"With subinvolution and pelvic pain.","ea":"مع تأخر الارتداد وألم الحوض."},{"id":"n314m9","t":"m","tp":"psp","q":"Meteorism in puerperal sepsis is due to:","qa":"الانتفاخ الغازي في حمى النفاس سببه:","o":["Reflex paralysis of Auerbach's plexus","Hypertension","Anemia","Dehydration"],"oa":["شلل منعكس لضفيرة أورباخ","ارتفاع الضغط","الأنيميا","الجفاف"],"c":0,"e":"In the colon and intestine.","ea":"في القولون والأمعاء."},{"id":"n314t0","t":"t","tp":"ppa","q":"Oxytocic drugs may be given prophylactically with the delivery of the anterior shoulder.","qa":"يمكن إعطاء المقبضات وقائيًا مع ولادة الكتف الأمامي.","v":true,"e":"Or at the end of the third stage.","ea":"أو نهاية المرحلة الثالثة."},{"id":"n314t1","t":"t","tp":"ppa","q":"The uterus should be massaged before placental separation.","qa":"يجب تدليك الرحم قبل انفصال المشيمة.","v":false,"e":"Avoid massaging before separation.","ea":"يتجنب التدليك قبل الانفصال."},{"id":"n314t2","t":"t","tp":"ppa","q":"Pulse and BP are recorded every 15 minutes in a mother with PPH.","qa":"يسجل النبض والضغط كل 15 دقيقة للأم المصابة بالنزف.","v":true,"e":"Along with palpating the uterus.","ea":"مع جس الرحم."},{"id":"n314t3","t":"t","tp":"pps","q":"Retained placental fragments are a cause of secondary PPH.","qa":"بقايا المشيمة سبب للنزف الثانوي.","v":true,"e":"Retained products of conception.","ea":"بقايا الحمل."},{"id":"n314t4","t":"t","tp":"psp","q":"Puerperal sepsis can occur only after the 40th day.","qa":"تحدث حمى النفاس فقط بعد اليوم 40.","v":false,"e":"Between rupture of membranes or labor and the 40th day after delivery.","ea":"بين تمزق الأغشية أو الولادة واليوم 40."},{"id":"n314s0","t":"s","tp":"ppa","q":"Mention the causes of primary postpartum hemorrhage.","qa":"اذكر أسباب النزف الأولي بعد الولادة.","a":"Atonic uterus; trauma (laceration or hematoma); hemorrhagic blood diseases.","aa":"ارتخاء الرحم؛ الإصابة (تمزقات أو ورم دموي)؛ أمراض الدم النزفية.","kw":[["atonic","atony"],["trauma","laceration","hematoma"],["blood disease"]],"h":"Atony, trauma, blood diseases"},{"id":"n314s1","t":"s","tp":"ppa","q":"Mention the causes of atonic uterus.","qa":"اذكر أسباب ارتخاء الرحم.","a":"General: anemia, multiparity, prolonged labor, excessive sedation and deep anesthesia. Local: over-distension (hydramnios, multiple pregnancy, big fetus), uterine fibroid, retained placental fragments, uterine scar, blood clots, precipitate labor, placenta previa, abruptio placentae. Nervous: full bladder or rectum. Idiopathic: past history of PPH or APH.","aa":"عامة: أنيميا، كثرة الولادات، ولادة طويلة، مهدئات زائدة وتخدير عميق. موضعية: فرط تمدد الرحم (استسقاء أمنيوسي، توائم، جنين كبير)، ليفية، بقايا مشيمة، ندبة، جلطات، ولادة سريعة، المشيمة المنزاحة، الانفصال المبكر. عصبية: مثانة أو مستقيم ممتلئ. مجهولة: تاريخ نزف سابق.","kw":[["anemia"],["multiparity","multiparty"],["prolonged labor"],["sedation","anesthesia"],["over-distension","overdistension","hydramnios"],["fibroid"],["retained"],["scar"],["precipitate","rapid"],["previa","abruptio"],["bladder"]],"h":"General, local, nervous, idiopathic"},{"id":"n314s2","t":"s","tp":"ppa","q":"Mention the causes of trauma during labor leading to PPH.","qa":"اذكر أسباب الإصابات أثناء الولادة المؤدية للنزف.","a":"Difficult or precipitate labor, birth of a large baby, instrumental delivery, ruptured uterus, inversion of the uterus (sudden pressure or repeated massage).","aa":"ولادة عسرة أو سريعة، طفل كبير، ولادة بالأدوات، تمزق الرحم، انقلاب الرحم (ضغط مفاجئ أو تدليك متكرر).","kw":[["difficult","precipitate"],["large baby"],["instrument"],["ruptur"],["inversion"]],"h":"Difficult labor, big baby, instruments, rupture, inversion"},{"id":"n314s3","t":"s","tp":"ppa","q":"Compare uterine findings in PPH due to atony and due to trauma.","qa":"قارن حالة الرحم في النزف بسبب الارتخاء وبسبب الإصابة.","a":"Atony (concealed bleeding): uterus boggy, soft, distended, no tone, gradually enlarging; squeezing the fundus gives a gush of blood. Trauma (revealed bleeding): uterus subinvoluted, hard, firm and well contracted; vaginal examination shows cervical or birth canal laceration; bright red bleeding (dark red if retained fragments).","aa":"الارتخاء (نزف مستتر): رحم رخو ولين ومتمدد بلا قوة ويكبر تدريجيًا؛ الضغط على القاع يخرج دمًا. الإصابة (نزف ظاهر): رحم متأخر الارتداد وصلب ومنقبض؛ تمزقات بالعنق أو القناة؛ نزف أحمر فاتح (داكن مع البقايا).","kw":[["boggy","soft"],["gush"],["firm","hard","well contracted"],["laceration"],["bright red"]],"h":"Boggy vs hard"},{"id":"n314s4","t":"s","tp":"ppa","q":"Mention the general signs and symptoms of hemorrhage.","qa":"اذكر العلامات العامة للنزف.","a":"Tachycardia, hypothermia, pallor, hypotension, coldness, thirst, restlessness, irritability, exhaustion and lassitude.","aa":"سرعة النبض، انخفاض الحرارة، شحوب، هبوط الضغط، برودة، عطش، قلق، سرعة انفعال، إرهاق وخمول.","kw":[["tachycardia"],["pallor"],["hypotension"],["cold"],["thirst"],["restless"]],"h":"Fast pulse, pale, low BP, cold, thirsty"},{"id":"n314s5","t":"s","tp":"ppa","q":"Mention the preventive measures of PPH during the antepartum and intrapartum periods.","qa":"اذكر إجراءات الوقاية من النزف قبل وأثناء الولادة.","a":"Antepartum: complete history to identify high-risk women, raise hemoglobin, hospital delivery of high-risk cases (polyhydramnios, multiple pregnancy, grand multipara, APH, severe anemia), routine blood grouping, antifibrinolytics for blood diseases. Intrapartum: proper assessment, avoid misuse of oxytocin, avoid bearing down in the 1st stage, empty the bladder hourly, unhurried delivery of the placenta, careful episiotomy and perineal support, prophylactic oxytocic with delivery of the anterior shoulder or at the end of the third stage, avoid massaging before placental separation, examine the placenta and the genital canal, effective fourth stage care.","aa":"قبل الولادة: تاريخ كامل لتحديد الحالات عالية الخطورة، رفع الهيموجلوبين، ولادة بالمستشفى لعالية الخطورة، تحديد فصيلة الدم، مضادات انحلال الفيبرين. أثناء الولادة: تقييم جيد، تجنب سوء استخدام الأوكسيتوسين، تجنب الدفع في المرحلة الأولى، تفريغ المثانة كل ساعة، ولادة المشيمة بدون تسرع، إبيزيوتومي حذر، أوكسيتوسين وقائي مع الكتف الأمامي أو نهاية المرحلة الثالثة، عدم التدليك قبل انفصال المشيمة، فحص المشيمة والقناة، رعاية جيدة للمرحلة الرابعة.","kw":[["history","high-risk","high risk"],["hemoglobin","anemia"],["blood group"],["oxytocin"],["bladder"],["placenta"],["episiotomy","perineum"],["fourth stage"]],"h":"Identify, hospital delivery, oxytocic, bladder, placenta"},{"id":"n314s6","t":"s","tp":"ppa","q":"Mention the curative measures for controlling PPH.","qa":"اذكر الإجراءات العلاجية للسيطرة على النزف.","a":"Uterine massage; exploration of the uterus under general anesthesia; bimanual compression; tight intrauterine packing; hysterectomy if all fail; in traumatic PPH, speculum examination and suturing.","aa":"تدليك الرحم؛ استكشاف الرحم تحت تخدير عام؛ الضغط اليدوي المزدوج؛ حشو الرحم؛ استئصال الرحم عند الفشل؛ في النزف الرضحي فحص بالمنظار والخياطة.","kw":[["massage"],["exploration"],["bimanual"],["packing"],["hysterectomy"]],"h":"Massage, explore, bimanual, pack, hysterectomy"},{"id":"n314s7","t":"s","tp":"ppa","q":"Mention the observation of the mother with PPH.","qa":"اذكر مراقبة الأم المصابة بالنزف.","a":"Pulse and BP every 15 minutes; palpate the uterus every 15 minutes; temperature every 4 hours; examine lochia; check the IV infusion; intake and output chart; relieve anxiety and give prophylactic antibiotics.","aa":"النبض والضغط كل 15 دقيقة؛ جس الرحم كل 15 دقيقة؛ الحرارة كل 4 ساعات؛ فحص اللوكيا؛ فحص المحلول الوريدي؛ جدول الداخل والخارج؛ تخفيف القلق ومضادات حيوية وقائية.","kw":[["15 minutes"],["uterus"],["temperature","4 hour"],["lochia"],["intake"],["antibiotic","anxiety"]],"h":"Pulse/BP and uterus q15 min"},{"id":"n314s8","t":"s","tp":"pps","q":"Mention the causes of secondary PPH.","qa":"اذكر أسباب النزف الثانوي.","a":"Retained products of conception (placental fragments, accessory lobe, placental polyp, membranes, clots); infection (placental site, cesarean wound, cervix); subinvolution; choriocarcinoma; uterine inversion; local gynecological lesions (cervical erosion, cervical carcinoma); hemorrhagic blood diseases (leukemia, thrombocytopenia).","aa":"بقايا الحمل (أجزاء مشيمة، فص إضافي، سليلة، أغشية، جلطات)؛ العدوى؛ تأخر الارتداد؛ الورم المشيمي الخبيث؛ انقلاب الرحم؛ آفات موضعية (تآكل أو سرطان العنق)؛ أمراض الدم (ابيضاض، نقص صفائح).","kw":[["retained","placental fragments"],["infection"],["subinvolution"],["choriocarcinoma","choriocarcianoma"],["inversion"],["cervical"],["leukemia","thrombocytopenia"]],"h":"Retained products, infection, subinvolution"},{"id":"n314s9","t":"s","tp":"pps","q":"Mention the signs and nursing management of secondary PPH.","qa":"اذكر علامات وتمريض النزف الثانوي.","a":"Signs: tachycardia, low-grade fever, subinvoluted uterus, heavier fresh offensive lochia. Management: call the doctor; massage the fundus if palpable; express clots; encourage emptying the bladder; give ergometrine IV or IM; keep all pads and clots to assess blood loss; for retained products give ergometrine and antibiotics and examine the products histologically to exclude choriocarcinoma.","aa":"العلامات: سرعة النبض، حمى خفيفة، تأخر ارتداد الرحم، لوكيا أكثر وطازجة وكريهة. التمريض: استدعاء الطبيب؛ تدليك القاع؛ إخراج الجلطات؛ تفريغ المثانة؛ إرجوميترين وريديًا أو عضليًا؛ الاحتفاظ بالفوط لتقدير الفقد؛ مع البقايا إرجوميترين ومضاد حيوي وفحص نسيجي.","kw":[["tachycardia","fever"],["subinvolution"],["lochia"],["doctor"],["massage"],["bladder"],["ergometrine"],["antibiotic"]],"h":"Call doctor, massage, ergometrine"},{"id":"n314s10","t":"s","tp":"psp","q":"Mention the predisposing factors of puerperal sepsis.","qa":"اذكر العوامل المهيئة لحمى النفاس.","a":"General: anemia, poor nutrition, lack of prenatal care, obesity, low socioeconomic status, intercourse after rupture of membranes, immunosuppression. Labor: prolonged labor, prolonged rupture of membranes, chorioamnionitis, many examinations, hemorrhage, retained fragments, poor infection control. Operative: cesarean delivery, general anesthesia, manual placental removal, forceps, episiotomy, lacerations.","aa":"عامة: أنيميا، سوء تغذية، عدم رعاية قبل الولادة، سمنة، مستوى اقتصادي منخفض، جماع بعد تمزق الأغشية، ضعف المناعة. الولادة: طويلة، تمزق مطول للأغشية، التهاب الأغشية، فحوص كثيرة، نزف، بقايا. جراحية: قيصرية، تخدير عام، استخراج يدوي للمشيمة، ملقط، إبيزيوتومي، تمزقات.","kw":[["anemia"],["nutrition"],["prenatal"],["prolonged"],["chorioamnionitis"],["examination"],["cesarean"],["forceps","episiotomy","laceration"]],"h":"General, labor, operative"},{"id":"n314s11","t":"s","tp":"psp","q":"Mention the signs and symptoms of puerperal sepsis.","qa":"اذكر أعراض حمى النفاس.","a":"Fever of 38.5 C persisting for two consecutive days within the first 6 weeks; pelvic and/or suprapubic pain; subinvolution; foul-smelling colored lochia; malaise, fatigue, tachycardia, abdominal distension and meteorism.","aa":"حرارة 38.5 لمدة يومين متتاليين خلال أول 6 أسابيع؛ ألم حوضي أو فوق العانة؛ تأخر الارتداد؛ لوكيا ملونة كريهة؛ إعياء وتعب وسرعة نبض وانتفاخ بطن.","kw":[["38.5"],["pain"],["subinvolution"],["foul"],["malaise","tachycardia"]],"h":"38.5 for 2 days, foul lochia"},{"id":"n314s12","t":"s","tp":"psp","q":"Mention the nursing interventions for puerperal sepsis.","qa":"اذكر التدخلات التمريضية لحمى النفاس.","a":"Vital signs every 2-4 hours; blood samples for culture, CBC and glucose; urine analysis; evaluate pain and lochia; IV antibiotics, fluids and analgesics; prepare for ultrasonography; routine postpartum care with meticulous hand washing; warm baths and compresses; reassurance and isolation as indicated.","aa":"العلامات الحيوية كل 2-4 ساعات؛ عينات دم للمزرعة وصورة الدم والسكر؛ تحليل البول؛ تقييم الألم واللوكيا؛ مضادات حيوية وسوائل ومسكنات وريدية؛ تجهيز للسونار؛ رعاية روتينية مع غسل اليدين؛ حمامات دافئة؛ دعم وعزل.","kw":[["2-4","vital signs"],["culture","cbc"],["urine"],["lochia"],["antibiotic"],["ultrasound","ultrasonography"],["hand"],["isolate","reassurance"]],"h":"VS, cultures, IV antibiotics, ultrasound"},{"id":"n314s13","t":"s","tp":"psp","q":"Mention the preventive measures of puerperal sepsis.","qa":"اذكر وسائل الوقاية من حمى النفاس.","a":"Antepartum: eliminate septic foci (teeth, gums, tonsils, ear, skin), correct anemia, avoid contact with communicable diseases, personal hygiene, early detection and hospital delivery of high-risk women. Intrapartum: strict asepsis, isolate infected women, minimize vaginal examinations, preserve the membranes, unhurried placental expulsion, inspect and repair lacerations, replace blood loss, prophylactic antibiotics in PROM and operative delivery. Postpartum: aseptic perineal care, avoid many visitors, change pads frequently, swab the vulva with antiseptic after each voiding or defecation.","aa":"قبل الولادة: إزالة بؤر العدوى (أسنان ولثة ولوزتين وأذن وجلد)، علاج الأنيميا، تجنب المرضى، نظافة شخصية، اكتشاف مبكر وولادة بالمستشفى للخطرة. أثناء الولادة: تعقيم صارم، عزل المصابة، تقليل الفحوص المهبلية، حفظ الأغشية، إخراج المشيمة ببطء، إصلاح التمزقات، تعويض الدم، مضادات وقائية. بعد الولادة: عناية معقمة بالعجان، تقليل الزوار، تغيير الفوط، مسح الفرج بمطهر بعد كل تبول أو تبرز.","kw":[["septic foci","teeth","tonsils"],["anemia"],["asepsis","aseptic"],["isolate"],["vaginal examination"],["membranes"],["antibiotic"],["visitors"],["pads"],["antiseptic","swab"]],"h":"Antepartum, intrapartum, postpartum"}]
+[
+ {
+  "id": "n314d0",
+  "t": "d",
+  "tp": "ppa",
+  "q": "Define: Primary postpartum hemorrhage.",
+  "qa": "عرّف: النزف الأولي بعد الولادة.",
+  "a": "An abnormal loss of more than 500 ml of blood from the genital tract during the first 24 hours after delivery of the fetus, affecting the general condition of the mother.",
+  "aa": "فقد غير طبيعي لأكثر من 500 مل من الدم من الجهاز التناسلي خلال أول 24 ساعة بعد ولادة الجنين ويؤثر على الحالة العامة للأم.",
+  "kw": [
+   [
+    "500"
+   ],
+   [
+    "24 hours",
+    "first 24"
+   ],
+   [
+    "genital tract"
+   ]
+  ],
+  "h": "More than 500 ml in 24 h"
+ },
+ {
+  "id": "n314d1",
+  "t": "d",
+  "tp": "pps",
+  "q": "Define: Secondary postpartum hemorrhage.",
+  "qa": "عرّف: النزف الثانوي بعد الولادة.",
+  "a": "Bleeding that occurs after the first 24 hours of delivery and up to the end of the puerperium.",
+  "aa": "نزف يحدث بعد أول 24 ساعة من الولادة وحتى نهاية النفاس.",
+  "kw": [
+   [
+    "after",
+    "24 hours"
+   ],
+   [
+    "end of the puerperium",
+    "puerperium"
+   ]
+  ],
+  "h": "After 24 h to end of puerperium"
+ },
+ {
+  "id": "n314d2",
+  "t": "d",
+  "tp": "psp",
+  "q": "Define: Puerperal sepsis.",
+  "qa": "عرّف: حمى النفاس.",
+  "a": "An infection of the genital tract that occurs at any time between the onset of rupture of membranes or labor and the 40th day after delivery or abortion.",
+  "aa": "عدوى في الجهاز التناسلي تحدث في أي وقت بين بدء تمزق الأغشية أو الولادة واليوم الأربعين بعد الولادة أو الإجهاض.",
+  "kw": [
+   [
+    "infection"
+   ],
+   [
+    "genital tract"
+   ],
+   [
+    "rupture of membranes",
+    "labor"
+   ],
+   [
+    "40"
+   ]
+  ],
+  "h": "Genital infection up to day 40"
+ },
+ {
+  "id": "n314m0",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Primary PPH is blood loss of more than:",
+  "qa": "النزف الأولي بعد الولادة هو فقد دم أكثر من:",
+  "o": [
+   "100 ml",
+   "300 ml",
+   "500 ml",
+   "1500 ml"
+  ],
+  "oa": [
+   "100 مل",
+   "300 مل",
+   "500 مل",
+   "1500 مل"
+  ],
+  "c": 2,
+  "e": "More than 500 ml in the first 24 hours.",
+  "ea": "أكثر من 500 مل في 24 ساعة."
+ },
+ {
+  "id": "n314m1",
+  "t": "m",
+  "tp": "ppa",
+  "q": "The commonest cause of primary PPH is:",
+  "qa": "أشيع سبب للنزف الأولي هو:",
+  "o": [
+   "Atonic uterus",
+   "Infection",
+   "Choriocarcinoma",
+   "Retained products only"
+  ],
+  "oa": [
+   "ارتخاء الرحم",
+   "العدوى",
+   "الورم المشيمي",
+   "بقايا الحمل فقط"
+  ],
+  "c": 0,
+  "e": "Then trauma and blood diseases.",
+  "ea": "ثم الإصابات وأمراض الدم."
+ },
+ {
+  "id": "n314m2",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Which is a cause of uterine atony?",
+  "qa": "أي مما يلي سبب لارتخاء الرحم؟",
+  "o": [
+   "Prolonged labor",
+   "Empty bladder",
+   "Early ambulation",
+   "Breastfeeding"
+  ],
+  "oa": [
+   "ولادة طويلة",
+   "مثانة فارغة",
+   "المشي المبكر",
+   "الرضاعة الطبيعية"
+  ],
+  "c": 0,
+  "e": "The uterine muscle becomes exhausted.",
+  "ea": "تتعب العضلة."
+ },
+ {
+  "id": "n314m3",
+  "t": "m",
+  "tp": "ppa",
+  "q": "In atonic PPH the uterus is:",
+  "qa": "في النزف بسبب ارتخاء الرحم يكون الرحم:",
+  "o": [
+   "Boggy and soft",
+   "Hard and contracted",
+   "Small and hard",
+   "Not palpable"
+  ],
+  "oa": [
+   "رخو ولين",
+   "صلب ومنقبض",
+   "صغير وصلب",
+   "غير محسوس"
+  ],
+  "c": 0,
+  "e": "Hard and contracted is in trauma.",
+  "ea": "الصلب في الإصابة."
+ },
+ {
+  "id": "n314m4",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Bimanual compression is a:",
+  "qa": "الضغط اليدوي المزدوج هو:",
+  "o": [
+   "Curative measure for PPH",
+   "Preventive measure",
+   "Sign of PPH",
+   "Cause of PPH"
+  ],
+  "oa": [
+   "إجراء علاجي للنزف",
+   "إجراء وقائي",
+   "علامة للنزف",
+   "سبب للنزف"
+  ],
+  "c": 0,
+  "e": "The uterus is firmly squeezed between two hands.",
+  "ea": "يضغط الرحم بين اليدين."
+ },
+ {
+  "id": "n314m5",
+  "t": "m",
+  "tp": "pps",
+  "q": "Secondary PPH occurs:",
+  "qa": "النزف الثانوي يحدث:",
+  "o": [
+   "After 24 hours up to end of puerperium",
+   "Within 1 hour",
+   "During labor",
+   "Before labor"
+  ],
+  "oa": [
+   "بعد 24 ساعة وحتى نهاية النفاس",
+   "خلال ساعة",
+   "أثناء الولادة",
+   "قبل الولادة"
+  ],
+  "c": 0,
+  "e": "Definition of secondary PPH.",
+  "ea": "تعريف النزف الثانوي."
+ },
+ {
+  "id": "n314m6",
+  "t": "m",
+  "tp": "pps",
+  "q": "The oxytocic drug given in secondary PPH is:",
+  "qa": "الدواء المقبض للرحم في النزف الثانوي:",
+  "o": [
+   "Ergometrine",
+   "Penicillin",
+   "Insulin",
+   "Aspirin"
+  ],
+  "oa": [
+   "إرجوميترين",
+   "بنسلين",
+   "أنسولين",
+   "أسبرين"
+  ],
+  "c": 0,
+  "e": "IV or IM.",
+  "ea": "وريدي أو عضلي."
+ },
+ {
+  "id": "n314m7",
+  "t": "m",
+  "tp": "psp",
+  "q": "Puerperal sepsis fever is:",
+  "qa": "حرارة حمى النفاس هي:",
+  "o": [
+   "38.5 C for two consecutive days",
+   "37 C once",
+   "40 C once",
+   "36 C"
+  ],
+  "oa": [
+   "38.5 لمدة يومين متتاليين",
+   "37 مرة واحدة",
+   "40 مرة واحدة",
+   "36"
+  ],
+  "c": 0,
+  "e": "Within the first 6 weeks postpartum.",
+  "ea": "خلال أول 6 أسابيع."
+ },
+ {
+  "id": "n314m8",
+  "t": "m",
+  "tp": "psp",
+  "q": "Which is a sign of puerperal sepsis?",
+  "qa": "أي مما يلي علامة لحمى النفاس؟",
+  "o": [
+   "Foul-smelling lochia",
+   "Scanty odorless lochia",
+   "Hypothermia only",
+   "Weight loss"
+  ],
+  "oa": [
+   "لوكيا كريهة الرائحة",
+   "لوكيا قليلة بلا رائحة",
+   "انخفاض الحرارة فقط",
+   "نقص الوزن"
+  ],
+  "c": 0,
+  "e": "With subinvolution and pelvic pain.",
+  "ea": "مع تأخر الارتداد وألم الحوض."
+ },
+ {
+  "id": "n314m9",
+  "t": "m",
+  "tp": "psp",
+  "q": "Meteorism in puerperal sepsis is due to:",
+  "qa": "الانتفاخ الغازي في حمى النفاس سببه:",
+  "o": [
+   "Reflex paralysis of Auerbach's plexus",
+   "Hypertension",
+   "Anemia",
+   "Dehydration"
+  ],
+  "oa": [
+   "شلل منعكس لضفيرة أورباخ",
+   "ارتفاع الضغط",
+   "الأنيميا",
+   "الجفاف"
+  ],
+  "c": 0,
+  "e": "In the colon and intestine.",
+  "ea": "في القولون والأمعاء."
+ },
+ {
+  "id": "n314t0",
+  "t": "t",
+  "tp": "ppa",
+  "q": "Oxytocic drugs may be given prophylactically with the delivery of the anterior shoulder.",
+  "qa": "يمكن إعطاء المقبضات وقائيًا مع ولادة الكتف الأمامي.",
+  "v": true,
+  "e": "Or at the end of the third stage.",
+  "ea": "أو نهاية المرحلة الثالثة."
+ },
+ {
+  "id": "n314t1",
+  "t": "t",
+  "tp": "ppa",
+  "q": "The uterus should be massaged before placental separation.",
+  "qa": "يجب تدليك الرحم قبل انفصال المشيمة.",
+  "v": false,
+  "e": "Avoid massaging before separation.",
+  "ea": "يتجنب التدليك قبل الانفصال."
+ },
+ {
+  "id": "n314t2",
+  "t": "t",
+  "tp": "ppa",
+  "q": "Pulse and BP are recorded every 15 minutes in a mother with PPH.",
+  "qa": "يسجل النبض والضغط كل 15 دقيقة للأم المصابة بالنزف.",
+  "v": true,
+  "e": "Along with palpating the uterus.",
+  "ea": "مع جس الرحم."
+ },
+ {
+  "id": "n314t3",
+  "t": "t",
+  "tp": "pps",
+  "q": "Retained placental fragments are a cause of secondary PPH.",
+  "qa": "بقايا المشيمة سبب للنزف الثانوي.",
+  "v": true,
+  "e": "Retained products of conception.",
+  "ea": "بقايا الحمل."
+ },
+ {
+  "id": "n314t4",
+  "t": "t",
+  "tp": "psp",
+  "q": "Puerperal sepsis can occur only after the 40th day.",
+  "qa": "تحدث حمى النفاس فقط بعد اليوم 40.",
+  "v": false,
+  "e": "Between rupture of membranes or labor and the 40th day after delivery.",
+  "ea": "بين تمزق الأغشية أو الولادة واليوم 40."
+ },
+ {
+  "id": "n314s0",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the causes of primary postpartum hemorrhage.",
+  "qa": "اذكر أسباب النزف الأولي بعد الولادة.",
+  "a": "Atonic uterus; trauma (laceration or hematoma); hemorrhagic blood diseases.",
+  "aa": "ارتخاء الرحم؛ الإصابة (تمزقات أو ورم دموي)؛ أمراض الدم النزفية.",
+  "kw": [
+   [
+    "atonic",
+    "atony"
+   ],
+   [
+    "trauma",
+    "laceration",
+    "hematoma"
+   ],
+   [
+    "blood disease"
+   ]
+  ],
+  "h": "Atony, trauma, blood diseases"
+ },
+ {
+  "id": "n314s1",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the causes of atonic uterus.",
+  "qa": "اذكر أسباب ارتخاء الرحم.",
+  "a": "General: anemia, multiparity, prolonged labor, excessive sedation and deep anesthesia. Local: over-distension (hydramnios, multiple pregnancy, big fetus), uterine fibroid, retained placental fragments, uterine scar, blood clots, precipitate labor, placenta previa, abruptio placentae. Nervous: full bladder or rectum. Idiopathic: past history of PPH or APH.",
+  "aa": "عامة: أنيميا، كثرة الولادات، ولادة طويلة، مهدئات زائدة وتخدير عميق. موضعية: فرط تمدد الرحم (استسقاء أمنيوسي، توائم، جنين كبير)، ليفية، بقايا مشيمة، ندبة، جلطات، ولادة سريعة، المشيمة المنزاحة، الانفصال المبكر. عصبية: مثانة أو مستقيم ممتلئ. مجهولة: تاريخ نزف سابق.",
+  "kw": [
+   [
+    "anemia"
+   ],
+   [
+    "multiparity",
+    "multiparty"
+   ],
+   [
+    "prolonged labor"
+   ],
+   [
+    "sedation",
+    "anesthesia"
+   ],
+   [
+    "over-distension",
+    "overdistension",
+    "hydramnios"
+   ],
+   [
+    "fibroid"
+   ],
+   [
+    "retained"
+   ],
+   [
+    "scar"
+   ],
+   [
+    "precipitate",
+    "rapid"
+   ],
+   [
+    "previa",
+    "abruptio"
+   ],
+   [
+    "bladder"
+   ]
+  ],
+  "h": "General, local, nervous, idiopathic"
+ },
+ {
+  "id": "n314s2",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the causes of trauma during labor leading to PPH.",
+  "qa": "اذكر أسباب الإصابات أثناء الولادة المؤدية للنزف.",
+  "a": "Difficult or precipitate labor, birth of a large baby, instrumental delivery, ruptured uterus, inversion of the uterus (sudden pressure or repeated massage).",
+  "aa": "ولادة عسرة أو سريعة، طفل كبير، ولادة بالأدوات، تمزق الرحم، انقلاب الرحم (ضغط مفاجئ أو تدليك متكرر).",
+  "kw": [
+   [
+    "difficult",
+    "precipitate"
+   ],
+   [
+    "large baby"
+   ],
+   [
+    "instrument"
+   ],
+   [
+    "ruptur"
+   ],
+   [
+    "inversion"
+   ]
+  ],
+  "h": "Difficult labor, big baby, instruments, rupture, inversion"
+ },
+ {
+  "id": "n314s3",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Compare uterine findings in PPH due to atony and due to trauma.",
+  "qa": "قارن حالة الرحم في النزف بسبب الارتخاء وبسبب الإصابة.",
+  "a": "Atony (concealed bleeding): uterus boggy, soft, distended, no tone, gradually enlarging; squeezing the fundus gives a gush of blood. Trauma (revealed bleeding): uterus subinvoluted, hard, firm and well contracted; vaginal examination shows cervical or birth canal laceration; bright red bleeding (dark red if retained fragments).",
+  "aa": "الارتخاء (نزف مستتر): رحم رخو ولين ومتمدد بلا قوة ويكبر تدريجيًا؛ الضغط على القاع يخرج دمًا. الإصابة (نزف ظاهر): رحم متأخر الارتداد وصلب ومنقبض؛ تمزقات بالعنق أو القناة؛ نزف أحمر فاتح (داكن مع البقايا).",
+  "kw": [
+   [
+    "boggy",
+    "soft"
+   ],
+   [
+    "gush"
+   ],
+   [
+    "firm",
+    "hard",
+    "well contracted"
+   ],
+   [
+    "laceration"
+   ],
+   [
+    "bright red"
+   ]
+  ],
+  "h": "Boggy vs hard"
+ },
+ {
+  "id": "n314s4",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the general signs and symptoms of hemorrhage.",
+  "qa": "اذكر العلامات العامة للنزف.",
+  "a": "Tachycardia, hypothermia, pallor, hypotension, coldness, thirst, restlessness, irritability, exhaustion and lassitude.",
+  "aa": "سرعة النبض، انخفاض الحرارة، شحوب، هبوط الضغط، برودة، عطش، قلق، سرعة انفعال، إرهاق وخمول.",
+  "kw": [
+   [
+    "tachycardia"
+   ],
+   [
+    "pallor"
+   ],
+   [
+    "hypotension"
+   ],
+   [
+    "cold"
+   ],
+   [
+    "thirst"
+   ],
+   [
+    "restless"
+   ]
+  ],
+  "h": "Fast pulse, pale, low BP, cold, thirsty"
+ },
+ {
+  "id": "n314s5",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the preventive measures of PPH during the antepartum and intrapartum periods.",
+  "qa": "اذكر إجراءات الوقاية من النزف قبل وأثناء الولادة.",
+  "a": "Antepartum: complete history to identify high-risk women, raise hemoglobin, hospital delivery of high-risk cases (polyhydramnios, multiple pregnancy, grand multipara, APH, severe anemia), routine blood grouping, antifibrinolytics for blood diseases. Intrapartum: proper assessment, avoid misuse of oxytocin, avoid bearing down in the 1st stage, empty the bladder hourly, unhurried delivery of the placenta, careful episiotomy and perineal support, prophylactic oxytocic with delivery of the anterior shoulder or at the end of the third stage, avoid massaging before placental separation, examine the placenta and the genital canal, effective fourth stage care.",
+  "aa": "قبل الولادة: تاريخ كامل لتحديد الحالات عالية الخطورة، رفع الهيموجلوبين، ولادة بالمستشفى لعالية الخطورة، تحديد فصيلة الدم، مضادات انحلال الفيبرين. أثناء الولادة: تقييم جيد، تجنب سوء استخدام الأوكسيتوسين، تجنب الدفع في المرحلة الأولى، تفريغ المثانة كل ساعة، ولادة المشيمة بدون تسرع، إبيزيوتومي حذر، أوكسيتوسين وقائي مع الكتف الأمامي أو نهاية المرحلة الثالثة، عدم التدليك قبل انفصال المشيمة، فحص المشيمة والقناة، رعاية جيدة للمرحلة الرابعة.",
+  "kw": [
+   [
+    "history",
+    "high-risk",
+    "high risk"
+   ],
+   [
+    "hemoglobin",
+    "anemia"
+   ],
+   [
+    "blood group"
+   ],
+   [
+    "oxytocin"
+   ],
+   [
+    "bladder"
+   ],
+   [
+    "placenta"
+   ],
+   [
+    "episiotomy",
+    "perineum"
+   ],
+   [
+    "fourth stage"
+   ]
+  ],
+  "h": "Identify, hospital delivery, oxytocic, bladder, placenta"
+ },
+ {
+  "id": "n314s6",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the curative measures for controlling PPH.",
+  "qa": "اذكر الإجراءات العلاجية للسيطرة على النزف.",
+  "a": "Uterine massage; exploration of the uterus under general anesthesia; bimanual compression; tight intrauterine packing; hysterectomy if all fail; in traumatic PPH, speculum examination and suturing.",
+  "aa": "تدليك الرحم؛ استكشاف الرحم تحت تخدير عام؛ الضغط اليدوي المزدوج؛ حشو الرحم؛ استئصال الرحم عند الفشل؛ في النزف الرضحي فحص بالمنظار والخياطة.",
+  "kw": [
+   [
+    "massage"
+   ],
+   [
+    "exploration"
+   ],
+   [
+    "bimanual"
+   ],
+   [
+    "packing"
+   ],
+   [
+    "hysterectomy"
+   ]
+  ],
+  "h": "Massage, explore, bimanual, pack, hysterectomy"
+ },
+ {
+  "id": "n314s7",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Mention the observation of the mother with PPH.",
+  "qa": "اذكر مراقبة الأم المصابة بالنزف.",
+  "a": "Pulse and BP every 15 minutes; palpate the uterus every 15 minutes; temperature every 4 hours; examine lochia; check the IV infusion; intake and output chart; relieve anxiety and give prophylactic antibiotics.",
+  "aa": "النبض والضغط كل 15 دقيقة؛ جس الرحم كل 15 دقيقة؛ الحرارة كل 4 ساعات؛ فحص اللوكيا؛ فحص المحلول الوريدي؛ جدول الداخل والخارج؛ تخفيف القلق ومضادات حيوية وقائية.",
+  "kw": [
+   [
+    "15 minutes"
+   ],
+   [
+    "uterus"
+   ],
+   [
+    "temperature",
+    "4 hour"
+   ],
+   [
+    "lochia"
+   ],
+   [
+    "intake"
+   ],
+   [
+    "antibiotic",
+    "anxiety"
+   ]
+  ],
+  "h": "Pulse/BP and uterus q15 min"
+ },
+ {
+  "id": "n314s8",
+  "t": "s",
+  "tp": "pps",
+  "q": "Mention the causes of secondary PPH.",
+  "qa": "اذكر أسباب النزف الثانوي.",
+  "a": "Retained products of conception (placental fragments, accessory lobe, placental polyp, membranes, clots); infection (placental site, cesarean wound, cervix); subinvolution; choriocarcinoma; uterine inversion; local gynecological lesions (cervical erosion, cervical carcinoma); hemorrhagic blood diseases (leukemia, thrombocytopenia).",
+  "aa": "بقايا الحمل (أجزاء مشيمة، فص إضافي، سليلة، أغشية، جلطات)؛ العدوى؛ تأخر الارتداد؛ الورم المشيمي الخبيث؛ انقلاب الرحم؛ آفات موضعية (تآكل أو سرطان العنق)؛ أمراض الدم (ابيضاض، نقص صفائح).",
+  "kw": [
+   [
+    "retained",
+    "placental fragments"
+   ],
+   [
+    "infection"
+   ],
+   [
+    "subinvolution"
+   ],
+   [
+    "choriocarcinoma",
+    "choriocarcianoma"
+   ],
+   [
+    "inversion"
+   ],
+   [
+    "cervical"
+   ],
+   [
+    "leukemia",
+    "thrombocytopenia"
+   ]
+  ],
+  "h": "Retained products, infection, subinvolution"
+ },
+ {
+  "id": "n314s9",
+  "t": "s",
+  "tp": "pps",
+  "q": "Mention the signs and nursing management of secondary PPH.",
+  "qa": "اذكر علامات وتمريض النزف الثانوي.",
+  "a": "Signs: tachycardia, low-grade fever, subinvoluted uterus, heavier fresh offensive lochia. Management: call the doctor; massage the fundus if palpable; express clots; encourage emptying the bladder; give ergometrine IV or IM; keep all pads and clots to assess blood loss; for retained products give ergometrine and antibiotics and examine the products histologically to exclude choriocarcinoma.",
+  "aa": "العلامات: سرعة النبض، حمى خفيفة، تأخر ارتداد الرحم، لوكيا أكثر وطازجة وكريهة. التمريض: استدعاء الطبيب؛ تدليك القاع؛ إخراج الجلطات؛ تفريغ المثانة؛ إرجوميترين وريديًا أو عضليًا؛ الاحتفاظ بالفوط لتقدير الفقد؛ مع البقايا إرجوميترين ومضاد حيوي وفحص نسيجي.",
+  "kw": [
+   [
+    "tachycardia",
+    "fever"
+   ],
+   [
+    "subinvolution"
+   ],
+   [
+    "lochia"
+   ],
+   [
+    "doctor"
+   ],
+   [
+    "massage"
+   ],
+   [
+    "bladder"
+   ],
+   [
+    "ergometrine"
+   ],
+   [
+    "antibiotic"
+   ]
+  ],
+  "h": "Call doctor, massage, ergometrine"
+ },
+ {
+  "id": "n314s10",
+  "t": "s",
+  "tp": "psp",
+  "q": "Mention the predisposing factors of puerperal sepsis.",
+  "qa": "اذكر العوامل المهيئة لحمى النفاس.",
+  "a": "General: anemia, poor nutrition, lack of prenatal care, obesity, low socioeconomic status, intercourse after rupture of membranes, immunosuppression. Labor: prolonged labor, prolonged rupture of membranes, chorioamnionitis, many examinations, hemorrhage, retained fragments, poor infection control. Operative: cesarean delivery, general anesthesia, manual placental removal, forceps, episiotomy, lacerations.",
+  "aa": "عامة: أنيميا، سوء تغذية، عدم رعاية قبل الولادة، سمنة، مستوى اقتصادي منخفض، جماع بعد تمزق الأغشية، ضعف المناعة. الولادة: طويلة، تمزق مطول للأغشية، التهاب الأغشية، فحوص كثيرة، نزف، بقايا. جراحية: قيصرية، تخدير عام، استخراج يدوي للمشيمة، ملقط، إبيزيوتومي، تمزقات.",
+  "kw": [
+   [
+    "anemia"
+   ],
+   [
+    "nutrition"
+   ],
+   [
+    "prenatal"
+   ],
+   [
+    "prolonged"
+   ],
+   [
+    "chorioamnionitis"
+   ],
+   [
+    "examination"
+   ],
+   [
+    "cesarean"
+   ],
+   [
+    "forceps",
+    "episiotomy",
+    "laceration"
+   ]
+  ],
+  "h": "General, labor, operative"
+ },
+ {
+  "id": "n314s11",
+  "t": "s",
+  "tp": "psp",
+  "q": "Mention the signs and symptoms of puerperal sepsis.",
+  "qa": "اذكر أعراض حمى النفاس.",
+  "a": "Fever of 38.5 C persisting for two consecutive days within the first 6 weeks; pelvic and/or suprapubic pain; subinvolution; foul-smelling colored lochia; malaise, fatigue, tachycardia, abdominal distension and meteorism.",
+  "aa": "حرارة 38.5 لمدة يومين متتاليين خلال أول 6 أسابيع؛ ألم حوضي أو فوق العانة؛ تأخر الارتداد؛ لوكيا ملونة كريهة؛ إعياء وتعب وسرعة نبض وانتفاخ بطن.",
+  "kw": [
+   [
+    "38.5"
+   ],
+   [
+    "pain"
+   ],
+   [
+    "subinvolution"
+   ],
+   [
+    "foul"
+   ],
+   [
+    "malaise",
+    "tachycardia"
+   ]
+  ],
+  "h": "38.5 for 2 days, foul lochia"
+ },
+ {
+  "id": "n314s12",
+  "t": "s",
+  "tp": "psp",
+  "q": "Mention the nursing interventions for puerperal sepsis.",
+  "qa": "اذكر التدخلات التمريضية لحمى النفاس.",
+  "a": "Vital signs every 2-4 hours; blood samples for culture, CBC and glucose; urine analysis; evaluate pain and lochia; IV antibiotics, fluids and analgesics; prepare for ultrasonography; routine postpartum care with meticulous hand washing; warm baths and compresses; reassurance and isolation as indicated.",
+  "aa": "العلامات الحيوية كل 2-4 ساعات؛ عينات دم للمزرعة وصورة الدم والسكر؛ تحليل البول؛ تقييم الألم واللوكيا؛ مضادات حيوية وسوائل ومسكنات وريدية؛ تجهيز للسونار؛ رعاية روتينية مع غسل اليدين؛ حمامات دافئة؛ دعم وعزل.",
+  "kw": [
+   [
+    "2-4",
+    "vital signs"
+   ],
+   [
+    "culture",
+    "cbc"
+   ],
+   [
+    "urine"
+   ],
+   [
+    "lochia"
+   ],
+   [
+    "antibiotic"
+   ],
+   [
+    "ultrasound",
+    "ultrasonography"
+   ],
+   [
+    "hand"
+   ],
+   [
+    "isolate",
+    "reassurance"
+   ]
+  ],
+  "h": "VS, cultures, IV antibiotics, ultrasound"
+ },
+ {
+  "id": "n314s13",
+  "t": "s",
+  "tp": "psp",
+  "q": "Mention the preventive measures of puerperal sepsis.",
+  "qa": "اذكر وسائل الوقاية من حمى النفاس.",
+  "a": "Antepartum: eliminate septic foci (teeth, gums, tonsils, ear, skin), correct anemia, avoid contact with communicable diseases, personal hygiene, early detection and hospital delivery of high-risk women. Intrapartum: strict asepsis, isolate infected women, minimize vaginal examinations, preserve the membranes, unhurried placental expulsion, inspect and repair lacerations, replace blood loss, prophylactic antibiotics in PROM and operative delivery. Postpartum: aseptic perineal care, avoid many visitors, change pads frequently, swab the vulva with antiseptic after each voiding or defecation.",
+  "aa": "قبل الولادة: إزالة بؤر العدوى (أسنان ولثة ولوزتين وأذن وجلد)، علاج الأنيميا، تجنب المرضى، نظافة شخصية، اكتشاف مبكر وولادة بالمستشفى للخطرة. أثناء الولادة: تعقيم صارم، عزل المصابة، تقليل الفحوص المهبلية، حفظ الأغشية، إخراج المشيمة ببطء، إصلاح التمزقات، تعويض الدم، مضادات وقائية. بعد الولادة: عناية معقمة بالعجان، تقليل الزوار، تغيير الفوط، مسح الفرج بمطهر بعد كل تبول أو تبرز.",
+  "kw": [
+   [
+    "septic foci",
+    "teeth",
+    "tonsils"
+   ],
+   [
+    "anemia"
+   ],
+   [
+    "asepsis",
+    "aseptic"
+   ],
+   [
+    "isolate"
+   ],
+   [
+    "vaginal examination"
+   ],
+   [
+    "membranes"
+   ],
+   [
+    "antibiotic"
+   ],
+   [
+    "visitors"
+   ],
+   [
+    "pads"
+   ],
+   [
+    "antiseptic",
+    "swab"
+   ]
+  ],
+  "h": "Antepartum, intrapartum, postpartum"
+ },
+ {
+  "id": "ob314n1",
+  "t": "d",
+  "tp": "ppa",
+  "q": "Define: Postpartum hemorrhage. (Exam 2026)",
+  "qa": "عرّف: نزيف ما بعد الولادة. (امتحان 2026)",
+  "rp": 2,
+  "a": "It is defined as excessive loss of blood more than 500 ml in the first 24 hr after delivery from the genital tract at any time following baby‘s birth up to the end of puerperium.",
+  "aa": "يُعرَّف بأنه فقدان مفرط للدم أكثر من 500 مل في أول 24 ساعة بعد الولادة من الجهاز التناسلي في أي وقت بعد ولادة الطفل وحتى نهاية فترة النفاس.",
+  "kw": [
+   [
+    "excessive",
+    "blood",
+    "loss"
+   ],
+   [
+    "500",
+    "ml"
+   ],
+   [
+    "first",
+    "24",
+    "hours"
+   ],
+   [
+    "genital",
+    "tract"
+   ],
+   [
+    "puerperium"
+   ]
+  ],
+  "h": "Definition of postpartum hemorrhage",
+  "e": "Postpartum hemorrhage is excessive blood loss of more than 500 ml in the first 24 hours after delivery from the genital tract, at any time up to the end of puerperium.",
+  "ea": "نزيف ما بعد الولادة هو فقدان مفرط للدم أكثر من 500 مل في أول 24 ساعة بعد الولادة من الجهاز التناسلي، في أي وقت حتى نهاية فترة النفاس."
+ },
+ {
+  "id": "ob314n2",
+  "t": "d",
+  "tp": "ppa",
+  "q": "Define: Primary postpartum hemorrhage.",
+  "qa": "عرّف: نزيف ما بعد الولادة الأولي.",
+  "rp": 1,
+  "a": "It is an abnormal loss of more than 500 ml of blood from genital tract occurring during first 24 hours after delivery of fetus and affecting general condition of mother",
+  "aa": "هو فقدان غير طبيعي للدم أكثر من 500 مل من الجهاز التناسلي يحدث خلال أول 24 ساعة بعد ولادة الجنين ويؤثر على الحالة العامة للأم.",
+  "kw": [
+   [
+    "abnormal",
+    "blood",
+    "loss"
+   ],
+   [
+    "500",
+    "ml"
+   ],
+   [
+    "first",
+    "24",
+    "hours"
+   ],
+   [
+    "general",
+    "condition",
+    "mother"
+   ]
+  ],
+  "h": "Definition of primary postpartum hemorrhage",
+  "e": "Primary postpartum hemorrhage is an abnormal loss of more than 500 ml of blood from the genital tract within the first 24 hours after delivery of the fetus, affecting the mother's general condition.",
+  "ea": "نزيف ما بعد الولادة الأولي هو فقدان غير طبيعي للدم أكثر من 500 مل من الجهاز التناسلي خلال أول 24 ساعة بعد ولادة الجنين، ويؤثر على الحالة العامة للأم."
+ },
+ {
+  "id": "ob314n3",
+  "t": "d",
+  "tp": "psp",
+  "q": "Define: Puerperal sepsis. (Exams 2022, 2024, 2026)",
+  "qa": "عرّف: تسمم النفاس (الإنتان النفاسي). (امتحانات 2022، 2024، 2026)",
+  "rp": 4,
+  "a": "It is an infection of the genital tract that occurs at any time between the onset of rupture of the membranes or labor and the 40-day following delivery or abortion",
+  "aa": "هو عدوى في الجهاز التناسلي تحدث في أي وقت بين بداية تمزق الأغشية أو المخاض وحتى 40 يومًا بعد الولادة أو الإجهاض.",
+  "kw": [
+   [
+    "infection",
+    "genital",
+    "tract"
+   ],
+   [
+    "rupture",
+    "membranes",
+    "labor"
+   ],
+   [
+    "40",
+    "days"
+   ],
+   [
+    "delivery",
+    "abortion"
+   ]
+  ],
+  "h": "Definition of puerperal sepsis",
+  "e": "Puerperal sepsis is an infection of the genital tract occurring any time between the onset of rupture of membranes or labor and 40 days following delivery or abortion.",
+  "ea": "تسمم النفاس هو عدوى في الجهاز التناسلي تحدث في أي وقت بين بداية تمزق الأغشية أو المخاض وحتى 40 يومًا بعد الولادة أو الإجهاض."
+ },
+ {
+  "id": "ob314n4",
+  "t": "d",
+  "tp": "pps",
+  "q": "Define: Secondary postpartum hemorrhage.",
+  "qa": "عرّف: نزيف ما بعد الولادة الثانوي.",
+  "rp": 1,
+  "a": "It is bleeding which is occur after the first 24 hours of delivery and up to the end of puerperium",
+  "aa": "هو نزيف يحدث بعد أول 24 ساعة من الولادة وحتى نهاية فترة النفاس.",
+  "kw": [
+   [
+    "bleeding"
+   ],
+   [
+    "after",
+    "24",
+    "hours"
+   ],
+   [
+    "end",
+    "puerperium"
+   ]
+  ],
+  "h": "Definition of secondary postpartum hemorrhage",
+  "e": "Secondary postpartum hemorrhage is bleeding occurring after the first 24 hours of delivery and up to the end of puerperium.",
+  "ea": "نزيف ما بعد الولادة الثانوي هو نزيف يحدث بعد أول 24 ساعة من الولادة وحتى نهاية فترة النفاس."
+ },
+ {
+  "id": "ob314n5",
+  "t": "c",
+  "tp": "pps",
+  "q": "Complete: Causes of secondary post-partum hemorrhage ______, ______, ______, ______, ______. (Exam 2026)",
+  "qa": "أكمل: أسباب نزيف ما بعد الولادة الثانوي ______، ______، ______، ______، ______. (امتحان 2026)",
+  "rp": 2,
+  "a": "1. Placental fragments; 2. Accessory lobe; 3. Placental polyp; 4. Retained piece of membranes; 5. Blood clots",
+  "aa": "1. بقايا المشيمة؛ 2. فص إضافي؛ 3. سليلة مشيمية؛ 4. قطعة محتفظ بها من الأغشية؛ 5. جلطات دموية",
+  "kw": [
+   [
+    "placental",
+    "fragments"
+   ],
+   [
+    "accessory",
+    "lobe"
+   ],
+   [
+    "placental",
+    "polyp"
+   ],
+   [
+    "retained",
+    "membranes"
+   ],
+   [
+    "blood",
+    "clots"
+   ]
+  ],
+  "h": "Causes of secondary postpartum hemorrhage",
+  "e": "Causes of secondary postpartum hemorrhage are placental fragments, accessory lobe, placental polyp, retained piece of membranes, and blood clots.",
+  "ea": "أسباب نزيف ما بعد الولادة الثانوي هي بقايا المشيمة والفص الإضافي والسليلة المشيمية والقطعة المحتفظ بها من الأغشية والجلطات الدموية."
+ },
+ {
+  "id": "ob314n6",
+  "t": "c",
+  "tp": "psp",
+  "q": "Complete: Infection: It is due to separation of septic through site of bleeding ______, ______, ______.",
+  "qa": "أكمل: العدوى: تنتج عن انتشار العدوى عبر موقع النزيف ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Placental site; 2. Caesarian wound; 3. Cervix",
+  "aa": "1. موقع المشيمة؛ 2. جرح القيصرية؛ 3. عنق الرحم",
+  "kw": [
+   [
+    "placental",
+    "site"
+   ],
+   [
+    "caesarian",
+    "wound"
+   ],
+   [
+    "cervix"
+   ]
+  ],
+  "h": "Sites of infection in puerperal sepsis",
+  "e": "Infection spreads through the bleeding sites: the placental site, the caesarian wound, and the cervix.",
+  "ea": "تنتشر العدوى عبر مواقع النزيف: موقع المشيمة وجرح القيصرية وعنق الرحم."
+ },
+ {
+  "id": "ob314n7",
+  "t": "c",
+  "tp": "pps",
+  "q": "Complete: Choriocarcinoma is ______.",
+  "qa": "أكمل: سرطان المشيمة هو ______.",
+  "rp": 1,
+  "a": "a malignant tumor arising from chorionic tissue",
+  "aa": "ورم خبيث ينشأ من النسيج المشيمي",
+  "kw": [
+   [
+    "choriocarcinoma"
+   ],
+   [
+    "malignant",
+    "tumor"
+   ],
+   [
+    "chorionic",
+    "tissue"
+   ]
+  ],
+  "h": "Choriocarcinoma",
+  "e": "Choriocarcinoma is a malignant tumor arising from chorionic tissue.",
+  "ea": "سرطان المشيمة هو ورم خبيث ينشأ من النسيج المشيمي."
+ },
+ {
+  "id": "ob314n8",
+  "t": "c",
+  "tp": "ppa",
+  "q": "Complete: Inversion of uterus is ______.",
+  "qa": "أكمل: انقلاب الرحم هو ______.",
+  "rp": 1,
+  "a": "turning inside out of the uterus (the fundus collapses into the uterine cavity)",
+  "aa": "انقلاب الرحم إلى الداخل (انهيار قاع الرحم داخل تجويف الرحم)",
+  "kw": [
+   [
+    "inversion"
+   ],
+   [
+    "uterus"
+   ],
+   [
+    "fundus"
+   ]
+  ],
+  "h": "Inversion of the uterus",
+  "e": "Inversion of the uterus is turning inside out of the uterus, where the fundus collapses into the uterine cavity.",
+  "ea": "انقلاب الرحم هو انقلاب الرحم إلى الداخل، حيث ينهار قاع الرحم داخل تجويف الرحم."
+ },
+ {
+  "id": "ob314n9",
+  "t": "c",
+  "tp": "pps",
+  "q": "Complete: Local gynecological lesions as ______, ______.",
+  "qa": "أكمل: الآفات النسائية الموضعية مثل ______، ______.",
+  "rp": 1,
+  "a": "1. Cervical erosion; 2. Carcinoma in cervix",
+  "aa": "1. تآكل عنق الرحم؛ 2. سرطان عنق الرحم",
+  "kw": [
+   [
+    "cervical",
+    "erosion"
+   ],
+   [
+    "carcinoma",
+    "cervix"
+   ]
+  ],
+  "h": "Local gynecological lesions causing secondary PPH",
+  "e": "Local gynecological lesions include cervical erosion and carcinoma of the cervix.",
+  "ea": "تشمل الآفات النسائية الموضعية تآكل عنق الرحم وسرطان عنق الرحم."
+ },
+ {
+  "id": "ob314n10",
+  "t": "c",
+  "tp": "pps",
+  "q": "Complete: Hemorrhagic blood diseases as ______, ______.",
+  "qa": "أكمل: أمراض الدم النزفية مثل ______، ______.",
+  "rp": 1,
+  "a": "1. Leukemia; 2. Thrombocytopenia",
+  "aa": "1. اللوكيميا (سرطان الدم)؛ 2. نقص الصفيحات الدموية",
+  "kw": [
+   [
+    "leukemia"
+   ],
+   [
+    "thrombocytopenia"
+   ]
+  ],
+  "h": "Hemorrhagic blood diseases causing secondary PPH",
+  "e": "Hemorrhagic blood diseases include leukemia and thrombocytopenia.",
+  "ea": "تشمل أمراض الدم النزفية اللوكيميا ونقص الصفيحات الدموية."
+ },
+ {
+  "id": "ob314n11",
+  "t": "c",
+  "tp": "ppa",
+  "q": "Complete: Labor risk factors considered predisposing factors for developing puerperal sepsis include ______, ______, ______, ______. (Exam 2026)",
+  "qa": "أكمل: من عوامل الخطورة المتعلقة بالمخاض التي تُعد عوامل مهيئة لحدوث تسمم النفاس ______، ______، ______، ______. (امتحان 2026)",
+  "rp": 2,
+  "a": "1. Prolonged labor; 2. Prolonged rupture of membranes (PROM); 3. Repeated vaginal examinations; 4. Retained placental fragments / lacerations / poor aseptic technique",
+  "aa": "1. المخاض المطول؛ 2. تمزق الأغشية المطول؛ 3. الفحوصات المهبلية المتكررة؛ 4. بقايا المشيمة المحتفظ بها / التمزقات / سوء تقنية التعقيم",
+  "kw": [
+   [
+    "prolonged",
+    "labor"
+   ],
+   [
+    "prolonged",
+    "rupture",
+    "membranes"
+   ],
+   [
+    "repeated",
+    "vaginal",
+    "examinations"
+   ],
+   [
+    "retained",
+    "placental",
+    "fragments",
+    "lacerations",
+    "aseptic",
+    "technique"
+   ]
+  ],
+  "h": "Labor risk factors predisposing to puerperal sepsis",
+  "e": "Labor risk factors predisposing to puerperal sepsis include prolonged labor, prolonged rupture of membranes, repeated vaginal examinations, and retained placental fragments, lacerations, or poor aseptic technique. (Per تصحيح نسا, p.91 — the heading is 'Labor risk factors', not 'Labor Management'.)",
+  "ea": "تشمل عوامل الخطورة المتعلقة بالمخاض المهيئة لتسمم النفاس المخاض المطول وتمزق الأغشية المطول والفحوصات المهبلية المتكررة وبقايا المشيمة المحتفظ بها أو التمزقات أو سوء تقنية التعقيم. (حسب تصحيح نسا، ص 91 — العنوان الصحيح 'عوامل الخطورة المتعلقة بالمخاض' وليس 'إدارة المخاض'.)"
+ },
+ {
+  "id": "ob314n12",
+  "t": "m",
+  "tp": "pps",
+  "q": "Causes of secondary Postpartum Haemorrhage (Exam 2022)",
+  "qa": "أسباب نزيف ما بعد الولادة الثانوي (امتحان 2022)",
+  "rp": 2,
+  "o": [
+   "Inversion of Uterus",
+   "Infection",
+   "Subinvolution of uterus",
+   "All the above"
+  ],
+  "oa": [
+   "انقلاب الرحم",
+   "العدوى",
+   "ضعف انكماش الرحم",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above can cause secondary postpartum hemorrhage: inversion of the uterus, infection, and subinvolution of the uterus.",
+  "ea": "كل ما سبق يمكن أن يسبب نزيف ما بعد الولادة الثانوي: انقلاب الرحم والعدوى وضعف انكماش الرحم."
+ },
+ {
+  "id": "ob314n13",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Local causes of atonic uterus include (Exam 2026)",
+  "qa": "تشمل الأسباب الموضعية لوهن الرحم (امتحان 2026)",
+  "rp": 2,
+  "o": [
+   "Over distention of the uterus",
+   "Placenta previa",
+   "Uterine fibroid",
+   "All the above"
+  ],
+  "oa": [
+   "تمدد الرحم المفرط",
+   "المشيمة المنزاحة",
+   "ورم الرحم الليفي",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above are local causes of atonic uterus: overdistention, placenta previa, and uterine fibroid.",
+  "ea": "كل ما سبق من الأسباب الموضعية لوهن الرحم: تمدد الرحم المفرط والمشيمة المنزاحة وورم الرحم الليفي."
+ },
+ {
+  "id": "ob314n14",
+  "t": "m",
+  "tp": "psp",
+  "q": "General risk factors for developing postpartum infection include (Exams 2021, 2023)",
+  "qa": "تشمل عوامل الخطر العامة لحدوث عدوى ما بعد الولادة (امتحانات 2021، 2023)",
+  "rp": 3,
+  "o": [
+   "Obesity",
+   "Poor nutrition",
+   "Ante natal care",
+   "A&b"
+  ],
+  "oa": [
+   "السمنة",
+   "سوء التغذية",
+   "رعاية ما قبل الولادة",
+   "أ وب"
+  ],
+  "c": 3,
+  "e": "Both obesity and poor nutrition (A and B) are general risk factors for postpartum infection.",
+  "ea": "كل من السمنة وسوء التغذية (أ وب) من عوامل الخطر العامة لحدوث عدوى ما بعد الولادة."
+ },
+ {
+  "id": "ob314n15",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Local causes of atonic uterus includes",
+  "qa": "تشمل الأسباب الموضعية لوهن الرحم",
+  "rp": 1,
+  "o": [
+   "Anemia",
+   "Full bladder",
+   "Uterine fibroid"
+  ],
+  "oa": [
+   "فقر الدم",
+   "امتلاء المثانة",
+   "ورم الرحم الليفي"
+  ],
+  "c": 2,
+  "e": "Uterine fibroid is a local cause of atonic uterus.",
+  "ea": "ورم الرحم الليفي من الأسباب الموضعية لوهن الرحم."
+ },
+ {
+  "id": "ob314n16",
+  "t": "m",
+  "tp": "psp",
+  "q": "Predisposing factors for developing post partum infections includes",
+  "qa": "تشمل العوامل المهيئة لحدوث عدوى ما بعد الولادة",
+  "rp": 1,
+  "o": [
+   "Retained placental fragment",
+   "Lacerations",
+   "Poor nutrition",
+   "All the above"
+  ],
+  "oa": [
+   "بقايا مشيمية محتفظ بها",
+   "تمزقات",
+   "سوء التغذية",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above predispose to postpartum infection: retained placental fragment, lacerations, and poor nutrition.",
+  "ea": "كل ما سبق يهيئ لحدوث عدوى ما بعد الولادة: بقايا المشيمة المحتفظ بها والتمزقات وسوء التغذية."
+ },
+ {
+  "id": "ob314n17",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Which of the following circumstances is most likely to cause uterine atony and lead to PP hemorrhage?",
+  "qa": "أي من الحالات التالية هو الأكثر احتمالًا أن يسبب وهن الرحم ويؤدي إلى نزيف ما بعد الولادة؟",
+  "rp": 1,
+  "o": [
+   "Cervical and vaginal tears",
+   "Hypertension",
+   "Urine retention",
+   "Endometritis"
+  ],
+  "oa": [
+   "تمزقات عنق الرحم والمهبل",
+   "ارتفاع ضغط الدم",
+   "احتباس البول",
+   "التهاب بطانة الرحم"
+  ],
+  "c": 2,
+  "e": "Urine retention (a full bladder) is most likely to cause uterine atony and lead to postpartum hemorrhage.",
+  "ea": "احتباس البول (امتلاء المثانة) هو الأكثر احتمالًا أن يسبب وهن الرحم ويؤدي إلى نزيف ما بعد الولادة."
+ },
+ {
+  "id": "ob314n18",
+  "t": "m",
+  "tp": "ppa",
+  "q": "What types of trauma during labour and birth would lead to PPH risk?",
+  "qa": "ما أنواع الإصابات أثناء المخاض والولادة التي تؤدي إلى خطر نزيف ما بعد الولادة؟",
+  "rp": 1,
+  "o": [
+   "C-Section",
+   "Instrumental assisted birth (vacuum or forceps)",
+   "Lacerations of the cervix or vaginal wall",
+   "All of the above"
+  ],
+  "oa": [
+   "الولادة القيصرية",
+   "الولادة المساعدة بالأدوات (الشفاط أو الملقط)",
+   "تمزقات عنق الرحم أو جدار المهبل",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above types of trauma - C-section, instrumental birth, and cervical or vaginal lacerations - increase PPH risk.",
+  "ea": "كل أنواع الإصابات السابقة - الولادة القيصرية والولادة المساعدة بالأدوات وتمزقات عنق الرحم أو المهبل - تزيد خطر نزيف ما بعد الولادة."
+ },
+ {
+  "id": "ob314n19",
+  "t": "m",
+  "tp": "ppa",
+  "q": "Which measure would be least effective in preventing postpartum hemorrhage?",
+  "qa": "أي من الإجراءات التالية هو الأقل فعالية في منع نزيف ما بعد الولادة؟",
+  "rp": 1,
+  "o": [
+   "Encourage the woman to void every 2 hours following birth doses as ordered",
+   "Teach the woman the importance of rest and nutrition to enhance healing",
+   "Massage the funds every hour for the first 24 hours",
+   "Administer Methergine 0.2 mg every 6 hours for 4"
+  ],
+  "oa": [
+   "تشجيع المرأة على التبول كل ساعتين بعد الولادة",
+   "تعليم المرأة أهمية الراحة والتغذية لتعزيز الشفاء",
+   "تدليك قاع الرحم كل ساعة خلال أول 24 ساعة",
+   "إعطاء ميثيرجين 0.2 ملغ كل 6 ساعات لمدة 4 أيام"
+  ],
+  "c": 1,
+  "e": "Teaching the woman about rest and nutrition is least effective for preventing postpartum hemorrhage; the other measures directly prevent atony or bleeding.",
+  "ea": "تعليم المرأة أهمية الراحة والتغذية هو الأقل فعالية في منع نزيف ما بعد الولادة، بينما الإجراءات الأخرى تمنع الوهن أو النزيف مباشرة."
+ },
+ {
+  "id": "ob314n20",
+  "t": "m",
+  "tp": "ppa",
+  "q": "What is the commonest cause of primary postpartum hemorrhage (PPH)? (Exam 2025)",
+  "qa": "ما السبب الأكثر شيوعًا لنزيف ما بعد الولادة الأولي؟ (امتحان 2025)",
+  "rp": 2,
+  "o": [
+   "Subinvolution",
+   "Puerperal sepsis",
+   "Atony of the uterus",
+   "Birth injury"
+  ],
+  "oa": [
+   "ضعف انكماش الرحم",
+   "تسمم النفاس",
+   "وهن الرحم",
+   "إصابة الولادة"
+  ],
+  "c": 2,
+  "e": "Atony of the uterus is the commonest cause of primary postpartum hemorrhage.",
+  "ea": "وهن الرحم هو السبب الأكثر شيوعًا لنزيف ما بعد الولادة الأولي."
+ },
+ {
+  "id": "ob314n21",
+  "t": "m",
+  "tp": "psp",
+  "q": "General risk factors of puerperal sepsis include (Exams 2024, 2025)",
+  "qa": "تشمل عوامل الخطر العامة لتسمم النفاس (امتحانات 2024، 2025)",
+  "rp": 3,
+  "o": [
+   "Laceration",
+   "Anemia, poor nutrition, and obesity",
+   "Prolonged labor",
+   "Prolonged rupture of membranes"
+  ],
+  "oa": [
+   "تمزق",
+   "فقر الدم وسوء التغذية والسمنة",
+   "مخاض مطول",
+   "تمزق الأغشية المطول"
+  ],
+  "c": 1,
+  "e": "Anemia, poor nutrition, and obesity are general risk factors for puerperal sepsis.",
+  "ea": "فقر الدم وسوء التغذية والسمنة من عوامل الخطر العامة لتسمم النفاس."
+ },
+ {
+  "id": "ob314n22",
+  "t": "t",
+  "tp": "pps",
+  "q": "Infection may cause secondary postpartum hemorrhage (Exam 2021)",
+  "qa": "قد تسبب العدوى نزيف ما بعد الولادة الثانوي (امتحان 2021)",
+  "rp": 2,
+  "v": true,
+  "e": "True: infection may cause secondary postpartum hemorrhage.",
+  "ea": "صح: قد تسبب العدوى نزيف ما بعد الولادة الثانوي."
+ },
+ {
+  "id": "ob314n23",
+  "t": "t",
+  "tp": "pps",
+  "q": "Secondary postpartum hemorrhage is bleeding which occur after the 48 hours of delivery (Exam 2023)",
+  "qa": "نزيف ما بعد الولادة الثانوي هو نزيف يحدث بعد 48 ساعة من الولادة (امتحان 2023)",
+  "rp": 2,
+  "v": false,
+  "e": "False: secondary postpartum hemorrhage is bleeding occurring after the first 24 hours of delivery, not after 48 hours.",
+  "ea": "خطأ: نزيف ما بعد الولادة الثانوي هو نزيف يحدث بعد أول 24 ساعة من الولادة وليس بعد 48 ساعة."
+ },
+ {
+  "id": "ob314n24",
+  "t": "t",
+  "tp": "ppa",
+  "q": "Vulval laceration if not mended by suture may lead to hematoma formation",
+  "qa": "تمزق الفرج إذا لم يُصلح بالخياطة قد يؤدي إلى تكوّن ورم دموي",
+  "rp": 1,
+  "v": true,
+  "e": "True: an unsutured vulval laceration may lead to hematoma formation.",
+  "ea": "صح: تمزق الفرج إذا لم يُصلح بالخياطة قد يؤدي إلى تكوّن ورم دموي."
+ },
+ {
+  "id": "ob314n25",
+  "t": "t",
+  "tp": "ppa",
+  "q": "Loosing of 100 ml of blood during first 24 hours of delivery called postpartum hemorrhage (Exam 2025)",
+  "qa": "فقدان 100 مل من الدم خلال أول 24 ساعة من الولادة يُسمى نزيف ما بعد الولادة (امتحان 2025)",
+  "rp": 2,
+  "v": false,
+  "e": "False: postpartum hemorrhage is blood loss of more than 500 ml in the first 24 hours, not 100 ml.",
+  "ea": "خطأ: نزيف ما بعد الولادة هو فقدان دم أكثر من 500 مل في أول 24 ساعة وليس 100 مل."
+ },
+ {
+  "id": "ob314n26",
+  "t": "s",
+  "tp": "psp",
+  "q": "Give a short account about: Nursing management of Puerperal Sepsis during intra partum care. (Exam 2023)",
+  "qa": "اكتب باختصار عن: التدبير التمريضي لتسمم النفاس أثناء رعاية المخاض. (امتحان 2023)",
+  "rp": 2,
+  "a": "1. Proper assessment on admission; 2. Close observation for labor progress; 3. Follow strict asepsis during conduct of labor; 4. Isolate women with infection; 5. Minimize vaginal examinations; 6. Preserve membranes as long as possible; 7. Unhurried in placental expulsion; 8. Inspection of placenta & membranes; 9. Proper inspection of genital tract after delivery for any; 10. Replace excess blood loss to improve general body laceration & repair it promptly resistance; 11. Prophylactic antibiotics in premature rupture of; 12. Prolonged labor and operative delivery membranes",
+  "aa": "1. تقييم سليم عند القبول؛ 2. ملاحظة دقيقة لتقدم المخاض؛ 3. اتباع تعقيم صارم أثناء إدارة المخاض؛ 4. عزل النساء المصابات بالعدوى؛ 5. تقليل الفحوصات المهبلية؛ 6. الحفاظ على الأغشية لأطول فترة ممكنة؛ 7. عدم التعجل في طرد المشيمة؛ 8. فحص المشيمة والأغشية؛ 9. فحص الجهاز التناسلي جيدًا بعد الولادة لأي تمزق وإصلاحه فورًا؛ 10. تعويض فقدان الدم الزائد لتحسين مقاومة الجسم العامة؛ 11. مضادات حيوية وقائية في حالة تمزق الأغشية المبكر؛ 12. المخاض المطول والولادة الجراحية",
+  "kw": [
+   [
+    "proper",
+    "assess",
+    "admission"
+   ],
+   [
+    "close",
+    "observ",
+    "labor",
+    "progress"
+   ],
+   [
+    "strict",
+    "asepsis",
+    "labor"
+   ],
+   [
+    "isolate",
+    "infection"
+   ],
+   [
+    "minimize",
+    "vaginal",
+    "examinations"
+   ],
+   [
+    "preserve",
+    "membranes"
+   ],
+   [
+    "unhurried",
+    "placental",
+    "expulsion"
+   ],
+   [
+    "inspect",
+    "placenta",
+    "membranes"
+   ],
+   [
+    "inspect",
+    "genital",
+    "tract",
+    "laceration",
+    "repair"
+   ],
+   [
+    "replace",
+    "blood",
+    "loss",
+    "resistance"
+   ],
+   [
+    "prophylactic",
+    "antibiotics",
+    "premature",
+    "rupture",
+    "membranes"
+   ],
+   [
+    "prolonged",
+    "labor",
+    "operative",
+    "delivery"
+   ]
+  ],
+  "h": "Nursing management of puerperal sepsis during intrapartum care",
+  "e": "Intrapartum nursing management of puerperal sepsis includes proper assessment on admission, close observation of labor, strict asepsis, isolation of infected women, minimizing vaginal examinations, preserving membranes, unhurried placental expulsion, inspection of the placenta and genital tract, replacing blood loss, and prophylactic antibiotics when indicated.",
+  "ea": "يشمل التدبير التمريضي لتسمم النفاس أثناء المخاض التقييم السليم عند القبول والملاحظة الدقيقة للمخاض والتعقيم الصارم وعزل المصابات وتقليل الفحوصات المهبلية والحفاظ على الأغشية وعدم التعجل في طرد المشيمة وفحص المشيمة والجهاز التناسلي وتعويض فقدان الدم والمضادات الحيوية الوقائية عند الحاجة."
+ },
+ {
+  "id": "ob314n27",
+  "t": "s",
+  "tp": "psp",
+  "q": "Give a short account about: Danger signs during postpartum period for baby. (Exam 2026)",
+  "qa": "اكتب باختصار عن: علامات الخطر أثناء فترة ما بعد الولادة للطفل. (امتحان 2026)",
+  "rp": 2,
+  "a": "1. Diarrhea, constipation; 2. Colic, repeated vomiting esp; 3. Fever (above 38°C) projectile vomiting; 4. Low body temperature (below; 5. S/S inflammation / infection of the; 6. Bleeding at circumcision site 35.5°C) cord stump",
+  "aa": "1. إسهال، إمساك؛ 2. مغص، قيء متكرر خاصة القيء المقذوف؛ 3. حمى (فوق 38 درجة مئوية)؛ 4. انخفاض حرارة الجسم (أقل من 35.5 درجة مئوية)؛ 5. علامات التهاب / عدوى جذع الحبل السري؛ 6. نزيف في موقع الختان",
+  "kw": [
+   [
+    "diarrhea",
+    "constipation"
+   ],
+   [
+    "colic",
+    "vomiting",
+    "projectile"
+   ],
+   [
+    "fever",
+    "38"
+   ],
+   [
+    "low",
+    "body",
+    "temperature",
+    "35.5"
+   ],
+   [
+    "inflammation",
+    "infection",
+    "cord",
+    "stump"
+   ],
+   [
+    "bleeding",
+    "circumcision",
+    "site"
+   ]
+  ],
+  "h": "Danger signs during the postpartum period for the baby",
+  "e": "Danger signs for the baby include diarrhea, constipation, colic, repeated or projectile vomiting, fever above 38C, low body temperature below 35.5C, signs of cord stump infection, and bleeding at the circumcision site.",
+  "ea": "تشمل علامات الخطر للطفل الإسهال والإمساك والمغص والقيء المتكرر أو المقذوف والحمى فوق 38 درجة مئوية وانخفاض حرارة الجسم أقل من 35.5 درجة مئوية وعلامات عدوى جذع الحبل السري والنزيف في موقع الختان."
+ },
+ {
+  "id": "ob314n28",
+  "t": "s",
+  "tp": "pps",
+  "q": "Give a short account about: Sign and symptoms of secondary postpartum hemorrhage.",
+  "qa": "اكتب باختصار عن: علامات وأعراض نزيف ما بعد الولادة الثانوي.",
+  "rp": 1,
+  "a": "1. General: Tachycardia and Low-grade fever; 2. Abdominal examination: Subinvolution of uterus; 3. Vaginal examination: Lochia heavier in amount, fresh in color & offensive in odor",
+  "aa": "1. عامة: تسارع ضربات القلب وحمى خفيفة؛ 2. فحص البطن: ضعف انكماش الرحم؛ 3. فحص المهبل: هلابة أغزر في الكمية وحديثة اللون وكريهة الرائحة",
+  "kw": [
+   [
+    "tachycardia",
+    "low-grade",
+    "fever"
+   ],
+   [
+    "subinvolution",
+    "uterus"
+   ],
+   [
+    "lochia",
+    "heavier",
+    "fresh",
+    "offensive",
+    "odor"
+   ]
+  ],
+  "h": "Signs and symptoms of secondary postpartum hemorrhage",
+  "e": "Signs and symptoms of secondary postpartum hemorrhage are tachycardia and low-grade fever, subinvolution of the uterus on abdominal examination, and heavier, fresh-colored, offensive-smelling lochia on vaginal examination.",
+  "ea": "علامات وأعراض نزيف ما بعد الولادة الثانوي هي تسارع ضربات القلب والحمى الخفيفة وضعف انكماش الرحم عند فحص البطن وهلابة أغزر وحديثة اللون وكريهة الرائحة عند فحص المهبل."
+ },
+ {
+  "id": "ob314n29",
+  "t": "s",
+  "tp": "psp",
+  "q": "Give a short account about: Nursing intervention of puerperal sepsis.",
+  "qa": "اكتب باختصار عن: التدخل التمريضي لتسمم النفاس.",
+  "rp": 1,
+  "a": "1. Assess vital signs every 2-4 hours; 2. Obtain blood sample for cultures, CBC, blood glucose levels. And send it to the lab; 3. Collect urine and send it to the laboratory for analysis; 4. Interpret the result findings; 5. Evaluate pain and lochia; 6. Administer IV antibiotics, fluids, and analgesics as prescribed; 7. Prepare woman for ultrasonography for detection of any; 8. Provide routine postpartum care. Use meticulous hand- intrauterine contents washing techniques; 9. Provide warm baths and compresses or heat lamp; 10. Provide reassurance and support. Isolate woman as indicated",
+  "aa": "1. تقييم العلامات الحيوية كل 2-4 ساعات؛ 2. أخذ عينة دم للمزارع وتعداد الدم الكامل ومستوى سكر الدم وإرسالها إلى المختبر؛ 3. جمع البول وإرساله إلى المختبر للتحليل؛ 4. تفسير نتائج الفحوصات؛ 5. تقييم الألم والهلابة؛ 6. إعطاء المضادات الحيوية والسوائل والمسكنات وريديًا حسب التعليمات؛ 7. تجهيز المرأة للموجات فوق الصوتية للكشف عن أي محتويات داخل الرحم؛ 8. تقديم الرعاية المعتادة بعد الولادة. استخدام تقنيات غسل اليدين الدقيقة؛ 9. تقديم حمامات دافئة وكمادات أو مصباح حراري؛ 10. تقديم الطمأنة والدعم. عزل المرأة حسب الحاجة",
+  "kw": [
+   [
+    "assess",
+    "vital",
+    "signs",
+    "2-4",
+    "hours"
+   ],
+   [
+    "blood",
+    "sample",
+    "cultures",
+    "cbc",
+    "glucose"
+   ],
+   [
+    "collect",
+    "urine",
+    "laboratory"
+   ],
+   [
+    "interpret",
+    "results"
+   ],
+   [
+    "evaluate",
+    "pain",
+    "lochia"
+   ],
+   [
+    "iv",
+    "antibiotics",
+    "fluids",
+    "analgesics"
+   ],
+   [
+    "ultrasonography",
+    "intrauterine",
+    "contents"
+   ],
+   [
+    "routine",
+    "postpartum",
+    "care",
+    "hand-washing"
+   ],
+   [
+    "warm",
+    "baths",
+    "compresses",
+    "heat",
+    "lamp"
+   ],
+   [
+    "reassurance",
+    "support",
+    "isolate"
+   ]
+  ],
+  "h": "Nursing intervention for puerperal sepsis",
+  "e": "Nursing intervention for puerperal sepsis includes frequent vital signs, blood and urine samples for lab tests, interpreting results, evaluating pain and lochia, IV antibiotics, fluids and analgesics, preparing for ultrasonography, routine postpartum care with meticulous hand washing, warm baths and compresses, reassurance, support, and isolation as indicated.",
+  "ea": "يشمل التدخل التمريضي لتسمم النفاس تقييم العلامات الحيوية المتكرر وأخذ عينات دم وبول للفحوصات المخبرية وتفسير النتائج وتقييم الألم والهلابة وإعطاء المضادات الحيوية والسوائل والمسكنات وريديًا والتجهيز للموجات فوق الصوتية والرعاية المعتادة بعد الولادة مع غسل اليدين الدقيق والحمامات الدافئة والكمادات والطمأنة والدعم والعزل حسب الحاجة."
+ },
+ {
+  "id": "ob314n30",
+  "t": "s",
+  "tp": "psp",
+  "q": "Give a short account about: General risk factors for developing postpartum infection.",
+  "qa": "اكتب باختصار عن: عوامل الخطر العامة لحدوث عدوى ما بعد الولادة.",
+  "rp": 1,
+  "a": "1. Anemia; 2. Poor nutrition; 3. Lack of prenatal care; 4. Obesity; 5. Low socioeconomic status; 6. Sexual intercourse after rupture of membranes",
+  "aa": "1. فقر الدم؛ 2. سوء التغذية؛ 3. نقص رعاية ما قبل الولادة؛ 4. السمنة؛ 5. انخفاض المستوى الاجتماعي والاقتصادي؛ 6. الجماع بعد تمزق الأغشية",
+  "kw": [
+   [
+    "anemia"
+   ],
+   [
+    "poor",
+    "nutrition"
+   ],
+   [
+    "lack",
+    "prenatal",
+    "care"
+   ],
+   [
+    "obesity"
+   ],
+   [
+    "low",
+    "socioeconomic",
+    "status"
+   ],
+   [
+    "sexual",
+    "intercourse",
+    "rupture",
+    "membranes"
+   ]
+  ],
+  "h": "General risk factors for postpartum infection",
+  "e": "General risk factors for postpartum infection are anemia, poor nutrition, lack of prenatal care, obesity, low socioeconomic status, and sexual intercourse after rupture of membranes.",
+  "ea": "عوامل الخطر العامة لعدوى ما بعد الولادة هي فقر الدم وسوء التغذية ونقص رعاية ما قبل الولادة والسمنة وانخفاض المستوى الاجتماعي والاقتصادي والجماع بعد تمزق الأغشية."
+ },
+ {
+  "id": "ob314n31",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Give a short account about: Immunosuppression 7 Preventive measures of primary post-partum hemorrhage during intrapartum period.",
+  "qa": "اكتب باختصار عن: الإجراءات الوقائية لنزيف ما بعد الولادة الأولي أثناء فترة المخاض.",
+  "rp": 1,
+  "a": "1. Proper management during labor including; 2. Proper assessment; 3. Careful observation for mother and baby; 4. Avoid misuse if oxytocin; 5. Avoid bearing down in 1st stage; 6. Empty bladder every one hour; 7. Unhurried in delivery of placenta; 8. Prevention of tear by careful episiotomy – support perineum – maintains flexion; 9. Assessment for amount of bleeding; 10. Careful administration of sedatives and analgesic drugs; 11. Prophylactic administration of oxytocic drugs with; 12. Avoid massaging the uterus before separation of the delivery of anterior shoulder or at the end of third stage placenta; 13. Examine the placenta and membranes for completeness; 14. Examine the utero-vaginal canal for trauma and prompt repair if present; 15. Effective management of the fourth stage of labor; 16. No forceps or breech delivery before fully dilatation of the cervix",
+  "aa": "1. إدارة سليمة أثناء المخاض تشمل؛ 2. تقييم سليم؛ 3. ملاحظة دقيقة للأم والطفل؛ 4. تجنب سوء استخدام الأوكسيتوسين؛ 5. تجنب الدفع في المرحلة الأولى؛ 6. إفراغ المثانة كل ساعة؛ 7. عدم التعجل في ولادة المشيمة؛ 8. منع التمزق عن طريق شق العجان بعناية - دعم العجان - الحفاظ على الانثناء؛ 9. تقييم كمية النزيف؛ 10. إعطاء المهدئات والمسكنات بعناية؛ 11. إعطاء الأدوية المقبضة للرحم وقائيًا مع ولادة الكتف الأمامي أو في نهاية المرحلة الثالثة؛ 12. تجنب تدليك الرحم قبل انفصال المشيمة؛ 13. فحص المشيمة والأغشية للتأكد من اكتمالها؛ 14. فحص قناة الرحم والمهبل بحثًا عن أي إصابة وإصلاحها فورًا إن وجدت؛ 15. إدارة فعالة للمرحلة الرابعة من المخاض؛ 16. عدم إجراء ولادة بالملقط أو ولادة مقعدية قبل اتساع عنق الرحم الكامل",
+  "kw": [
+   [
+    "proper",
+    "manage",
+    "labor"
+   ],
+   [
+    "proper",
+    "assess"
+   ],
+   [
+    "careful",
+    "observ",
+    "mother",
+    "baby"
+   ],
+   [
+    "avoid",
+    "misuse",
+    "oxytocin"
+   ],
+   [
+    "avoid",
+    "bearing",
+    "down",
+    "first",
+    "stage"
+   ],
+   [
+    "empty",
+    "bladder",
+    "hour"
+   ],
+   [
+    "unhurried",
+    "delivery",
+    "placenta"
+   ],
+   [
+    "prevent",
+    "tear",
+    "episiotomy",
+    "perineum",
+    "flexion"
+   ],
+   [
+    "assess",
+    "amount",
+    "bleeding"
+   ],
+   [
+    "careful",
+    "sedatives",
+    "analgesics"
+   ],
+   [
+    "prophylactic",
+    "oxytocic",
+    "anterior",
+    "shoulder",
+    "third",
+    "stage"
+   ],
+   [
+    "avoid",
+    "massage",
+    "uterus",
+    "separation",
+    "placenta"
+   ],
+   [
+    "examine",
+    "placenta",
+    "membranes",
+    "completeness"
+   ],
+   [
+    "examine",
+    "utero-vaginal",
+    "canal",
+    "trauma",
+    "repair"
+   ],
+   [
+    "effective",
+    "manage",
+    "fourth",
+    "stage"
+   ],
+   [
+    "no",
+    "forceps",
+    "breech",
+    "fully",
+    "dilatation",
+    "cervix"
+   ]
+  ],
+  "h": "Preventive measures of primary PPH during the intrapartum period",
+  "e": "Preventive measures of primary PPH during the intrapartum period include proper labor management and assessment, careful observation, avoiding oxytocin misuse and bearing down in the first stage, emptying the bladder hourly, unhurried placental delivery, preventing tears, assessing bleeding, careful drug administration, prophylactic oxytocics, examining the placenta and canal, effective fourth-stage management, and avoiding forceps or breech delivery before full dilatation.",
+  "ea": "تشمل الإجراءات الوقائية لنزيف ما بعد الولادة الأولي أثناء المخاض الإدارة والتقييم السليمين والملاحظة الدقيقة وتجنب سوء استخدام الأوكسيتوسين والدفع في المرحلة الأولى وإفراغ المثانة كل ساعة وعدم التعجل في ولادة المشيمة ومنع التمزقات وتقييم النزيف وإعطاء الأدوية بعناية والأدوية المقبضة للرحم وقائيًا وفحص المشيمة والقناة والإدارة الفعالة للمرحلة الرابعة وتجنب الولادة بالملقط أو المقعدية قبل اتساع عنق الرحم الكامل."
+ },
+ {
+  "id": "ob314n32",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Give a short account about: Causes of trauma during labor.",
+  "qa": "اكتب باختصار عن: أسباب الإصابات أثناء المخاض.",
+  "rp": 1,
+  "a": "1. Difficult or precipitate labour; 2. Birth of large baby; 3. Instrumental delivery; 4. Rupture uterus; 5. Inversion of uterus due to \"sudden pressure on uterus or repeated massage with CS",
+  "aa": "1. مخاض صعب أو سريع؛ 2. ولادة طفل كبير؛ 3. ولادة مساعدة بالأدوات؛ 4. تمزق الرحم؛ 5. انقلاب الرحم بسبب ضغط مفاجئ على الرحم أو تدليك متكرر مع الولادة القيصرية",
+  "kw": [
+   [
+    "difficult",
+    "precipitate",
+    "labour"
+   ],
+   [
+    "large",
+    "baby"
+   ],
+   [
+    "instrumental",
+    "delivery"
+   ],
+   [
+    "rupture",
+    "uterus"
+   ],
+   [
+    "inversion",
+    "uterus",
+    "pressure",
+    "massage",
+    "cs"
+   ]
+  ],
+  "h": "Causes of trauma during labor",
+  "e": "Causes of trauma during labor are difficult or precipitate labour, birth of a large baby, instrumental delivery, rupture of the uterus, and inversion of the uterus from sudden pressure or repeated massage with caesarean section.",
+  "ea": "أسباب الإصابات أثناء المخاض هي المخاض الصعب أو السريع وولادة طفل كبير والولادة المساعدة بالأدوات وتمزق الرحم وانقلاب الرحم بسبب ضغط مفاجئ أو تدليك متكرر مع الولادة القيصرية."
+ },
+ {
+  "id": "ob314n33",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Give a short account about: Curative measures for primary postpartum hemorrhage. (Exam 2023)",
+  "qa": "اكتب باختصار عن: الإجراءات العلاجية لنزيف ما بعد الولادة الأولي. (امتحان 2023)",
+  "rp": 2,
+  "a": "2. hands). Tight intrauterine packing to exert direct homeostatic pressure on the open uterine sinuses and to stimulate uterine contractions.. If all the above measures fail to achieve homeostasis a hysterectomy is performed.. In traumatic PPH speculum, examination to find out trauma and homeostasis is achieved by appropriate sutures",
+  "aa": "حشو داخل الرحم محكم لممارسة ضغط مباشر على الجيوب الرحمية المفتوحة ولتحفيز انقباضات الرحم. وإذا فشلت كل الإجراءات السابقة في تحقيق وقف النزيف يُجرى استئصال الرحم. وفي نزيف ما بعد الولادة الناتج عن إصابة يُجرى فحص بالمنظار لاكتشاف الإصابة ويُحقق وقف النزيف بالخياطة المناسبة.",
+  "kw": [
+   [
+    "tight",
+    "intrauterine",
+    "packing",
+    "pressure",
+    "sinuses",
+    "contractions"
+   ],
+   [
+    "hysterectomy",
+    "fail",
+    "homeostasis"
+   ],
+   [
+    "traumatic",
+    "pph",
+    "speculum",
+    "trauma",
+    "sutures"
+   ]
+  ],
+  "h": "Curative measures for primary postpartum hemorrhage",
+  "e": "Curative measures for primary PPH include tight intrauterine packing to exert direct pressure on the open uterine sinuses and stimulate contractions; if all measures fail, hysterectomy is performed; in traumatic PPH, speculum examination finds the trauma and hemostasis is achieved by appropriate sutures.",
+  "ea": "تشمل الإجراءات العلاجية لنزيف ما بعد الولادة الأولي الحشو المحكم داخل الرحم لممارسة ضغط مباشر على الجيوب الرحمية المفتوحة وتحفيز الانقباضات، وإذا فشلت كل الإجراءات يُجرى استئصال الرحم، وفي النزيف الناتج عن إصابة يُجرى فحص بالمنظار لاكتشاف الإصابة ويُحقق وقف النزيف بالخياطة المناسبة."
+ },
+ {
+  "id": "ob314n34",
+  "t": "s",
+  "tp": "ppa",
+  "q": "Give a short account about: Local causes of atonic uterus. (Exam 2023)",
+  "qa": "اكتب باختصار عن: الأسباب الموضعية لوهن الرحم. (امتحان 2023)",
+  "rp": 2,
+  "a": "1. Over-Distension of uterusby: Hydraminos, multiple pregnancy and big fetus; 2. Uterine-fibroid: This impact efficient uterine action; 3. Incomplete placental separation with retained fragments: If placental tissues remain partially embedded in the spongy decidua, efficient contraction and retraction is interrupted retained fragments will ooze blood so produce bleeding; 4. Presence of uterine scar: Scar will stretch fibers and tissues of uterus so it will limit its movement; 5. Blood clots or piece of membranes; 6. Rapid or precipitate labor: When uterus has contracted vigorously during 1st& 2nd stages of labor muscle have insufficient opportunity to retract; 7. Placenta Previa: Placental site at lowers segment so the thinner muscle layer contains few oblique muscle fibres; 8. Abruptio-Placenta: Blood which oozed between muscle fibres interfere with uterine action",
+  "aa": "1. تمدد الرحم المفرط بسبب: زيادة السائل الأمنيوسي والحمل المتعدد والجنين الكبير؛ 2. ورم الرحم الليفي: يؤثر على كفاءة عمل الرحم؛ 3. انفصال المشيمة غير الكامل مع بقايا محتفظ بها: إذا بقيت أنسجة المشيمة مغروسة جزئيًا في الساقط الإسفنجي يُعاق انقباض الرحم وانكماشه بكفاءة، فتتسرب البقايا المحتفظ بها دمًا فتسبب النزيف؛ 4. وجود ندبة في الرحم: تتمدد الندبة ألياف الرحم وأنسجته فتحد من حركته؛ 5. جلطات دموية أو قطعة من الأغشية؛ 6. مخاض سريع أو مفاجئ: عندما ينقبض الرحم بقوة أثناء المرحلتين الأولى والثانية من المخاض لا تتاح للعضلات فرصة كافية للانكماش؛ 7. المشيمة المنزاحة: موقع المشيمة في الجزء السفلي فتكون طبقة العضلات أرق وتحتوي على ألياف عضلية مائلة قليلة؛ 8. انفصال المشيمة المبكر: الدم الذي يتسرب بين ألياف العضلات يعيق عمل الرحم",
+  "kw": [
+   [
+    "over-distension",
+    "hydramnios",
+    "multiple",
+    "pregnancy",
+    "big",
+    "fetus"
+   ],
+   [
+    "uterine",
+    "fibroid",
+    "uterine",
+    "action"
+   ],
+   [
+    "incomplete",
+    "placental",
+    "separation",
+    "retained",
+    "fragments",
+    "contraction",
+    "retraction"
+   ],
+   [
+    "uterine",
+    "scar",
+    "stretch",
+    "fibers",
+    "movement"
+   ],
+   [
+    "blood",
+    "clots",
+    "membranes"
+   ],
+   [
+    "rapid",
+    "precipitate",
+    "labor",
+    "contract",
+    "retract"
+   ],
+   [
+    "placenta",
+    "previa",
+    "lower",
+    "segment",
+    "muscle",
+    "fibers"
+   ],
+   [
+    "abruptio",
+    "placenta",
+    "blood",
+    "muscle",
+    "fibers",
+    "uterine",
+    "action"
+   ]
+  ],
+  "h": "Local causes of atonic uterus",
+  "e": "Local causes of atonic uterus are overdistention of the uterus, uterine fibroid, incomplete placental separation with retained fragments, uterine scar, blood clots or pieces of membranes, rapid or precipitate labor, placenta previa, and abruptio placenta.",
+  "ea": "الأسباب الموضعية لوهن الرحم هي تمدد الرحم المفرط وورم الرحم الليفي وانفصال المشيمة غير الكامل مع بقايا محتفظ بها وندبة الرحم والجلطات الدموية أو قطع الأغشية والمخاض السريع أو المفاجئ والمشيمة المنزاحة وانفصال المشيمة المبكر."
+ },
+ {
+  "id": "ob314n35",
+  "t": "s",
+  "tp": "pps",
+  "q": "Give a short account about: Nursing management for secondary post-partum hemorrhage.",
+  "qa": "اكتب باختصار عن: التدبير التمريضي لنزيف ما بعد الولادة الثانوي.",
+  "rp": 1,
+  "a": "1. Call the Doctor; 2. Massage fundus if it is still palpable; 3. Express any clots; 4. Encourage mother to empty her bladder; 5. Give an oxytocin drug as Ergometrine I.V or I.M route; 6. Keep all pieces & lines to assess volume of blood loss; 7. In case of retained products of conception, the patient is given Ergometrine & antibiotic if the bleeding is slight. The products are examined histological to exclude Choriocarcinoma",
+  "aa": "1. استدعاء الطبيب؛ 2. تدليك قاع الرحم إذا كان لا يزال محسوسًا؛ 3. إخراج أي جلطات؛ 4. تشجيع الأم على إفراغ مثانتها؛ 5. إعطاء دواء مقبض للرحم مثل الإرغومترين وريديًا أو عضليًا؛ 6. الاحتفاظ بكل القطع والفوط لتقييم حجم فقدان الدم؛ 7. في حالة بقايا منتجات الحمل تُعطى المريضة إرغومترين ومضاد حيوي إذا كان النزيف خفيفًا. وتُفحص البقايا نسيجيًا لاستبعاد سرطان المشيمة",
+  "kw": [
+   [
+    "call",
+    "doctor"
+   ],
+   [
+    "massage",
+    "fundus",
+    "palpable"
+   ],
+   [
+    "express",
+    "clots"
+   ],
+   [
+    "empty",
+    "bladder"
+   ],
+   [
+    "oxytocin",
+    "ergometrine",
+    "iv",
+    "im"
+   ],
+   [
+    "keep",
+    "pieces",
+    "lines",
+    "assess",
+    "blood",
+    "loss"
+   ],
+   [
+    "retained",
+    "products",
+    "conception",
+    "ergometrine",
+    "antibiotic",
+    "histological",
+    "choriocarcinoma"
+   ]
+  ],
+  "h": "Nursing management for secondary postpartum hemorrhage",
+  "e": "Nursing management for secondary PPH includes calling the doctor, massaging the fundus if palpable, expressing clots, encouraging bladder emptying, giving ergometrine IV or IM, keeping all pieces and linens to assess blood loss, and, for retained products of conception, giving ergometrine and antibiotics if bleeding is slight and examining products histologically to exclude choriocarcinoma.",
+  "ea": "يشمل التدبير التمريضي لنزيف ما بعد الولادة الثانوي استدعاء الطبيب وتدليك قاع الرحم إذا كان محسوسًا وإخراج الجلطات وتشجيع إفراغ المثانة وإعطاء الإرغومترين وريديًا أو عضليًا والاحتفاظ بكل القطع والفوط لتقييم فقدان الدم، وفي حالة بقايا منتجات الحمل تُعطى إرغومترين ومضاد حيوي إذا كان النزيف خفيفًا وتُفحص البقايا نسيجيًا لاستبعاد سرطان المشيمة."
+ },
+ {
+  "id": "ob314n36",
+  "t": "c",
+  "tp": "psp",
+  "q": "Complete: Fowler's position is ______ (Exam 2025)",
+  "qa": "أكمل: وضع فاولر هو ______ (امتحان 2025)",
+  "rp": 2,
+  "a": "Better for drainage in puerperal sepsis",
+  "aa": "أفضل للتصريف في تسمم النفاس",
+  "kw": [
+   [
+    "fowler",
+    "position"
+   ],
+   [
+    "better",
+    "drainage"
+   ],
+   [
+    "puerperal",
+    "sepsis"
+   ]
+  ],
+  "h": "Fowler's position in puerperal sepsis",
+  "e": "Fowler's position is better for drainage in puerperal sepsis.",
+  "ea": "وضع فاولر أفضل للتصريف في تسمم النفاس."
+ },
+ {
+  "id": "ob314n37",
+  "t": "c",
+  "tp": "psp",
+  "q": "Complete: Puerperal sepsis is ______",
+  "qa": "أكمل: تسمم النفاس هو ______",
+  "rp": 1,
+  "a": "Infection of the vaginal tract from labor to 40 days after or abortion",
+  "aa": "عدوى في الجهاز التناسلي من المخاض حتى 40 يومًا بعد الولادة أو الإجهاض",
+  "kw": [
+   [
+    "infection",
+    "vaginal",
+    "tract"
+   ],
+   [
+    "labor",
+    "40",
+    "days"
+   ],
+   [
+    "delivery",
+    "abortion"
+   ]
+  ],
+  "h": "Definition of puerperal sepsis",
+  "e": "Puerperal sepsis is an infection of the vaginal tract from labor to 40 days after delivery or abortion.",
+  "ea": "تسمم النفاس هو عدوى في الجهاز التناسلي من المخاض حتى 40 يومًا بعد الولادة أو الإجهاض."
+ }
+]

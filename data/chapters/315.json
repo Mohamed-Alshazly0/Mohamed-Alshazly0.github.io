@@ -1,1 +1,2011 @@
-[{"id":"n315d0","t":"d","tp":"fpd","q":"Define: Family planning (WHO).","qa":"عرّف: تنظيم الأسرة (منظمة الصحة العالمية).","a":"The practice that helps individuals or couples to attain certain objectives: avoid unwanted births, bring about wanted births, regulate the interval between pregnancies, control the time of births in relation to parents' age, and determine the number of children in the family.","aa":"ممارسة تساعد الأفراد أو الأزواج على تحقيق أهداف: تجنب الولادات غير المرغوبة، وتحقيق الولادات المرغوبة، وتنظيم الفترة بين الحمل، والتحكم في توقيت الولادة بالنسبة لعمر الوالدين، وتحديد عدد الأطفال.","kw":[["avoid","unwanted"],["wanted births","wanted"],["interval"],["number of children","number"]],"h":"Avoid unwanted, plan wanted, space, number"},{"id":"n315d1","t":"d","tp":"fps","q":"Define: Tubal ligation.","qa":"عرّف: ربط قناتي فالوب.","a":"A permanent method of contraception in which the fallopian tubes are closed so that the ovum cannot meet the sperm, using bands, clips, electro-cautery, or cutting and tying.","aa":"وسيلة دائمة لمنع الحمل تغلق فيها قناتا فالوب فلا تلتقي البويضة بالحيوان المنوي باستخدام حلقات أو مشابك أو الكي أو القطع والربط.","kw":[["permanent"],["fallopian tubes","tubes"],["closed","ovum"]],"h":"Closing the tubes"},{"id":"n315d2","t":"d","tp":"fps","q":"Define: Vasectomy.","qa":"عرّف: قطع القناة الدافقة (الفازكتومي).","a":"A permanent surgical method in which the vas deferens, which carries sperm from the scrotum to the urethra, is cut so that sperm cannot mix into the semen.","aa":"طريقة جراحية دائمة تقطع فيها القناة الناقلة للحيوانات المنوية من الصفن للإحليل فلا تختلط بالسائل المنوي.","kw":[["permanent"],["vas deferens"],["cut"],["sperm"]],"h":"Cutting the vas deferens"},{"id":"n315d3","t":"d","tp":"fph","q":"Define: Combined oral contraceptive pills.","qa":"عرّف: حبوب منع الحمل المركبة.","a":"Pills that combine synthetic forms of progesterone and estrogen; they stop ovulation, thicken cervical mucus so it is impenetrable to sperm and induce endometrial changes. Taken daily in 21-day or 28-day cycles.","aa":"حبوب تجمع صورًا صناعية من البروجستيرون والإستروجين؛ توقف التبويض وتجعل مخاط العنق سميكًا وتغير بطانة الرحم. تؤخذ يوميًا في دورات 21 أو 28 يومًا.","kw":[["progesterone","progestin"],["estrogen"],["ovulation"],["cervical mucus"],["21","28"]],"h":"Estrogen + progestin"},{"id":"n315m0","t":"m","tp":"fpd","q":"Which is NOT an objective of family planning according to WHO?","qa":"أي مما يلي ليس هدفًا لتنظيم الأسرة حسب منظمة الصحة العالمية؟","o":["Avoid unwanted births","Regulate the interval between pregnancies","Increase the number of unwanted births","Determine the number of children"],"oa":["تجنب الولادات غير المرغوبة","تنظيم الفترة بين الحمل","زيادة الولادات غير المرغوبة","تحديد عدد الأطفال"],"c":2,"e":"Family planning aims to avoid unwanted births.","ea":"الهدف تجنب غير المرغوبة."},{"id":"n315m1","t":"m","tp":"fph","q":"Combined oral contraceptives work by:","qa":"تعمل حبوب منع الحمل المركبة عن طريق:","o":["Stopping ovulation","Killing sperm in the testes","Blocking the tubes","Increasing estrogen in milk"],"oa":["إيقاف التبويض","قتل الحيوانات المنوية بالخصية","سد القناتين","زيادة الإستروجين في اللبن"],"c":0,"e":"Also thickens cervical mucus.","ea":"وتكثف مخاط العنق."},{"id":"n315m2","t":"m","tp":"fph","q":"Which contraceptive does NOT affect lactation?","qa":"أي وسيلة لا تؤثر على الرضاعة؟","o":["Combined pill","Progestin-only pill","Both","Neither"],"oa":["الحبوب المركبة","حبوب البروجستين فقط","كلاهما","لا شيء"],"c":1,"e":"Combined pills may decrease breast milk.","ea":"المركبة قد تقلل اللبن."},{"id":"n315m3","t":"m","tp":"fph","q":"DMPA injection is given every:","qa":"حقنة DMPA تعطى كل:","o":["1 month","3 months","6 months","1 year"],"oa":["شهر","3 شهور","6 شهور","سنة"],"c":1,"e":"150 mg every 3 months.","ea":"150 مجم كل 3 شهور."},{"id":"n315m4","t":"m","tp":"fph","q":"Fertility after the last DMPA dose is delayed by:","qa":"تتأخر الخصوبة بعد آخر جرعة DMPA بحوالي:","o":["1 week","4-8 months","3 years","Forever"],"oa":["أسبوع","4-8 شهور","3 سنوات","للأبد"],"c":1,"e":"But fertility is not impaired.","ea":"لكن الخصوبة لا تتأثر."},{"id":"n315m5","t":"m","tp":"fph","q":"Norplant must be removed after:","qa":"يجب إزالة النوربلانت بعد:","o":["1 year","3 years","5 years","10 years"],"oa":["سنة","3 سنوات","5 سنوات","10 سنوات"],"c":2,"e":"Implanon stays 3 years.","ea":"الإمبلانون 3 سنوات."},{"id":"n315m6","t":"m","tp":"fph","q":"A user of the minipill should seek medical care if how many days pass since the last menstruation?","qa":"تراجع مستخدمة الميني بيل الطبيب إذا مر كم يومًا على آخر دورة؟","o":["10","20","45","90"],"oa":["10","20","45","90"],"c":2,"e":"To check for pregnancy including ectopic.","ea":"للتأكد من الحمل."},{"id":"n315m7","t":"m","tp":"fpi","q":"The IUD is contraindicated in:","qa":"يمنع استخدام اللولب في:","o":["Pelvic inflammatory disease","Multipara","Lactation","Healthy woman"],"oa":["الالتهاب الحوضي","متعددة الولادات","الرضاعة","امرأة سليمة"],"c":0,"e":"Also STDs, abnormal bleeding, anemia, possible pregnancy.","ea":"وأيضًا النزف والأنيميا."},{"id":"n315m8","t":"m","tp":"fpb","q":"The only methods listed that protect against STDs including AIDS are:","qa":"الوسائل التي تحمي من الأمراض التناسلية والإيدز هي:","o":["Condom (and spermicides)","Pills","Injectables","IUD"],"oa":["الواقي الذكري (والمبيدات)","الحبوب","الحقن","اللولب"],"c":0,"e":"Condom protects against STDs including AIDS.","ea":"الواقي يحمي من الإيدز."},{"id":"n315m9","t":"m","tp":"fps","q":"After a vasectomy another method should be used for at least:","qa":"بعد الفازكتومي يستخدم وسيلة أخرى لمدة لا تقل عن:","o":["First 20 ejaculations or 3 months","1 day","1 week","1 year"],"oa":["أول 20 قذفة أو 3 شهور","يوم","أسبوع","سنة"],"c":0,"e":"Until sperm are cleared.","ea":"حتى تختفي الحيوانات المنوية."},{"id":"n315t0","t":"t","tp":"fph","q":"Women over 35 and smokers should not use combined oral contraceptives.","qa":"النساء فوق 35 والمدخنات لا يستخدمن الحبوب المركبة.","v":true,"e":"They have a higher cardiovascular risk.","ea":"خطر القلب أعلى."},{"id":"n315t1","t":"t","tp":"fph","q":"Fertility is permanently impaired after stopping DMPA.","qa":"تتأثر الخصوبة للأبد بعد إيقاف DMPA.","v":false,"e":"Fertility returns, although delayed 4-8 months.","ea":"تعود بعد تأخر 4-8 شهور."},{"id":"n315t2","t":"t","tp":"fpb","q":"A condom can be reused for several acts of intercourse.","qa":"يمكن إعادة استخدام الواقي الذكري لعدة مرات.","v":false,"e":"A new condom must be used for each act.","ea":"واقٍ جديد لكل جماع."},{"id":"n315t3","t":"t","tp":"fpi","q":"The IUD insertion and removal need trained health personnel.","qa":"إدخال وإزالة اللولب يحتاجان لأفراد مدربين.","v":true,"e":"A disadvantage of the IUD.","ea":"من عيوب اللولب."},{"id":"n315t4","t":"t","tp":"fps","q":"Tubal ligation is a reversible temporary method.","qa":"ربط القناتين وسيلة مؤقتة قابلة للعودة.","v":false,"e":"It is permanent.","ea":"دائمة."},{"id":"n315t5","t":"t","tp":"fps","q":"Vasectomy affects a man's ability to have sex.","qa":"الفازكتومي يؤثر على قدرة الرجل على الجماع.","v":false,"e":"No interference with sex.","ea":"لا يؤثر."},{"id":"n315s0","t":"s","tp":"fpd","q":"Mention the benefits of family planning for the woman, the child, the family and the community.","qa":"اذكر فوائد تنظيم الأسرة للمرأة وللطفل وللأسرة وللمجتمع.","a":"Woman: lower maternal mortality and morbidity, avoid the hazards of high parity (anemia, obstetric risks, medical disorders, prolapse and tears), better quality of life, women's rights and education. Child: lower child mortality, better intellectual development, prevent genetic and communicable diseases, better nutrition and opportunities. Family: better finances, education, work and nutrition. Community: less drain on resources, socioeconomic development, fighting HIV/AIDS, protecting the environment by stabilizing population growth.","aa":"المرأة: تقليل وفيات ومرض الأمهات وتجنب مخاطر كثرة الولادات وتحسين الحياة وحقوق التعليم. الطفل: تقليل الوفيات وتحسن الذكاء ومنع الأمراض الوراثية والمعدية وتحسن التغذية. الأسرة: تحسن المادي والتعليم والعمل والتغذية. المجتمع: ضغط أقل على الموارد وتنمية اجتماعية واقتصادية ومكافحة الإيدز وحماية البيئة باستقرار السكان.","kw":[["maternal"],["high parity","anemia"],["child mortality","mortality"],["genetic","communicable"],["financial","finance"],["resources"],["environment","population"]],"h":"Woman, child, family, community"},{"id":"n315s1","t":"s","tp":"fph","q":"Mention the advantages and disadvantages of combined oral contraceptives.","qa":"اذكر مميزات وعيوب حبوب منع الحمل المركبة.","a":"Advantages: highly effective, easy to use, reduce menstrual cramps and blood loss, reduce iron deficiency anemia, reduce pelvic infection and ectopic pregnancy, reduce ovarian and uterine cancer, protect against ovarian and benign breast cysts. Disadvantages: failure if not taken regularly; minor side effects (breast tenderness, nausea, headache, weight change, spotting); greater risk of cardiovascular disease, blood clots, stroke, hypertension, gall bladder disease; may decrease breast milk.","aa":"المميزات: فعالة جدًا وسهلة، تقلل ألم وفقد الطمث والأنيميا والعدوى الحوضية والحمل خارج الرحم وسرطان المبيض والرحم وتحمي من الأكياس. العيوب: تفشل إن لم تؤخذ بانتظام؛ آثار جانبية بسيطة؛ زيادة خطر أمراض القلب والجلطات والسكتة وارتفاع الضغط وأمراض المرارة؛ قد تقلل اللبن.","kw":[["effective"],["cramp","menstrual"],["anemia"],["ectopic"],["cancer"],["regularly"],["nausea","headache","spotting"],["clot","cardiovascular","stroke"],["breast milk"]],"h":"Effective and protective; clots and BP risk"},{"id":"n315s2","t":"s","tp":"fph","q":"Who should not use combined oral contraceptives and what are the warning signs?","qa":"من لا يجب أن تستخدم حبوب منع الحمل المركبة وما علامات الخطر؟","a":"Should not use: women over 35, smokers, women with heart attacks, stroke, angina, blood clots, cancer of breast or uterus, liver tumor or impaired liver function. Warning signs: swelling or pain in the legs, yellowing of skin or eyes, pain in the abdomen, chest or arms, shortness of breath, severe headache or depression, blurred or double vision.","aa":"لا تستخدمها: فوق 35 سنة، المدخنات، من لديها أزمة قلبية أو سكتة أو ذبحة أو جلطات أو سرطان ثدي أو رحم أو ورم أو خلل في الكبد. العلامات: تورم أو ألم بالساقين، اصفرار الجلد أو العين، ألم بالبطن أو الصدر أو الذراع، ضيق تنفس، صداع شديد أو اكتئاب، تشوش الرؤية.","kw":[["35"],["smoker"],["heart","stroke","clot"],["cancer"],["liver"],["leg","swelling"],["yellow"],["headache"],["blurred","double vision"]],"h":">35, smokers, clots; legs, jaundice, chest pain, vision"},{"id":"n315s3","t":"s","tp":"fph","q":"Describe the progestin-only pill (minipill).","qa":"اوصف حبوب البروجستين فقط (الميني بيل).","a":"Contains progestin without estrogen; makes cervical mucus thick and the endometrium thin and atrophic. Advantages: does not affect lactation, less cardiovascular risk, decreases painful menses and blood loss. Disadvantages: higher pregnancy rate, menstrual irregularity and spotting, higher rate of ectopic pregnancy. Not for women with genital bleeding or ectopic pregnancy. If 45 days pass since the last menstruation seek medical care.","aa":"تحتوي على بروجستين بدون إستروجين؛ تجعل مخاط العنق سميكًا وبطانة الرحم رقيقة. المميزات: لا تؤثر على الرضاعة وأقل خطرًا على القلب وتقلل ألم وفقد الطمث. العيوب: نسبة حمل أعلى واضطراب الدورة والتبقيع وارتفاع الحمل خارج الرحم. لا تناسب من لديها نزيف أو حمل خارج الرحم. إذا مرت 45 يومًا على آخر دورة تراجع الطبيب.","kw":[["progestin","estrogen"],["lactation"],["cardiovascular"],["pregnancy rate","higher"],["ectopic"],["45"]],"h":"No estrogen, ok for lactation, 45 days"},{"id":"n315s4","t":"s","tp":"fph","q":"Describe injectable contraceptives (DMPA).","qa":"اوصف الحقن المانعة للحمل (DMPA).","a":"Synthetic progestin injected into muscle and slowly released; suppresses ovulation, thin atrophic endometrium, thick cervical mucus. DMPA 150 mg every 3 months. Advantages: very effective, convenient, no effect on lactation, fertility returns although delayed 4-8 months. Disadvantages: intermenstrual bleeding, amenorrhea, delay of fertility. Not used if pregnancy suspected, undiagnosed genital bleeding, or history of malignancy or cardiovascular disease.","aa":"بروجستين صناعي يحقن بالعضل ويتحرر ببطء؛ يمنع التبويض ويرقق البطانة ويكثف المخاط. DMPA 150 مجم كل 3 شهور. المميزات: فعال جدًا ومريح ولا يؤثر على الرضاعة وتعود الخصوبة بعد تأخر 4-8 شهور. العيوب: نزف بين الدورات وانقطاع الطمث وتأخر الخصوبة. لا يستخدم عند الشك في الحمل أو نزف غير مشخص أو تاريخ ورم أو أمراض قلب.","kw":[["progestin"],["150"],["3 month","three month"],["lactation"],["4-8","4 -8"],["amenorrhea","bleeding"],["malignancy","pregnancy"]],"h":"150 mg every 3 months, delay 4-8 months"},{"id":"n315s5","t":"s","tp":"fph","q":"Describe Norplant and Implanon.","qa":"اوصف النوربلانت والإمبلانون.","a":"Norplant: six tiny silicone rubber capsules containing the progestin levonorgestrel, surgically inserted under the skin of the arm, steady diffusion into the blood; removed surgically after 5 years or when the woman wishes. It blocks ovulation, thickens cervical mucus and thins the endometrium. Implanon: a single rod that can stay for 3 years.","aa":"النوربلانت: ست كبسولات سيليكون صغيرة تحتوي ليفونورجستريل تزرع تحت جلد الذراع جراحيًا وتنتشر ببطء؛ تزال جراحيًا بعد 5 سنوات أو عند الرغبة. تمنع التبويض وتكثف المخاط وترقق البطانة. الإمبلانون: عود واحد يبقى 3 سنوات.","kw":[["six","capsule"],["levonorgestrel","progestin"],["under the skin","arm"],["5 years","five"],["implanon","3 years"]],"h":"6 capsules 5 years; Implanon 1 rod 3 years"},{"id":"n315s6","t":"s","tp":"fpi","q":"Describe the IUD: advantages, disadvantages and contraindications.","qa":"اوصف اللولب: المميزات والعيوب وموانع الاستعمال.","a":"A small plastic or metal device placed in the uterus through the cervical canal; it makes the uterus inhospitable to egg and sperm. Advantages: highly effective, long term, easy, reversible, inexpensive. Disadvantages: needs trained personnel, painful insertion, irregular or heavy bleeding and anemia, severe cramping. Not for women with pelvic inflammatory disease or STDs, heavy menstruation or abnormal bleeding, anemia, possible pregnancy, history of tubal pregnancy, cervical or uterine cancer.","aa":"جهاز صغير بلاستيكي أو معدني يوضع في الرحم عبر عنق الرحم ويجعل الرحم غير ملائم للبويضة والحيوان المنوي. المميزات: فعال وطويل المدى وسهل وقابل للإزالة ورخيص. العيوب: يحتاج متخصصًا وإدخاله مؤلم ونزف غزير وأنيميا وتقلصات. لا يناسب من لديها التهاب حوضي أو أمراض تناسلية أو نزف أو أنيميا أو احتمال حمل أو حمل سابق خارج الرحم أو سرطان.","kw":[["plastic","metal","uterus"],["effective","long term"],["trained","painful"],["bleeding","anemia"],["pelvic inflammatory","std","sexually transmitted"],["tubal pregnancy","ectopic"],["cancer"]],"h":"Effective but not with PID, bleeding, anemia"},{"id":"n315s7","t":"s","tp":"fpi","q":"Mention the warning signs of IUD users.","qa":"اذكر علامات الخطر لمستخدمات اللولب.","a":"Seek medical care if menstruation is late (check for pregnancy), abdominal pain, chills, fever, vaginal discharge, heavy bleeding or spotting.","aa":"تراجع الطبيب إذا تأخرت الدورة (للتأكد من الحمل)، ألم بالبطن، قشعريرة، حمى، إفرازات مهبلية، نزف غزير أو تبقيع.","kw":[["late","pregnancy"],["abdominal pain"],["chills","fever"],["discharge"],["bleeding","spotting"]],"h":"Late period, pain, fever, discharge, bleeding"},{"id":"n315s8","t":"s","tp":"fpb","q":"Describe the condom.","qa":"اوصف الواقي الذكري.","a":"A sheath of thin latex put on the erect penis before intercourse to collect the semen; a new condom must be used for each act. Advantages: easy, effective, inexpensive, easily obtained, protects against STDs including AIDS. Disadvantages: may tear if stored in heat, humidity or sunlight; interrupts lovemaking and may decrease pleasure. Not for those sensitive to latex.","aa":"غلاف رقيق من اللاتكس يوضع على القضيب المنتصب قبل الجماع لجمع السائل المنوي ويستخدم واقٍ جديد لكل جماع. المميزات: سهل وفعال ورخيص ومتاح ويحمي من الأمراض التناسلية والإيدز. العيوب: قد يتمزق إذا خزن في حرارة أو رطوبة أو شمس ويقطع الجماع وقد يقلل المتعة. لا يناسب من لديه حساسية للاتكس.","kw":[["latex","rubber","sheath"],["each","new"],["sexually transmitted","aids","std"],["tear","heat","humidity"],["latex"]],"h":"Latex sheath, STD protection"},{"id":"n315s9","t":"s","tp":"fpb","q":"Describe spermicidal products.","qa":"اوصف المبيدات المنوية.","a":"Foams, creams, jellies, tablets and suppositories inserted into the vagina before intercourse; they inactivate sperm and mechanically prevent sperm from entering the uterus. Advantages: can be used by anyone; protect against STDs. Disadvantages: unreliable, used 5-10 minutes before each act, may cause slight genital irritation.","aa":"رغاوى وكريمات وجيل وأقراص وتحاميل توضع في المهبل قبل الجماع وتبطل الحيوانات المنوية وتمنعها ميكانيكيًا. المميزات: يمكن لأي أحد استخدامها وتحمي من الأمراض التناسلية. العيوب: غير موثوقة وتستخدم قبل الجماع بـ5-10 دقائق وقد تسبب تهيجًا.","kw":[["foam","cream","jelly","tablet","suppositor"],["inactivate","sperm"],["unreliable"],["5-10","5 to 10"],["irritation"]],"h":"Inactivate sperm, 5-10 min before"},{"id":"n315s10","t":"s","tp":"fps","q":"Describe tubal ligation: advantages, disadvantages and warning signs.","qa":"اوصف ربط القناتين: المميزات والعيوب وعلامات الخطر.","a":"Advantages: highly effective, single procedure, no subsequent risks. Disadvantages: needs skilled practitioners; rare complications such as bleeding, infection, injury to other organs, anesthesia complications. Warning signs: bleeding, shock, infection, bowel injury, fever, weakness, rapid pulse, persistent abdominal pain, vomiting, pus and tenderness at the surgical site.","aa":"المميزات: فعال جدًا وإجراء واحد ولا مخاطر لاحقة. العيوب: يحتاج أطباء مهرة ومضاعفات نادرة مثل النزف والعدوى وإصابة أعضاء أخرى ومضاعفات التخدير. العلامات: نزف وصدمة وعدوى وإصابة الأمعاء وحمى وضعف وسرعة نبض وألم مستمر وقيء وصديد في مكان الجراحة.","kw":[["effective","single"],["skilled","rare"],["bleeding"],["infection"],["fever","pus"],["pain"]],"h":"Permanent, rare complications"},{"id":"n315s11","t":"s","tp":"fps","q":"Describe vasectomy: advantages, disadvantages and contraindications.","qa":"اوصف الفازكتومي: المميزات والعيوب والموانع.","a":"Advantages: very effective, permanent, single quick procedure, no interference with sex, increased sexual enjoyment, no supplies, no long-term health risks; use condoms or another method for the first 20 ejaculations or 3 months. Disadvantages: discomfort 2-3 days, scrotal pain, swelling and bruising, faintness; uncommon bleeding, infection, clots; needs a trained provider. Contraindications: diabetic patient, anemic patient, skin infection.","aa":"المميزات: فعال جدًا ودائم وإجراء سريع ولا يؤثر على الجماع ويزيد المتعة ولا يحتاج مستلزمات ولا مخاطر طويلة؛ يستخدم الواقي أو وسيلة أخرى لأول 20 قذفة أو 3 شهور. العيوب: انزعاج 2-3 أيام وألم وتورم وكدمات بالصفن ودوخة؛ نادرًا نزف أو عدوى أو جلطات. الموانع: مريض السكري والأنيميا والتهاب الجلد.","kw":[["effective","permanent"],["20","3 months"],["sex","enjoyment"],["pain","swelling","bruising"],["bleeding","infection"],["diabetic"],["anemic"],["skin infection"]],"h":"Permanent, 20 ejaculations or 3 months"}]
+[
+ {
+  "id": "n315d0",
+  "t": "d",
+  "tp": "fpd",
+  "q": "Define: Family planning (WHO).",
+  "qa": "عرّف: تنظيم الأسرة (منظمة الصحة العالمية).",
+  "a": "The practice that helps individuals or couples to attain certain objectives: avoid unwanted births, bring about wanted births, regulate the interval between pregnancies, control the time of births in relation to parents' age, and determine the number of children in the family.",
+  "aa": "ممارسة تساعد الأفراد أو الأزواج على تحقيق أهداف: تجنب الولادات غير المرغوبة، وتحقيق الولادات المرغوبة، وتنظيم الفترة بين الحمل، والتحكم في توقيت الولادة بالنسبة لعمر الوالدين، وتحديد عدد الأطفال.",
+  "kw": [
+   [
+    "avoid",
+    "unwanted"
+   ],
+   [
+    "wanted births",
+    "wanted"
+   ],
+   [
+    "interval"
+   ],
+   [
+    "number of children",
+    "number"
+   ]
+  ],
+  "h": "Avoid unwanted, plan wanted, space, number"
+ },
+ {
+  "id": "n315d1",
+  "t": "d",
+  "tp": "fps",
+  "q": "Define: Tubal ligation.",
+  "qa": "عرّف: ربط قناتي فالوب.",
+  "a": "A permanent method of contraception in which the fallopian tubes are closed so that the ovum cannot meet the sperm, using bands, clips, electro-cautery, or cutting and tying.",
+  "aa": "وسيلة دائمة لمنع الحمل تغلق فيها قناتا فالوب فلا تلتقي البويضة بالحيوان المنوي باستخدام حلقات أو مشابك أو الكي أو القطع والربط.",
+  "kw": [
+   [
+    "permanent"
+   ],
+   [
+    "fallopian tubes",
+    "tubes"
+   ],
+   [
+    "closed",
+    "ovum"
+   ]
+  ],
+  "h": "Closing the tubes"
+ },
+ {
+  "id": "n315d2",
+  "t": "d",
+  "tp": "fps",
+  "q": "Define: Vasectomy.",
+  "qa": "عرّف: قطع القناة الدافقة (الفازكتومي).",
+  "a": "A permanent surgical method in which the vas deferens, which carries sperm from the scrotum to the urethra, is cut so that sperm cannot mix into the semen.",
+  "aa": "طريقة جراحية دائمة تقطع فيها القناة الناقلة للحيوانات المنوية من الصفن للإحليل فلا تختلط بالسائل المنوي.",
+  "kw": [
+   [
+    "permanent"
+   ],
+   [
+    "vas deferens"
+   ],
+   [
+    "cut"
+   ],
+   [
+    "sperm"
+   ]
+  ],
+  "h": "Cutting the vas deferens"
+ },
+ {
+  "id": "n315d3",
+  "t": "d",
+  "tp": "fph",
+  "q": "Define: Combined oral contraceptive pills.",
+  "qa": "عرّف: حبوب منع الحمل المركبة.",
+  "a": "Pills that combine synthetic forms of progesterone and estrogen; they stop ovulation, thicken cervical mucus so it is impenetrable to sperm and induce endometrial changes. Taken daily in 21-day or 28-day cycles.",
+  "aa": "حبوب تجمع صورًا صناعية من البروجستيرون والإستروجين؛ توقف التبويض وتجعل مخاط العنق سميكًا وتغير بطانة الرحم. تؤخذ يوميًا في دورات 21 أو 28 يومًا.",
+  "kw": [
+   [
+    "progesterone",
+    "progestin"
+   ],
+   [
+    "estrogen"
+   ],
+   [
+    "ovulation"
+   ],
+   [
+    "cervical mucus"
+   ],
+   [
+    "21",
+    "28"
+   ]
+  ],
+  "h": "Estrogen + progestin"
+ },
+ {
+  "id": "n315m0",
+  "t": "m",
+  "tp": "fpd",
+  "q": "Which is NOT an objective of family planning according to WHO?",
+  "qa": "أي مما يلي ليس هدفًا لتنظيم الأسرة حسب منظمة الصحة العالمية؟",
+  "o": [
+   "Avoid unwanted births",
+   "Regulate the interval between pregnancies",
+   "Increase the number of unwanted births",
+   "Determine the number of children"
+  ],
+  "oa": [
+   "تجنب الولادات غير المرغوبة",
+   "تنظيم الفترة بين الحمل",
+   "زيادة الولادات غير المرغوبة",
+   "تحديد عدد الأطفال"
+  ],
+  "c": 2,
+  "e": "Family planning aims to avoid unwanted births.",
+  "ea": "الهدف تجنب غير المرغوبة."
+ },
+ {
+  "id": "n315m1",
+  "t": "m",
+  "tp": "fph",
+  "q": "Combined oral contraceptives work by:",
+  "qa": "تعمل حبوب منع الحمل المركبة عن طريق:",
+  "o": [
+   "Stopping ovulation",
+   "Killing sperm in the testes",
+   "Blocking the tubes",
+   "Increasing estrogen in milk"
+  ],
+  "oa": [
+   "إيقاف التبويض",
+   "قتل الحيوانات المنوية بالخصية",
+   "سد القناتين",
+   "زيادة الإستروجين في اللبن"
+  ],
+  "c": 0,
+  "e": "Also thickens cervical mucus.",
+  "ea": "وتكثف مخاط العنق."
+ },
+ {
+  "id": "n315m2",
+  "t": "m",
+  "tp": "fph",
+  "q": "Which contraceptive does NOT affect lactation?",
+  "qa": "أي وسيلة لا تؤثر على الرضاعة؟",
+  "o": [
+   "Combined pill",
+   "Progestin-only pill",
+   "Both",
+   "Neither"
+  ],
+  "oa": [
+   "الحبوب المركبة",
+   "حبوب البروجستين فقط",
+   "كلاهما",
+   "لا شيء"
+  ],
+  "c": 1,
+  "e": "Combined pills may decrease breast milk.",
+  "ea": "المركبة قد تقلل اللبن."
+ },
+ {
+  "id": "n315m3",
+  "t": "m",
+  "tp": "fph",
+  "q": "DMPA injection is given every:",
+  "qa": "حقنة DMPA تعطى كل:",
+  "o": [
+   "1 month",
+   "3 months",
+   "6 months",
+   "1 year"
+  ],
+  "oa": [
+   "شهر",
+   "3 شهور",
+   "6 شهور",
+   "سنة"
+  ],
+  "c": 1,
+  "e": "150 mg every 3 months.",
+  "ea": "150 مجم كل 3 شهور."
+ },
+ {
+  "id": "n315m4",
+  "t": "m",
+  "tp": "fph",
+  "q": "Fertility after the last DMPA dose is delayed by:",
+  "qa": "تتأخر الخصوبة بعد آخر جرعة DMPA بحوالي:",
+  "o": [
+   "1 week",
+   "4-8 months",
+   "3 years",
+   "Forever"
+  ],
+  "oa": [
+   "أسبوع",
+   "4-8 شهور",
+   "3 سنوات",
+   "للأبد"
+  ],
+  "c": 1,
+  "e": "But fertility is not impaired.",
+  "ea": "لكن الخصوبة لا تتأثر."
+ },
+ {
+  "id": "n315m5",
+  "t": "m",
+  "tp": "fph",
+  "q": "Norplant must be removed after:",
+  "qa": "يجب إزالة النوربلانت بعد:",
+  "o": [
+   "1 year",
+   "3 years",
+   "5 years",
+   "10 years"
+  ],
+  "oa": [
+   "سنة",
+   "3 سنوات",
+   "5 سنوات",
+   "10 سنوات"
+  ],
+  "c": 2,
+  "e": "Implanon stays 3 years.",
+  "ea": "الإمبلانون 3 سنوات."
+ },
+ {
+  "id": "n315m6",
+  "t": "m",
+  "tp": "fph",
+  "q": "A user of the minipill should seek medical care if how many days pass since the last menstruation?",
+  "qa": "تراجع مستخدمة الميني بيل الطبيب إذا مر كم يومًا على آخر دورة؟",
+  "o": [
+   "10",
+   "20",
+   "45",
+   "90"
+  ],
+  "oa": [
+   "10",
+   "20",
+   "45",
+   "90"
+  ],
+  "c": 2,
+  "e": "To check for pregnancy including ectopic.",
+  "ea": "للتأكد من الحمل."
+ },
+ {
+  "id": "n315m7",
+  "t": "m",
+  "tp": "fpi",
+  "q": "The IUD is contraindicated in:",
+  "qa": "يمنع استخدام اللولب في:",
+  "o": [
+   "Pelvic inflammatory disease",
+   "Multipara",
+   "Lactation",
+   "Healthy woman"
+  ],
+  "oa": [
+   "الالتهاب الحوضي",
+   "متعددة الولادات",
+   "الرضاعة",
+   "امرأة سليمة"
+  ],
+  "c": 0,
+  "e": "Also STDs, abnormal bleeding, anemia, possible pregnancy.",
+  "ea": "وأيضًا النزف والأنيميا."
+ },
+ {
+  "id": "n315m8",
+  "t": "m",
+  "tp": "fpb",
+  "q": "The only methods listed that protect against STDs including AIDS are:",
+  "qa": "الوسائل التي تحمي من الأمراض التناسلية والإيدز هي:",
+  "o": [
+   "Condom (and spermicides)",
+   "Pills",
+   "Injectables",
+   "IUD"
+  ],
+  "oa": [
+   "الواقي الذكري (والمبيدات)",
+   "الحبوب",
+   "الحقن",
+   "اللولب"
+  ],
+  "c": 0,
+  "e": "Condom protects against STDs including AIDS.",
+  "ea": "الواقي يحمي من الإيدز."
+ },
+ {
+  "id": "n315m9",
+  "t": "m",
+  "tp": "fps",
+  "q": "After a vasectomy another method should be used for at least:",
+  "qa": "بعد الفازكتومي يستخدم وسيلة أخرى لمدة لا تقل عن:",
+  "o": [
+   "First 20 ejaculations or 3 months",
+   "1 day",
+   "1 week",
+   "1 year"
+  ],
+  "oa": [
+   "أول 20 قذفة أو 3 شهور",
+   "يوم",
+   "أسبوع",
+   "سنة"
+  ],
+  "c": 0,
+  "e": "Until sperm are cleared.",
+  "ea": "حتى تختفي الحيوانات المنوية."
+ },
+ {
+  "id": "n315t0",
+  "t": "t",
+  "tp": "fph",
+  "q": "Women over 35 and smokers should not use combined oral contraceptives.",
+  "qa": "النساء فوق 35 والمدخنات لا يستخدمن الحبوب المركبة.",
+  "v": true,
+  "e": "They have a higher cardiovascular risk.",
+  "ea": "خطر القلب أعلى."
+ },
+ {
+  "id": "n315t1",
+  "t": "t",
+  "tp": "fph",
+  "q": "Fertility is permanently impaired after stopping DMPA.",
+  "qa": "تتأثر الخصوبة للأبد بعد إيقاف DMPA.",
+  "v": false,
+  "e": "Fertility returns, although delayed 4-8 months.",
+  "ea": "تعود بعد تأخر 4-8 شهور."
+ },
+ {
+  "id": "n315t2",
+  "t": "t",
+  "tp": "fpb",
+  "q": "A condom can be reused for several acts of intercourse.",
+  "qa": "يمكن إعادة استخدام الواقي الذكري لعدة مرات.",
+  "v": false,
+  "e": "A new condom must be used for each act.",
+  "ea": "واقٍ جديد لكل جماع."
+ },
+ {
+  "id": "n315t3",
+  "t": "t",
+  "tp": "fpi",
+  "q": "The IUD insertion and removal need trained health personnel.",
+  "qa": "إدخال وإزالة اللولب يحتاجان لأفراد مدربين.",
+  "v": true,
+  "e": "A disadvantage of the IUD.",
+  "ea": "من عيوب اللولب."
+ },
+ {
+  "id": "n315t4",
+  "t": "t",
+  "tp": "fps",
+  "q": "Tubal ligation is a reversible temporary method.",
+  "qa": "ربط القناتين وسيلة مؤقتة قابلة للعودة.",
+  "v": false,
+  "e": "It is permanent.",
+  "ea": "دائمة."
+ },
+ {
+  "id": "n315t5",
+  "t": "t",
+  "tp": "fps",
+  "q": "Vasectomy affects a man's ability to have sex.",
+  "qa": "الفازكتومي يؤثر على قدرة الرجل على الجماع.",
+  "v": false,
+  "e": "No interference with sex.",
+  "ea": "لا يؤثر."
+ },
+ {
+  "id": "n315s0",
+  "t": "s",
+  "tp": "fpd",
+  "q": "Mention the benefits of family planning for the woman, the child, the family and the community.",
+  "qa": "اذكر فوائد تنظيم الأسرة للمرأة وللطفل وللأسرة وللمجتمع.",
+  "a": "Woman: lower maternal mortality and morbidity, avoid the hazards of high parity (anemia, obstetric risks, medical disorders, prolapse and tears), better quality of life, women's rights and education. Child: lower child mortality, better intellectual development, prevent genetic and communicable diseases, better nutrition and opportunities. Family: better finances, education, work and nutrition. Community: less drain on resources, socioeconomic development, fighting HIV/AIDS, protecting the environment by stabilizing population growth.",
+  "aa": "المرأة: تقليل وفيات ومرض الأمهات وتجنب مخاطر كثرة الولادات وتحسين الحياة وحقوق التعليم. الطفل: تقليل الوفيات وتحسن الذكاء ومنع الأمراض الوراثية والمعدية وتحسن التغذية. الأسرة: تحسن المادي والتعليم والعمل والتغذية. المجتمع: ضغط أقل على الموارد وتنمية اجتماعية واقتصادية ومكافحة الإيدز وحماية البيئة باستقرار السكان.",
+  "kw": [
+   [
+    "maternal"
+   ],
+   [
+    "high parity",
+    "anemia"
+   ],
+   [
+    "child mortality",
+    "mortality"
+   ],
+   [
+    "genetic",
+    "communicable"
+   ],
+   [
+    "financial",
+    "finance"
+   ],
+   [
+    "resources"
+   ],
+   [
+    "environment",
+    "population"
+   ]
+  ],
+  "h": "Woman, child, family, community"
+ },
+ {
+  "id": "n315s1",
+  "t": "s",
+  "tp": "fph",
+  "q": "Mention the advantages and disadvantages of combined oral contraceptives.",
+  "qa": "اذكر مميزات وعيوب حبوب منع الحمل المركبة.",
+  "a": "Advantages: highly effective, easy to use, reduce menstrual cramps and blood loss, reduce iron deficiency anemia, reduce pelvic infection and ectopic pregnancy, reduce ovarian and uterine cancer, protect against ovarian and benign breast cysts. Disadvantages: failure if not taken regularly; minor side effects (breast tenderness, nausea, headache, weight change, spotting); greater risk of cardiovascular disease, blood clots, stroke, hypertension, gall bladder disease; may decrease breast milk.",
+  "aa": "المميزات: فعالة جدًا وسهلة، تقلل ألم وفقد الطمث والأنيميا والعدوى الحوضية والحمل خارج الرحم وسرطان المبيض والرحم وتحمي من الأكياس. العيوب: تفشل إن لم تؤخذ بانتظام؛ آثار جانبية بسيطة؛ زيادة خطر أمراض القلب والجلطات والسكتة وارتفاع الضغط وأمراض المرارة؛ قد تقلل اللبن.",
+  "kw": [
+   [
+    "effective"
+   ],
+   [
+    "cramp",
+    "menstrual"
+   ],
+   [
+    "anemia"
+   ],
+   [
+    "ectopic"
+   ],
+   [
+    "cancer"
+   ],
+   [
+    "regularly"
+   ],
+   [
+    "nausea",
+    "headache",
+    "spotting"
+   ],
+   [
+    "clot",
+    "cardiovascular",
+    "stroke"
+   ],
+   [
+    "breast milk"
+   ]
+  ],
+  "h": "Effective and protective; clots and BP risk"
+ },
+ {
+  "id": "n315s2",
+  "t": "s",
+  "tp": "fph",
+  "q": "Who should not use combined oral contraceptives and what are the warning signs?",
+  "qa": "من لا يجب أن تستخدم حبوب منع الحمل المركبة وما علامات الخطر؟",
+  "a": "Should not use: women over 35, smokers, women with heart attacks, stroke, angina, blood clots, cancer of breast or uterus, liver tumor or impaired liver function. Warning signs: swelling or pain in the legs, yellowing of skin or eyes, pain in the abdomen, chest or arms, shortness of breath, severe headache or depression, blurred or double vision.",
+  "aa": "لا تستخدمها: فوق 35 سنة، المدخنات، من لديها أزمة قلبية أو سكتة أو ذبحة أو جلطات أو سرطان ثدي أو رحم أو ورم أو خلل في الكبد. العلامات: تورم أو ألم بالساقين، اصفرار الجلد أو العين، ألم بالبطن أو الصدر أو الذراع، ضيق تنفس، صداع شديد أو اكتئاب، تشوش الرؤية.",
+  "kw": [
+   [
+    "35"
+   ],
+   [
+    "smoker"
+   ],
+   [
+    "heart",
+    "stroke",
+    "clot"
+   ],
+   [
+    "cancer"
+   ],
+   [
+    "liver"
+   ],
+   [
+    "leg",
+    "swelling"
+   ],
+   [
+    "yellow"
+   ],
+   [
+    "headache"
+   ],
+   [
+    "blurred",
+    "double vision"
+   ]
+  ],
+  "h": ">35, smokers, clots; legs, jaundice, chest pain, vision"
+ },
+ {
+  "id": "n315s3",
+  "t": "s",
+  "tp": "fph",
+  "q": "Describe the progestin-only pill (minipill).",
+  "qa": "اوصف حبوب البروجستين فقط (الميني بيل).",
+  "a": "Contains progestin without estrogen; makes cervical mucus thick and the endometrium thin and atrophic. Advantages: does not affect lactation, less cardiovascular risk, decreases painful menses and blood loss. Disadvantages: higher pregnancy rate, menstrual irregularity and spotting, higher rate of ectopic pregnancy. Not for women with genital bleeding or ectopic pregnancy. If 45 days pass since the last menstruation seek medical care.",
+  "aa": "تحتوي على بروجستين بدون إستروجين؛ تجعل مخاط العنق سميكًا وبطانة الرحم رقيقة. المميزات: لا تؤثر على الرضاعة وأقل خطرًا على القلب وتقلل ألم وفقد الطمث. العيوب: نسبة حمل أعلى واضطراب الدورة والتبقيع وارتفاع الحمل خارج الرحم. لا تناسب من لديها نزيف أو حمل خارج الرحم. إذا مرت 45 يومًا على آخر دورة تراجع الطبيب.",
+  "kw": [
+   [
+    "progestin",
+    "estrogen"
+   ],
+   [
+    "lactation"
+   ],
+   [
+    "cardiovascular"
+   ],
+   [
+    "pregnancy rate",
+    "higher"
+   ],
+   [
+    "ectopic"
+   ],
+   [
+    "45"
+   ]
+  ],
+  "h": "No estrogen, ok for lactation, 45 days"
+ },
+ {
+  "id": "n315s4",
+  "t": "s",
+  "tp": "fph",
+  "q": "Describe injectable contraceptives (DMPA).",
+  "qa": "اوصف الحقن المانعة للحمل (DMPA).",
+  "a": "Synthetic progestin injected into muscle and slowly released; suppresses ovulation, thin atrophic endometrium, thick cervical mucus. DMPA 150 mg every 3 months. Advantages: very effective, convenient, no effect on lactation, fertility returns although delayed 4-8 months. Disadvantages: intermenstrual bleeding, amenorrhea, delay of fertility. Not used if pregnancy suspected, undiagnosed genital bleeding, or history of malignancy or cardiovascular disease.",
+  "aa": "بروجستين صناعي يحقن بالعضل ويتحرر ببطء؛ يمنع التبويض ويرقق البطانة ويكثف المخاط. DMPA 150 مجم كل 3 شهور. المميزات: فعال جدًا ومريح ولا يؤثر على الرضاعة وتعود الخصوبة بعد تأخر 4-8 شهور. العيوب: نزف بين الدورات وانقطاع الطمث وتأخر الخصوبة. لا يستخدم عند الشك في الحمل أو نزف غير مشخص أو تاريخ ورم أو أمراض قلب.",
+  "kw": [
+   [
+    "progestin"
+   ],
+   [
+    "150"
+   ],
+   [
+    "3 month",
+    "three month"
+   ],
+   [
+    "lactation"
+   ],
+   [
+    "4-8",
+    "4 -8"
+   ],
+   [
+    "amenorrhea",
+    "bleeding"
+   ],
+   [
+    "malignancy",
+    "pregnancy"
+   ]
+  ],
+  "h": "150 mg every 3 months, delay 4-8 months"
+ },
+ {
+  "id": "n315s5",
+  "t": "s",
+  "tp": "fph",
+  "q": "Describe Norplant and Implanon.",
+  "qa": "اوصف النوربلانت والإمبلانون.",
+  "a": "Norplant: six tiny silicone rubber capsules containing the progestin levonorgestrel, surgically inserted under the skin of the arm, steady diffusion into the blood; removed surgically after 5 years or when the woman wishes. It blocks ovulation, thickens cervical mucus and thins the endometrium. Implanon: a single rod that can stay for 3 years.",
+  "aa": "النوربلانت: ست كبسولات سيليكون صغيرة تحتوي ليفونورجستريل تزرع تحت جلد الذراع جراحيًا وتنتشر ببطء؛ تزال جراحيًا بعد 5 سنوات أو عند الرغبة. تمنع التبويض وتكثف المخاط وترقق البطانة. الإمبلانون: عود واحد يبقى 3 سنوات.",
+  "kw": [
+   [
+    "six",
+    "capsule"
+   ],
+   [
+    "levonorgestrel",
+    "progestin"
+   ],
+   [
+    "under the skin",
+    "arm"
+   ],
+   [
+    "5 years",
+    "five"
+   ],
+   [
+    "implanon",
+    "3 years"
+   ]
+  ],
+  "h": "6 capsules 5 years; Implanon 1 rod 3 years"
+ },
+ {
+  "id": "n315s6",
+  "t": "s",
+  "tp": "fpi",
+  "q": "Describe the IUD: advantages, disadvantages and contraindications.",
+  "qa": "اوصف اللولب: المميزات والعيوب وموانع الاستعمال.",
+  "a": "A small plastic or metal device placed in the uterus through the cervical canal; it makes the uterus inhospitable to egg and sperm. Advantages: highly effective, long term, easy, reversible, inexpensive. Disadvantages: needs trained personnel, painful insertion, irregular or heavy bleeding and anemia, severe cramping. Not for women with pelvic inflammatory disease or STDs, heavy menstruation or abnormal bleeding, anemia, possible pregnancy, history of tubal pregnancy, cervical or uterine cancer.",
+  "aa": "جهاز صغير بلاستيكي أو معدني يوضع في الرحم عبر عنق الرحم ويجعل الرحم غير ملائم للبويضة والحيوان المنوي. المميزات: فعال وطويل المدى وسهل وقابل للإزالة ورخيص. العيوب: يحتاج متخصصًا وإدخاله مؤلم ونزف غزير وأنيميا وتقلصات. لا يناسب من لديها التهاب حوضي أو أمراض تناسلية أو نزف أو أنيميا أو احتمال حمل أو حمل سابق خارج الرحم أو سرطان.",
+  "kw": [
+   [
+    "plastic",
+    "metal",
+    "uterus"
+   ],
+   [
+    "effective",
+    "long term"
+   ],
+   [
+    "trained",
+    "painful"
+   ],
+   [
+    "bleeding",
+    "anemia"
+   ],
+   [
+    "pelvic inflammatory",
+    "std",
+    "sexually transmitted"
+   ],
+   [
+    "tubal pregnancy",
+    "ectopic"
+   ],
+   [
+    "cancer"
+   ]
+  ],
+  "h": "Effective but not with PID, bleeding, anemia"
+ },
+ {
+  "id": "n315s7",
+  "t": "s",
+  "tp": "fpi",
+  "q": "Mention the warning signs of IUD users.",
+  "qa": "اذكر علامات الخطر لمستخدمات اللولب.",
+  "a": "Seek medical care if menstruation is late (check for pregnancy), abdominal pain, chills, fever, vaginal discharge, heavy bleeding or spotting.",
+  "aa": "تراجع الطبيب إذا تأخرت الدورة (للتأكد من الحمل)، ألم بالبطن، قشعريرة، حمى، إفرازات مهبلية، نزف غزير أو تبقيع.",
+  "kw": [
+   [
+    "late",
+    "pregnancy"
+   ],
+   [
+    "abdominal pain"
+   ],
+   [
+    "chills",
+    "fever"
+   ],
+   [
+    "discharge"
+   ],
+   [
+    "bleeding",
+    "spotting"
+   ]
+  ],
+  "h": "Late period, pain, fever, discharge, bleeding"
+ },
+ {
+  "id": "n315s8",
+  "t": "s",
+  "tp": "fpb",
+  "q": "Describe the condom.",
+  "qa": "اوصف الواقي الذكري.",
+  "a": "A sheath of thin latex put on the erect penis before intercourse to collect the semen; a new condom must be used for each act. Advantages: easy, effective, inexpensive, easily obtained, protects against STDs including AIDS. Disadvantages: may tear if stored in heat, humidity or sunlight; interrupts lovemaking and may decrease pleasure. Not for those sensitive to latex.",
+  "aa": "غلاف رقيق من اللاتكس يوضع على القضيب المنتصب قبل الجماع لجمع السائل المنوي ويستخدم واقٍ جديد لكل جماع. المميزات: سهل وفعال ورخيص ومتاح ويحمي من الأمراض التناسلية والإيدز. العيوب: قد يتمزق إذا خزن في حرارة أو رطوبة أو شمس ويقطع الجماع وقد يقلل المتعة. لا يناسب من لديه حساسية للاتكس.",
+  "kw": [
+   [
+    "latex",
+    "rubber",
+    "sheath"
+   ],
+   [
+    "each",
+    "new"
+   ],
+   [
+    "sexually transmitted",
+    "aids",
+    "std"
+   ],
+   [
+    "tear",
+    "heat",
+    "humidity"
+   ],
+   [
+    "latex"
+   ]
+  ],
+  "h": "Latex sheath, STD protection"
+ },
+ {
+  "id": "n315s9",
+  "t": "s",
+  "tp": "fpb",
+  "q": "Describe spermicidal products.",
+  "qa": "اوصف المبيدات المنوية.",
+  "a": "Foams, creams, jellies, tablets and suppositories inserted into the vagina before intercourse; they inactivate sperm and mechanically prevent sperm from entering the uterus. Advantages: can be used by anyone; protect against STDs. Disadvantages: unreliable, used 5-10 minutes before each act, may cause slight genital irritation.",
+  "aa": "رغاوى وكريمات وجيل وأقراص وتحاميل توضع في المهبل قبل الجماع وتبطل الحيوانات المنوية وتمنعها ميكانيكيًا. المميزات: يمكن لأي أحد استخدامها وتحمي من الأمراض التناسلية. العيوب: غير موثوقة وتستخدم قبل الجماع بـ5-10 دقائق وقد تسبب تهيجًا.",
+  "kw": [
+   [
+    "foam",
+    "cream",
+    "jelly",
+    "tablet",
+    "suppositor"
+   ],
+   [
+    "inactivate",
+    "sperm"
+   ],
+   [
+    "unreliable"
+   ],
+   [
+    "5-10",
+    "5 to 10"
+   ],
+   [
+    "irritation"
+   ]
+  ],
+  "h": "Inactivate sperm, 5-10 min before"
+ },
+ {
+  "id": "n315s10",
+  "t": "s",
+  "tp": "fps",
+  "q": "Describe tubal ligation: advantages, disadvantages and warning signs.",
+  "qa": "اوصف ربط القناتين: المميزات والعيوب وعلامات الخطر.",
+  "a": "Advantages: highly effective, single procedure, no subsequent risks. Disadvantages: needs skilled practitioners; rare complications such as bleeding, infection, injury to other organs, anesthesia complications. Warning signs: bleeding, shock, infection, bowel injury, fever, weakness, rapid pulse, persistent abdominal pain, vomiting, pus and tenderness at the surgical site.",
+  "aa": "المميزات: فعال جدًا وإجراء واحد ولا مخاطر لاحقة. العيوب: يحتاج أطباء مهرة ومضاعفات نادرة مثل النزف والعدوى وإصابة أعضاء أخرى ومضاعفات التخدير. العلامات: نزف وصدمة وعدوى وإصابة الأمعاء وحمى وضعف وسرعة نبض وألم مستمر وقيء وصديد في مكان الجراحة.",
+  "kw": [
+   [
+    "effective",
+    "single"
+   ],
+   [
+    "skilled",
+    "rare"
+   ],
+   [
+    "bleeding"
+   ],
+   [
+    "infection"
+   ],
+   [
+    "fever",
+    "pus"
+   ],
+   [
+    "pain"
+   ]
+  ],
+  "h": "Permanent, rare complications"
+ },
+ {
+  "id": "n315s11",
+  "t": "s",
+  "tp": "fps",
+  "q": "Describe vasectomy: advantages, disadvantages and contraindications.",
+  "qa": "اوصف الفازكتومي: المميزات والعيوب والموانع.",
+  "a": "Advantages: very effective, permanent, single quick procedure, no interference with sex, increased sexual enjoyment, no supplies, no long-term health risks; use condoms or another method for the first 20 ejaculations or 3 months. Disadvantages: discomfort 2-3 days, scrotal pain, swelling and bruising, faintness; uncommon bleeding, infection, clots; needs a trained provider. Contraindications: diabetic patient, anemic patient, skin infection.",
+  "aa": "المميزات: فعال جدًا ودائم وإجراء سريع ولا يؤثر على الجماع ويزيد المتعة ولا يحتاج مستلزمات ولا مخاطر طويلة؛ يستخدم الواقي أو وسيلة أخرى لأول 20 قذفة أو 3 شهور. العيوب: انزعاج 2-3 أيام وألم وتورم وكدمات بالصفن ودوخة؛ نادرًا نزف أو عدوى أو جلطات. الموانع: مريض السكري والأنيميا والتهاب الجلد.",
+  "kw": [
+   [
+    "effective",
+    "permanent"
+   ],
+   [
+    "20",
+    "3 months"
+   ],
+   [
+    "sex",
+    "enjoyment"
+   ],
+   [
+    "pain",
+    "swelling",
+    "bruising"
+   ],
+   [
+    "bleeding",
+    "infection"
+   ],
+   [
+    "diabetic"
+   ],
+   [
+    "anemic"
+   ],
+   [
+    "skin infection"
+   ]
+  ],
+  "h": "Permanent, 20 ejaculations or 3 months"
+ },
+ {
+  "id": "ob315n1",
+  "t": "d",
+  "tp": "fpd",
+  "q": "Define: Family planning.",
+  "qa": "عرّف: تنظيم الأسرة.",
+  "rp": 1,
+  "a": "the practice that helps individuals or couples to attain certain objectives, which are: • Avoidance of unwanted births. • Regulation of the interval between pregnancies",
+  "aa": "الممارسة التي تساعد الأفراد أو الأزواج على تحقيق أهداف معينة، وهي: • تجنب الولادات غير المرغوب فيها. • تنظيم الفترة بين حالات الحمل",
+  "kw": [
+   [
+    "family",
+    "planning"
+   ],
+   [
+    "avoid",
+    "unwant",
+    "birth"
+   ],
+   [
+    "regul",
+    "interval",
+    "pregnanc"
+   ]
+  ],
+  "h": "Definition of family planning",
+  "e": "Family planning is the practice that helps individuals or couples attain certain objectives, such as avoiding unwanted births and regulating the interval between pregnancies.",
+  "ea": "تنظيم الأسرة هو الممارسة التي تساعد الأفراد أو الأزواج على تحقيق أهداف معينة، مثل تجنب الولادات غير المرغوب فيها وتنظيم الفترة بين حالات الحمل."
+ },
+ {
+  "id": "ob315n2",
+  "t": "d",
+  "tp": "fps",
+  "q": "Define: Tubal ligation.",
+  "qa": "عرّف: ربط قناتي فالوب.",
+  "rp": 1,
+  "a": "Tubal ligation is a permanent method of contraception in which the fallopian tubes are closed so that the ovum cannot travel through them to meet the sperm",
+  "aa": "ربط قناتي فالوب هو وسيلة دائمة لمنع الحمل يتم فيها إغلاق قناتي فالوب بحيث لا تستطيع البويضة المرور من خلالهما لتلتقي بالحيوان المنوي",
+  "kw": [
+   [
+    "tubal",
+    "ligat"
+   ],
+   [
+    "permanent",
+    "contracept"
+   ],
+   [
+    "fallopian",
+    "tube",
+    "close"
+   ],
+   [
+    "ovum",
+    "sperm"
+   ]
+  ],
+  "h": "Definition of tubal ligation",
+  "e": "Tubal ligation is a permanent contraceptive method in which the fallopian tubes are closed so the ovum cannot travel through them to meet the sperm.",
+  "ea": "ربط قناتي فالوب وسيلة دائمة لمنع الحمل يتم فيها إغلاق قناتي فالوب بحيث لا تستطيع البويضة المرور من خلالهما لتلتقي بالحيوان المنوي."
+ },
+ {
+  "id": "ob315n3",
+  "t": "d",
+  "tp": "fps",
+  "q": "Define: Vasectomy.",
+  "qa": "عرّف: قطع القناة المنوية (استئصال الأسهر).",
+  "rp": 1,
+  "a": "It is a permanent surgical method in which the vas deferens which carries a man‘s sperm from the scrotum to the urethra during ejaculation is cutted.",
+  "aa": "هي وسيلة جراحية دائمة يتم فيها قطع القناة المنوية (الأسهر) التي تنقل الحيوانات المنوية للرجل من كيس الصفن إلى مجرى البول أثناء القذف",
+  "kw": [
+   [
+    "vasectom"
+   ],
+   [
+    "permanent",
+    "surgical"
+   ],
+   [
+    "vas",
+    "deferen",
+    "cut"
+   ],
+   [
+    "sperm",
+    "scrotum",
+    "urethra"
+   ]
+  ],
+  "h": "Definition of vasectomy",
+  "e": "Vasectomy is a permanent surgical method in which the vas deferens, which carries a man's sperm from the scrotum to the urethra during ejaculation, is cut.",
+  "ea": "قطع القناة المنوية وسيلة جراحية دائمة يتم فيها قطع القناة المنوية (الأسهر) التي تنقل الحيوانات المنوية للرجل من كيس الصفن إلى مجرى البول أثناء القذف."
+ },
+ {
+  "id": "ob315n4",
+  "t": "c",
+  "tp": "fpd",
+  "q": "Complete: Who should not use IUD (contraindications) ______, ______, ______, ______, ______. (Exams 2024, 2026)",
+  "qa": "أكمل: مَن اللاتي يجب ألا يستخدمن اللولب (موانع الاستخدام) ______، ______، ______، ______، ______. (امتحانات 2024، 2026)",
+  "rp": 3,
+  "a": "1. Women who have had pelvic inflammatory disease; 2. Women with very heavy menstruation or abnormal (pelvic infection) or sexually transmitted diseases vaginal bleeding, with Anemia; 3. possible pregnancy; 4. Women with history of tubal pregnancy; 5. Women with cervical or uterine cancer",
+  "aa": "1. النساء اللاتي سبق أن أصبن بالتهاب الحوض؛ 2. النساء اللاتي يعانين من طمث غزير جدًا أو نزيف مهبلي غير طبيعي، مع فقر الدم؛ 3. اشتباه الحمل؛ 4. النساء اللاتي لديهن تاريخ حمل خارج الرحم (حمل أنبوبي)؛ 5. النساء المصابات بسرطان عنق الرحم أو الرحم",
+  "kw": [
+   [
+    "pelvic",
+    "inflammatori",
+    "disease"
+   ],
+   [
+    "heavy",
+    "menstruat",
+    "abnormal",
+    "bleed",
+    "anemia"
+   ],
+   [
+    "pregnanc",
+    "suspect"
+   ],
+   [
+    "tubal",
+    "pregnanc",
+    "histori"
+   ],
+   [
+    "cervic",
+    "uterin",
+    "cancer"
+   ]
+  ],
+  "h": "Contraindications of IUD use",
+  "e": "Women should not use an IUD if they have had pelvic inflammatory disease, very heavy menstruation or abnormal vaginal bleeding with anemia, possible pregnancy, a history of tubal pregnancy, or cervical or uterine cancer.",
+  "ea": "يجب ألا تستخدم المرأة اللولب إذا سبق أن أصيبت بالتهاب الحوض، أو كان لديها طمث غزير جدًا أو نزيف مهبلي غير طبيعي مع فقر الدم، أو اشتباه حمل، أو تاريخ حمل أنبوبي، أو سرطان عنق الرحم أو الرحم."
+ },
+ {
+  "id": "ob315n5",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: Advantages of oral contraceptive methods ______, ______, ______, ______. (Exam 2023)",
+  "qa": "أكمل: مزايا وسائل منع الحمل الفموية ______، ______، ______، ______. (امتحان 2023)",
+  "rp": 2,
+  "a": "1. Highly effective when used properly, easily used; 2. Reduce menstrual cramping and menstrual blood loss, reduce iron deficiency anemia; 3. Reduce risk of same pelvic infection and ectopic; 4. Reduce risk of ovarian and uterine cancer, protects pregnancy against ovarian cysts and benign breast cysts",
+  "aa": "1. فعالة جدًا عند استخدامها بشكل صحيح، وسهلة الاستخدام؛ 2. تقلل تقلصات الطمث وفقدان دم الطمث، وتقلل فقر الدم الناتج عن نقص الحديد؛ 3. تقلل خطر الإصابة بعدوى الحوض والحمل خارج الرحم؛ 4. تقلل خطر سرطان المبيض والرحم، وتحمي من أكياس المبيض وأكياس الثدي الحميدة",
+  "kw": [
+   [
+    "highli",
+    "effect",
+    "easi",
+    "use"
+   ],
+   [
+    "reduc",
+    "menstrual",
+    "cramp",
+    "blood",
+    "loss",
+    "anemia"
+   ],
+   [
+    "reduc",
+    "risk",
+    "pelvic",
+    "infect",
+    "ectopic"
+   ],
+   [
+    "reduc",
+    "risk",
+    "ovarian",
+    "uterin",
+    "cancer",
+    "cyst"
+   ]
+  ],
+  "h": "Advantages of oral contraceptives",
+  "e": "Oral contraceptives are highly effective when used properly, reduce menstrual cramps and blood loss with iron deficiency anemia, lower the risk of pelvic infection and ectopic pregnancy, and reduce the risk of ovarian and uterine cancer.",
+  "ea": "حبوب منع الحمل الفموية فعالة جدًا عند استخدامها بشكل صحيح، وتقلل تقلصات الطمث وفقدان الدم وفقر الدم الناتج عن نقص الحديد، وتقلل خطر عدوى الحوض والحمل خارج الرحم، وتقلل خطر سرطان المبيض والرحم."
+ },
+ {
+  "id": "ob315n6",
+  "t": "c",
+  "tp": "fpi",
+  "q": "Complete: Disadvantages of IUD ______, ______, ______, ______.",
+  "qa": "أكمل: عيوب اللولب ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. insertion and removal and follow up require trained health; 2. Insertion sometimes is painful personnel with appropriate equipment and facilities; 3. May cause irregular or heavy bleeding and anemia; 4. Occasionally severe abdominal cramping",
+  "aa": "1. الإدخال والإزالة والمتابعة تتطلب طاقمًا صحيًا مدربًا ومعدات وتسهيلات مناسبة؛ 2. الإدخال أحيانًا يكون مؤلمًا؛ 3. قد يسبب نزيفًا غير منتظم أو غزيرًا وفقر الدم؛ 4. أحيانًا تقلصات شديدة في البطن",
+  "kw": [
+   [
+    "insert",
+    "remov",
+    "follow",
+    "train",
+    "health"
+   ],
+   [
+    "insert",
+    "painful"
+   ],
+   [
+    "irregular",
+    "heavy",
+    "bleed",
+    "anemia"
+   ],
+   [
+    "sever",
+    "abdomin",
+    "cramp"
+   ]
+  ],
+  "h": "Disadvantages of IUD",
+  "e": "IUD disadvantages include the need for trained health personnel with appropriate equipment for insertion, removal and follow-up, sometimes painful insertion, irregular or heavy bleeding with anemia, and occasional severe abdominal cramping.",
+  "ea": "من عيوب اللولب أن الإدخال والإزالة والمتابعة تتطلب طاقمًا صحيًا مدربًا ومعدات مناسبة، وأن الإدخال أحيانًا يكون مؤلمًا، وقد يسبب نزيفًا غير منتظم أو غزيرًا وفقر الدم، وأحيانًا تقلصات شديدة في البطن."
+ },
+ {
+  "id": "ob315n7",
+  "t": "c",
+  "tp": "fps",
+  "q": "Complete: Contraindication of vasectomy are ______, ______, ______.",
+  "qa": "أكمل: موانع إجراء قطع القناة المنوية هي ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Diabetic patient; 2. Anemic patient; 3. Skin infection",
+  "aa": "1. مريض السكري؛ 2. مريض فقر الدم؛ 3. عدوى جلدية",
+  "kw": [
+   [
+    "diabet",
+    "patient"
+   ],
+   [
+    "anem",
+    "patient"
+   ],
+   [
+    "skin",
+    "infect"
+   ]
+  ],
+  "h": "Contraindications of vasectomy",
+  "e": "Vasectomy is contraindicated in a diabetic patient, an anemic patient, and a patient with skin infection.",
+  "ea": "يُمنع إجراء قطع القناة المنوية لدى مريض السكري، ومريض فقر الدم، والمريض المصاب بعدوى جلدية."
+ },
+ {
+  "id": "ob315n8",
+  "t": "c",
+  "tp": "fpb",
+  "q": "Complete: Advantages of condom are ______, ______.",
+  "qa": "أكمل: مزايا الواقي الذكري هي ______، ______.",
+  "rp": 1,
+  "a": "1. Easy to use, effective, inexpensive, easily obtained; 2. protect against sexually transmitted disease including AIDS",
+  "aa": "1. سهل الاستخدام، فعال، رخيص، ويسهل الحصول عليه؛ 2. يحمي من الأمراض المنقولة جنسيًا بما فيها الإيدز",
+  "kw": [
+   [
+    "easi",
+    "use",
+    "effect",
+    "inexpens",
+    "obtain"
+   ],
+   [
+    "protect",
+    "sexual",
+    "transmit",
+    "disease",
+    "aids"
+   ]
+  ],
+  "h": "Advantages of condom",
+  "e": "Condoms are easy to use, effective, inexpensive and easily obtained, and they protect against sexually transmitted diseases including AIDS.",
+  "ea": "الواقي الذكري سهل الاستخدام وفعال ورخيص ويسهل الحصول عليه، ويحمي من الأمراض المنقولة جنسيًا بما فيها الإيدز."
+ },
+ {
+  "id": "ob315n9",
+  "t": "c",
+  "tp": "fpd",
+  "q": "Complete: who should not use the injectable contraceptive ______, ______.",
+  "qa": "أكمل: مَن اللاتي يجب ألا يستخدمن وسيلة منع الحمل بالحقن ______، ______.",
+  "rp": 1,
+  "a": "1. An injectable contraceptive should not be used if; 2. If there is a history of malignancy or cardiovascular pregnancy is suspected or if undiagnosed genital bleeding disease is present",
+  "aa": "1. لا يجب استخدام وسيلة منع الحمل بالحقن إذا كان هناك اشتباه في الحمل أو نزيف تناسلي غير مشخص؛ 2. إذا كان هناك تاريخ مرضي للإصابة بالأورام الخبيثة أو أمراض القلب والأوعية الدموية",
+  "kw": [
+   [
+    "pregnanc",
+    "suspect",
+    "undiagnos",
+    "genital",
+    "bleed"
+   ],
+   [
+    "malign",
+    "cardiovascular",
+    "disease",
+    "histori"
+   ]
+  ],
+  "h": "Who should not use injectable contraceptives",
+  "e": "An injectable contraceptive should not be used if pregnancy is suspected, if there is undiagnosed genital bleeding, or if there is a history of malignancy or cardiovascular disease.",
+  "ea": "لا يجب استخدام وسيلة منع الحمل بالحقن إذا كان هناك اشتباه في الحمل أو نزيف تناسلي غير مشخص، أو إذا كان هناك تاريخ مرضي للأورام الخبيثة أو أمراض القلب والأوعية الدموية."
+ },
+ {
+  "id": "ob315n10",
+  "t": "c",
+  "tp": "fpi",
+  "q": "Complete: Advantage of IUD includes ______, ______.",
+  "qa": "أكمل: مزايا اللولب تشمل ______، ______.",
+  "rp": 1,
+  "a": "1. Highly effective, long term, easy to use, no re-supply; 2. Very safe if side effects receive proper care problems, reversible, inexpensive",
+  "aa": "1. فعال جدًا، طويل المفعول، سهل الاستخدام، ولا يحتاج إلى إعادة إمداد؛ 2. آمن جدًا إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة، وقابل للعكس، ورخيص",
+  "kw": [
+   [
+    "highli",
+    "effect",
+    "long",
+    "term",
+    "easi",
+    "use"
+   ],
+   [
+    "safe",
+    "side",
+    "effect",
+    "revers",
+    "inexpens"
+   ]
+  ],
+  "h": "Advantages of IUD",
+  "e": "The IUD is highly effective, long-term, easy to use and needs no re-supply; it is very safe if side effects receive proper care, reversible and inexpensive.",
+  "ea": "اللولب فعال جدًا وطويل المفعول وسهل الاستخدام ولا يحتاج إلى إعادة إمداد، وآمن جدًا إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة، وقابل للعكس ورخيص."
+ },
+ {
+  "id": "ob315n11",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: The oral contraceptive pills are work as stop ovulation, change endometrial ______.",
+  "qa": "أكمل: حبوب منع الحمل الفموية تعمل عن طريق إيقاف التبويض، وتغيير ______ بطانة الرحم.",
+  "rp": 1,
+  "a": "environment, make cervical mucus thick",
+  "aa": "بيئة بطانة الرحم، وجعل مخاط عنق الرحم سميكًا",
+  "kw": [
+   [
+    "stop",
+    "ovulat"
+   ],
+   [
+    "endometri",
+    "environ"
+   ],
+   [
+    "cervic",
+    "mucu",
+    "thick"
+   ]
+  ],
+  "h": "Mechanism of oral contraceptive pills",
+  "e": "Oral contraceptive pills work by stopping ovulation, changing the endometrial environment, and making cervical mucus thick.",
+  "ea": "حبوب منع الحمل الفموية تعمل عن طريق إيقاف التبويض، وتغيير بيئة بطانة الرحم، وجعل مخاط عنق الرحم سميكًا."
+ },
+ {
+  "id": "ob315n12",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: From common side effects of combined oral contraceptive pills are headache, ______, ______, ______.",
+  "qa": "أكمل: من الآثار الجانبية الشائعة لحبوب منع الحمل الفموية المركبة الصداع، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Depression; 2. Pain in abdomen, chest and arms; 3. Swelling or pain in the leg",
+  "aa": "1. الاكتئاب؛ 2. ألم في البطن والصدر والذراعين؛ 3. تورم أو ألم في الساق",
+  "kw": [
+   [
+    "headach"
+   ],
+   [
+    "depress"
+   ],
+   [
+    "pain",
+    "abdomen",
+    "chest",
+    "arm"
+   ],
+   [
+    "swell",
+    "pain",
+    "leg"
+   ]
+  ],
+  "h": "Side effects of combined oral contraceptive pills",
+  "e": "Common side effects of combined oral contraceptive pills include headache, depression, pain in the abdomen, chest and arms, and swelling or pain in the leg.",
+  "ea": "من الآثار الجانبية الشائعة لحبوب منع الحمل الفموية المركبة الصداع والاكتئاب وألم البطن والصدر والذراعين وتورم الساق أو ألمها."
+ },
+ {
+  "id": "ob315n13",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: The Norplant consists of six tiny silicone rubber capsules containing the progestin, ______.",
+  "qa": "أكمل: النوربلانت يتكون من ست كبسولات صغيرة من مطاط السيليكون تحتوي على البروجستين، ______.",
+  "rp": 1,
+  "a": "while Implanon consists of only one thread and could be left for 3 years",
+  "aa": "بينما الإمبلانون يتكون من خيط واحد فقط ويمكن تركه لمدة 3 سنوات",
+  "kw": [
+   [
+    "norplant",
+    "six",
+    "silicon",
+    "capsul",
+    "progestin"
+   ],
+   [
+    "implanon",
+    "one",
+    "rod",
+    "year"
+   ]
+  ],
+  "h": "Norplant and Implanon",
+  "e": "Norplant consists of six tiny silicone rubber capsules containing progestin, while Implanon consists of only one rod and can be left for 3 years.",
+  "ea": "النوربلانت يتكون من ست كبسولات صغيرة من مطاط السيليكون تحتوي على البروجستين، بينما الإمبلانون يتكون من خيط واحد فقط ويمكن تركه لمدة 3 سنوات."
+ },
+ {
+  "id": "ob315n14",
+  "t": "c",
+  "tp": "fpd",
+  "q": "Complete: IUD is a very safe family planning method if ______.",
+  "qa": "أكمل: اللولب وسيلة آمنة جدًا لتنظيم الأسرة إذا ______.",
+  "rp": 1,
+  "a": "side effects receive proper care",
+  "aa": "تم التعامل مع الآثار الجانبية بالرعاية المناسبة",
+  "kw": [
+   [
+    "iud",
+    "safe"
+   ],
+   [
+    "side",
+    "effect",
+    "proper",
+    "care"
+   ]
+  ],
+  "h": "IUD safety",
+  "e": "The IUD is a very safe family planning method if side effects receive proper care.",
+  "ea": "اللولب وسيلة آمنة جدًا لتنظيم الأسرة إذا تم التعامل مع الآثار الجانبية بالرعاية المناسبة."
+ },
+ {
+  "id": "ob315n15",
+  "t": "c",
+  "tp": "fpb",
+  "q": "Complete: Foams, creams, jellies, tablets and suppositories in family planning are called ______.",
+  "qa": "أكمل: الرغوات والكريمات والهلام والأقراص والتحاميل المستخدمة في تنظيم الأسرة تسمى ______.",
+  "rp": 1,
+  "a": "spermicidal products",
+  "aa": "منتجات قاتلة للحيوانات المنوية",
+  "kw": [
+   [
+    "spermicid",
+    "product"
+   ]
+  ],
+  "h": "Spermicidal products",
+  "e": "Foams, creams, jellies, tablets and suppositories used in family planning are called spermicidal products.",
+  "ea": "الرغوات والكريمات والهلام والأقراص والتحاميل المستخدمة في تنظيم الأسرة تسمى منتجات قاتلة للحيوانات المنوية."
+ },
+ {
+  "id": "ob315n16",
+  "t": "c",
+  "tp": "fps",
+  "q": "Complete: tubal ligation is a permanent method of contraception in which the fallopian tubes ______.",
+  "qa": "أكمل: ربط قناتي فالوب هو وسيلة دائمة لمنع الحمل يتم فيها ______ قناتي فالوب.",
+  "rp": 1,
+  "a": "are closed with bands, clips or by cutting and tying",
+  "aa": "إغلاقهما بالأربطة أو المشابك أو بالقطع والربط",
+  "kw": [
+   [
+    "fallopian",
+    "tube",
+    "close"
+   ],
+   [
+    "band",
+    "clip",
+    "cut",
+    "tie"
+   ]
+  ],
+  "h": "Tubal ligation procedure",
+  "e": "In tubal ligation the fallopian tubes are closed with bands, clips or by cutting and tying.",
+  "ea": "في ربط قناتي فالوب يتم إغلاق قناتي فالوب بالأربطة أو المشابك أو بالقطع والربط."
+ },
+ {
+  "id": "ob315n17",
+  "t": "c",
+  "tp": "fpd",
+  "q": "Complete: IUD is a family planning method placed in the ______ through the cervical canal.",
+  "qa": "أكمل: اللولب هو وسيلة لتنظيم الأسرة توضع في ______ عبر قناة عنق الرحم.",
+  "rp": 1,
+  "a": "uterus",
+  "aa": "الرحم",
+  "kw": [
+   [
+    "iud"
+   ],
+   [
+    "uterus"
+   ],
+   [
+    "cervical",
+    "canal"
+   ]
+  ],
+  "h": "IUD placement",
+  "e": "The IUD is a family planning method placed in the uterus through the cervical canal.",
+  "ea": "اللولب هو وسيلة لتنظيم الأسرة توضع في الرحم عبر قناة عنق الرحم."
+ },
+ {
+  "id": "ob315n18",
+  "t": "m",
+  "tp": "fph",
+  "q": "Oral contraceptive pills users have a greater chance than non-users of developing?",
+  "qa": "مستخدمات حبوب منع الحمل الفموية لديهن فرصة أكبر من غير المستخدمات للإصابة بماذا؟",
+  "rp": 1,
+  "o": [
+   "Decrease of breast milk",
+   "Hypertension",
+   "Blood clots",
+   "All of the above"
+  ],
+  "oa": [
+   "انخفاض حليب الثدي",
+   "ارتفاع ضغط الدم",
+   "جلطات الدم",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above is correct: oral contraceptive users have a greater chance of decreased breast milk, hypertension and blood clots.",
+  "ea": "كل ما سبق صحيح: مستخدمات حبوب منع الحمل الفموية لديهن فرصة أكبر لانخفاض حليب الثدي وارتفاع ضغط الدم وجلطات الدم."
+ },
+ {
+  "id": "ob315n19",
+  "t": "m",
+  "tp": "fpi",
+  "q": "The side effects of IUD include which of the following (Exams 2019, 2023)",
+  "qa": "الآثار الجانبية للولب تشمل أيًا مما يلي (امتحانات 2019، 2023)",
+  "rp": 3,
+  "o": [
+   "Painful uterine cramps",
+   "Risk of pelvic infection",
+   "Uterine bleeding",
+   "All the above"
+  ],
+  "oa": [
+   "تقلصات رحمية مؤلمة",
+   "خطر الإصابة بعدوى الحوض",
+   "نزيف الرحم",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All the above is correct: IUD side effects include painful uterine cramps, risk of pelvic infection and uterine bleeding.",
+  "ea": "كل ما سبق صحيح: الآثار الجانبية للولب تشمل تقلصات رحمية مؤلمة وخطر الإصابة بعدوى الحوض ونزيف الرحم."
+ },
+ {
+  "id": "ob315n20",
+  "t": "m",
+  "tp": "fpd",
+  "q": "Family planning methods have health benefits to",
+  "qa": "وسائل تنظيم الأسرة لها فوائد صحية على",
+  "rp": 1,
+  "o": [
+   "Mother",
+   "Children",
+   "family",
+   "All of the above"
+  ],
+  "oa": [
+   "الأم",
+   "الأطفال",
+   "الأسرة",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above is correct: family planning methods have health benefits for the mother, the children and the family.",
+  "ea": "كل ما سبق صحيح: وسائل تنظيم الأسرة لها فوائد صحية على الأم والأطفال والأسرة."
+ },
+ {
+  "id": "ob315n21",
+  "t": "m",
+  "tp": "fph",
+  "q": "Hormonal methods of contraceptive are includes the following except (Exam 2021)",
+  "qa": "وسائل منع الحمل الهرمونية تشمل ما يلي ما عدا (امتحان 2021)",
+  "rp": 2,
+  "o": [
+   "Norplant",
+   "Vasectomy",
+   "Injectable contraceptives",
+   "Oral contraceptives"
+  ],
+  "oa": [
+   "النوربلانت",
+   "قطع القناة المنوية",
+   "وسائل منع الحمل بالحقن",
+   "وسائل منع الحمل الفموية"
+  ],
+  "c": 1,
+  "e": "Vasectomy is the correct answer because it is a permanent surgical method, not a hormonal method of contraception.",
+  "ea": "قطع القناة المنوية هو الإجابة الصحيحة لأنه وسيلة جراحية دائمة وليس وسيلة هرمونية لمنع الحمل."
+ },
+ {
+  "id": "ob315n22",
+  "t": "m",
+  "tp": "fph",
+  "q": "Oral contraceptive contain the following hormones (Exam 2023)",
+  "qa": "حبوب منع الحمل الفموية تحتوي على الهرمونات التالية (امتحان 2023)",
+  "rp": 2,
+  "o": [
+   "Follicle stimulating hormones and luteinizing hormone",
+   "Luteinizing and progesterone hormone",
+   "Estrogen and progesterone",
+   "Follicle stimulating hormone and estrogen"
+  ],
+  "oa": [
+   "الهرمون المنبه للجريب والهرمون الملوتن",
+   "الهرمون الملوتن وهرمون البروجستيرون",
+   "الإستروجين والبروجستيرون",
+   "الهرمون المنبه للجريب والإستروجين"
+  ],
+  "c": 2,
+  "e": "Estrogen and progesterone is correct: oral contraceptives contain estrogen and progesterone.",
+  "ea": "الإستروجين والبروجستيرون هي الإجابة الصحيحة: حبوب منع الحمل الفموية تحتوي على الإستروجين والبروجستيرون."
+ },
+ {
+  "id": "ob315n23",
+  "t": "m",
+  "tp": "fpd",
+  "q": "Benefits of family planning for women include all the following except?",
+  "qa": "فوائد تنظيم الأسرة للمرأة تشمل كل ما يلي ما عدا؟",
+  "rp": 1,
+  "o": [
+   "Improve intellectual development",
+   "Avoidance of hazards and complication of high parity",
+   "Decrease of maternal mortality and morbidity",
+   "Improve health and quality of life"
+  ],
+  "oa": [
+   "تحسين التطور الفكري",
+   "تجنب مخاطر ومضاعفات كثرة الولادات",
+   "تقليل وفيات ومراضة الأمهات",
+   "تحسين الصحة وجودة الحياة"
+  ],
+  "c": 0,
+  "e": "Improve intellectual development is the exception: it is not among the listed health benefits of family planning for women.",
+  "ea": "تحسين التطور الفكري هو الاستثناء: فهو ليس من الفوائد الصحية المذكورة لتنظيم الأسرة للمرأة."
+ },
+ {
+  "id": "ob315n24",
+  "t": "m",
+  "tp": "fph",
+  "q": "Side effects of combined oral contraceptive pills (COCs) include (Exam 2025)",
+  "qa": "الآثار الجانبية لحبوب منع الحمل الفموية المركبة تشمل (امتحان 2025)",
+  "rp": 2,
+  "o": [
+   "Impaired glucose tolerance",
+   "Hypertension",
+   "Venous thrombosis",
+   "All of the above"
+  ],
+  "oa": [
+   "ضعف تحمل الجلوكوز",
+   "ارتفاع ضغط الدم",
+   "تجلط وريدي",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "All of the above is correct: combined oral contraceptive pills can cause impaired glucose tolerance, hypertension and venous thrombosis.",
+  "ea": "كل ما سبق صحيح: حبوب منع الحمل الفموية المركبة قد تسبب ضعف تحمل الجلوكوز وارتفاع ضغط الدم والتجلط الوريدي."
+ },
+ {
+  "id": "ob315n25",
+  "t": "m",
+  "tp": "fph",
+  "q": "Side effects of progesterone-only pills (minipills) include (Exam 2025)",
+  "qa": "الآثار الجانبية لحبوب البروجستيرون فقط (الحبوب الصغيرة) تشمل (امتحان 2025)",
+  "rp": 2,
+  "o": [
+   "Abdominal cramps",
+   "Risk of pelvic infection",
+   "Vaginal spotting / irregular bleeding",
+   "All of the above"
+  ],
+  "oa": [
+   "تقلصات البطن",
+   "خطر الإصابة بعدوى الحوض",
+   "تبقيع مهبلي / نزيف غير منتظم",
+   "كل ما سبق"
+  ],
+  "c": 2,
+  "e": "Vaginal spotting / irregular bleeding is correct: it is the characteristic side effect of progesterone-only pills (minipills).",
+  "ea": "التبقيع المهبلي / النزيف غير المنتظم هو الإجابة الصحيحة: فهو الأثر الجانبي المميز لحبوب البروجستيرون فقط (الحبوب الصغيرة)."
+ },
+ {
+  "id": "ob315n26",
+  "t": "t",
+  "tp": "fpb",
+  "q": "Barrier methods of contraceptive includes condom (Exam 2021)",
+  "qa": "وسائل منع الحمل الحاجزة تشمل الواقي الذكري (امتحان 2021)",
+  "rp": 2,
+  "v": true,
+  "e": "True: the condom is a barrier method of contraception.",
+  "ea": "صحيح: الواقي الذكري وسيلة حاجزة لمنع الحمل."
+ },
+ {
+  "id": "ob315n27",
+  "t": "t",
+  "tp": "fpb",
+  "q": "Barrier methods increase sexual enjoyment",
+  "qa": "وسائل منع الحمل الحاجزة تزيد من المتعة الجنسية",
+  "rp": 1,
+  "v": false,
+  "e": "False: barrier methods do not increase sexual enjoyment; they may even reduce sensation.",
+  "ea": "خطأ: وسائل منع الحمل الحاجزة لا تزيد المتعة الجنسية، بل قد تقلل الإحساس."
+ },
+ {
+  "id": "ob315n28",
+  "t": "t",
+  "tp": "fpi",
+  "q": "From the contraindications of IUD use is history of ectopic pregnancy (Exam 2024)",
+  "qa": "من موانع استخدام اللولب وجود تاريخ لحمل خارج الرحم (امتحان 2024)",
+  "rp": 2,
+  "v": true,
+  "e": "True: a history of ectopic pregnancy is a contraindication to IUD use.",
+  "ea": "صحيح: وجود تاريخ لحمل خارج الرحم من موانع استخدام اللولب."
+ },
+ {
+  "id": "ob315n29",
+  "t": "t",
+  "tp": "fph",
+  "q": "IUD is one of the effective hormonal contraceptive methods",
+  "qa": "اللولب من وسائل منع الحمل الهرمونية الفعالة",
+  "rp": 1,
+  "v": false,
+  "e": "False: the IUD is an intrauterine device, not a hormonal contraceptive method.",
+  "ea": "خطأ: اللولب جهاز داخل الرحم وليس وسيلة هرمونية لمنع الحمل."
+ },
+ {
+  "id": "ob315n30",
+  "t": "t",
+  "tp": "fph",
+  "q": "Disadvantage of oral contraceptive include minor side effect as breast tenderness, headache",
+  "qa": "من عيوب حبوب منع الحمل الفموية آثار جانبية بسيطة مثل ألم الثدي والصداع",
+  "rp": 1,
+  "v": true,
+  "e": "True: minor side effects of oral contraceptives include breast tenderness and headache.",
+  "ea": "صحيح: من الآثار الجانبية البسيطة لحبوب منع الحمل الفموية ألم الثدي والصداع."
+ },
+ {
+  "id": "ob315n31",
+  "t": "t",
+  "tp": "fph",
+  "q": "Minipill has estrogen but no progestin",
+  "qa": "الحبة الصغيرة تحتوي على الإستروجين وليس البروجستين",
+  "rp": 1,
+  "v": false,
+  "e": "False: the minipill contains progestin only, with no estrogen.",
+  "ea": "خطأ: الحبة الصغيرة تحتوي على البروجستين فقط ولا تحتوي على الإستروجين."
+ },
+ {
+  "id": "ob315n32",
+  "t": "t",
+  "tp": "fpi",
+  "q": "The use of intrauterine contraceptive device may cause ectopic pregnancy (Exam 2022)",
+  "qa": "استخدام اللولب قد يسبب حملًا خارج الرحم (امتحان 2022)",
+  "rp": 2,
+  "v": true,
+  "e": "True: IUD use may be associated with ectopic pregnancy.",
+  "ea": "صحيح: استخدام اللولب قد يرتبط بحدوث حمل خارج الرحم."
+ },
+ {
+  "id": "ob315n33",
+  "t": "t",
+  "tp": "fpi",
+  "q": "Using of IUD will interfere with breast feeding (Exam 2026)",
+  "qa": "استخدام اللولب يتعارض مع الرضاعة الطبيعية (امتحان 2026)",
+  "rp": 2,
+  "v": false,
+  "e": "False: IUD use does not interfere with breastfeeding.",
+  "ea": "خطأ: استخدام اللولب لا يتعارض مع الرضاعة الطبيعية."
+ },
+ {
+  "id": "ob315n34",
+  "t": "t",
+  "tp": "fph",
+  "q": "Combined oral contraceptive may decrease quantity of breast milk but minipill doesn't affect lactation",
+  "qa": "حبوب منع الحمل الفموية المركبة قد تقلل كمية حليب الثدي بينما الحبة الصغيرة لا تؤثر على الرضاعة",
+  "rp": 1,
+  "v": true,
+  "e": "True: combined oral contraceptives may decrease the quantity of breast milk, but the minipill does not affect lactation.",
+  "ea": "صحيح: حبوب منع الحمل الفموية المركبة قد تقلل كمية حليب الثدي، بينما الحبة الصغيرة لا تؤثر على الرضاعة."
+ },
+ {
+  "id": "ob315n35",
+  "t": "t",
+  "tp": "fpd",
+  "q": "Family planning means avoidance of unwanted births only",
+  "qa": "تنظيم الأسرة يعني تجنب الولادات غير المرغوب فيها فقط",
+  "rp": 1,
+  "v": false,
+  "e": "False: family planning also includes regulating the interval between pregnancies, not only avoiding unwanted births.",
+  "ea": "خطأ: تنظيم الأسرة يشمل أيضًا تنظيم الفترة بين حالات الحمل، وليس تجنب الولادات غير المرغوب فيها فقط."
+ },
+ {
+  "id": "ob315n36",
+  "t": "t",
+  "tp": "fpb",
+  "q": "Spermicidal products method used from 5-10 minutes before each act of intercourse",
+  "qa": "منتجات قاتلة الحيوانات المنوية تُستخدم قبل 5-10 دقائق من كل جماع",
+  "rp": 1,
+  "v": true,
+  "e": "True: spermicidal products are used 5-10 minutes before each act of intercourse.",
+  "ea": "صحيح: منتجات قاتلة الحيوانات المنوية تُستخدم قبل 5-10 دقائق من كل جماع."
+ },
+ {
+  "id": "ob315n37",
+  "t": "t",
+  "tp": "fph",
+  "q": "Hormonal methods of contraception protect against sexually transmitted diseases (STDs)",
+  "qa": "وسائل منع الحمل الهرمونية تحمي من الأمراض المنقولة جنسيًا",
+  "rp": 1,
+  "v": false,
+  "e": "False: hormonal methods do not protect against sexually transmitted diseases; only barrier methods such as condoms do.",
+  "ea": "خطأ: وسائل منع الحمل الهرمونية لا تحمي من الأمراض المنقولة جنسيًا؛ فقط الوسائل الحاجزة مثل الواقي الذكري تحمي منها."
+ },
+ {
+  "id": "ob315n38",
+  "t": "t",
+  "tp": "fps",
+  "q": "Male sterilization is more commonly known as a vasectomy",
+  "qa": "تعقيم الذكور يُعرف أكثر باسم قطع القناة المنوية",
+  "rp": 1,
+  "v": true,
+  "e": "True: male sterilization is more commonly known as vasectomy.",
+  "ea": "صحيح: تعقيم الذكور يُعرف أكثر باسم قطع القناة المنوية."
+ },
+ {
+  "id": "ob315n39",
+  "t": "t",
+  "tp": "fph",
+  "q": "Minipills contains estrogen hormone only",
+  "qa": "الحبوب الصغيرة تحتوي على هرمون الإستروجين فقط",
+  "rp": 1,
+  "v": false,
+  "e": "False: minipills contain progestin only, not estrogen.",
+  "ea": "خطأ: الحبوب الصغيرة تحتوي على البروجستين فقط وليس الإستروجين."
+ },
+ {
+  "id": "ob315n40",
+  "t": "t",
+  "tp": "fph",
+  "q": "Combined oral contraceptive may decrease quantity of breast milk",
+  "qa": "حبوب منع الحمل الفموية المركبة قد تقلل كمية حليب الثدي",
+  "rp": 1,
+  "v": true,
+  "e": "True: combined oral contraceptives may decrease the quantity of breast milk.",
+  "ea": "صحيح: حبوب منع الحمل الفموية المركبة قد تقلل كمية حليب الثدي."
+ },
+ {
+  "id": "ob315n41",
+  "t": "t",
+  "tp": "fpd",
+  "q": "Tubal ligation is reversible family planning method",
+  "qa": "ربط قناتي فالوب وسيلة قابلة للعكس لتنظيم الأسرة",
+  "rp": 1,
+  "v": false,
+  "e": "False: tubal ligation is a permanent method of contraception, not a reversible one.",
+  "ea": "خطأ: ربط قناتي فالوب وسيلة دائمة لمنع الحمل وليست وسيلة قابلة للعكس."
+ },
+ {
+  "id": "ob315n42",
+  "t": "t",
+  "tp": "fph",
+  "q": "Minipill doesn't affect lactation",
+  "qa": "الحبة الصغيرة لا تؤثر على الرضاعة",
+  "rp": 1,
+  "v": true,
+  "e": "True: the minipill does not affect lactation.",
+  "ea": "صحيح: الحبة الصغيرة لا تؤثر على الرضاعة."
+ },
+ {
+  "id": "ob315n43",
+  "t": "s",
+  "tp": "fpd",
+  "q": "Give a short account about: Benefits of family planning for women. (Exams 2023, 2024)",
+  "qa": "اكتب باختصار عن: فوائد تنظيم الأسرة للمرأة. (امتحانات 2023، 2024)",
+  "rp": 3,
+  "a": "1. Decrease maternal mortality and morbidity by reducing; 2. Improve health and the quality of life high-risk pregnancies; 3. Avoidance of hazards & complications of high parity; 4. Nutritional deficiency(anemia); 5. Obstetric risk(disproportion, mal presentation, obstructed; 6. Medical disorders complicating pregnancy(hypertension, labor, rupture uterus, ante partum,postpartum renal disorders, and diabetes) hemorrhage); 7. Gynecologic problems resulting from repeated; 8. Supporting women's rights and opportunities for pregnancies & deliveries (prolapse, perineal tears, urinary education, employment, and full participation in society incontinence); 9. Enjoyment of marital life",
+  "aa": "1. تقليل وفيات ومراضة الأمهات عن طريق تقليل حالات الحمل عالية الخطورة؛ 2. تحسين الصحة وجودة الحياة؛ 3. تجنب مخاطر ومضاعفات كثرة الولادات؛ 4. نقص التغذية (فقر الدم)؛ 5. مخاطر التوليد (عدم التناسب، وسوء المجيء، والولادة المتعسرة، وتمزق الرحم، والنزيف قبل الولادة وبعدها)؛ 6. الاضطرابات الطبية المصاحبة للحمل (ارتفاع ضغط الدم، وأمراض الكلى، والسكري)؛ 7. مشاكل أمراض النساء الناتجة عن تكرار الحمل والولادة (هبوط الرحم، وتمزق العجان، وسلس البول)؛ 8. دعم حقوق المرأة وفرصها في التعليم والعمل والمشاركة الكاملة في المجتمع؛ 9. الاستمتاع بالحياة الزوجية",
+  "kw": [
+   [
+    "decreas",
+    "maternal",
+    "mortal",
+    "morbid"
+   ],
+   [
+    "improv",
+    "health",
+    "qualiti",
+    "life"
+   ],
+   [
+    "avoid",
+    "hazard",
+    "high",
+    "pariti"
+   ],
+   [
+    "nutrition",
+    "defici",
+    "anemia"
+   ],
+   [
+    "obstetr",
+    "risk",
+    "disproportion",
+    "malpresent",
+    "obstruct",
+    "labor",
+    "ruptur",
+    "uteru",
+    "hemorrhag"
+   ],
+   [
+    "medic",
+    "disord",
+    "pregnanc",
+    "hypertens",
+    "renal",
+    "diabet"
+   ],
+   [
+    "gynecolog",
+    "problem",
+    "repeat",
+    "pregnanc",
+    "prolaps",
+    "perineal",
+    "tear",
+    "incontin"
+   ],
+   [
+    "women",
+    "right",
+    "opportun",
+    "educat",
+    "employ"
+   ],
+   [
+    "enjoy",
+    "marit",
+    "life"
+   ]
+  ],
+  "h": "Benefits of family planning for women",
+  "e": "Family planning benefits women by decreasing maternal mortality and morbidity, improving health and quality of life, avoiding the hazards of high parity, and supporting women's rights and opportunities.",
+  "ea": "تنظيم الأسرة يفيد المرأة بتقليل وفيات ومراضة الأمهات، وتحسين الصحة وجودة الحياة، وتجنب مخاطر كثرة الولادات، ودعم حقوق المرأة وفرصها."
+ },
+ {
+  "id": "ob315n44",
+  "t": "s",
+  "tp": "fph",
+  "q": "Give a short account about: Disadvantage of progestin – only pill. (Exam 2026)",
+  "qa": "اكتب باختصار عن: عيوب الحبة المحتوية على البروجستين فقط. (امتحان 2026)",
+  "rp": 2,
+  "a": "1. The progestin-only pill has a higher pregnancy rate than; 2. more likely to cause menstrual irregularity combined OCS; 3. vaginal spotting; 4. high rate of ectopic pregnancy",
+  "aa": "1. الحبة المحتوية على البروجستين فقط لها معدل حمل أعلى من حبوب منع الحمل الفموية المركبة؛ 2. أكثر عرضة لحدوث اضطراب في الطمث؛ 3. تبقيع مهبلي؛ 4. معدل مرتفع للحمل خارج الرحم",
+  "kw": [
+   [
+    "progestin",
+    "pill",
+    "higher",
+    "pregnanc",
+    "rate"
+   ],
+   [
+    "menstrual",
+    "irregular"
+   ],
+   [
+    "vagin",
+    "spot"
+   ],
+   [
+    "ectopic",
+    "pregnanc",
+    "rate"
+   ]
+  ],
+  "h": "Disadvantages of progestin-only pill",
+  "e": "The progestin-only pill has a higher pregnancy rate than combined oral contraceptives, is more likely to cause menstrual irregularity and vaginal spotting, and carries a high rate of ectopic pregnancy.",
+  "ea": "الحبة المحتوية على البروجستين فقط لها معدل حمل أعلى من الحبوب المركبة، وأكثر عرضة لحدوث اضطراب الطمث والتبقيع المهبلي، وتحمل معدلًا مرتفعًا للحمل خارج الرحم."
+ },
+ {
+  "id": "ob315n45",
+  "t": "s",
+  "tp": "fps",
+  "q": "Give a short account about: Warning signs of tubal ligation.",
+  "qa": "اكتب باختصار عن: العلامات التحذيرية لربط قناتي فالوب.",
+  "rp": 1,
+  "a": "1. Bleeding; 2. Shock; 3. Infection and bowel injury; 4. Fever; 5. Weakness; 6. Rapid pulse; 7. Persistent abdominal pain; 8. Vomiting; 9. Pus and tenderness at the surgical site",
+  "aa": "1. النزيف؛ 2. الصدمة؛ 3. العدوى وإصابة الأمعاء؛ 4. الحمى؛ 5. الضعف؛ 6. النبض السريع؛ 7. ألم مستمر في البطن؛ 8. القيء؛ 9. صديد وألم عند موضع الجراحة",
+  "kw": [
+   [
+    "bleed"
+   ],
+   [
+    "shock"
+   ],
+   [
+    "infect",
+    "bowel",
+    "injuri"
+   ],
+   [
+    "fever"
+   ],
+   [
+    "weak"
+   ],
+   [
+    "rapid",
+    "puls"
+   ],
+   [
+    "persist",
+    "abdomin",
+    "pain"
+   ],
+   [
+    "vomit"
+   ],
+   [
+    "pus",
+    "tenderness",
+    "surgical",
+    "site"
+   ]
+  ],
+  "h": "Warning signs of tubal ligation",
+  "e": "Warning signs after tubal ligation include bleeding, shock, infection and bowel injury, fever, weakness, rapid pulse, persistent abdominal pain, vomiting, and pus with tenderness at the surgical site.",
+  "ea": "العلامات التحذيرية بعد ربط قناتي فالوب تشمل النزيف والصدمة والعدوى وإصابة الأمعاء والحمى والضعف والنبض السريع والألم المستمر في البطن والقيء والصديد والألم عند موضع الجراحة."
+ },
+ {
+  "id": "ob315n46",
+  "t": "s",
+  "tp": "fpd",
+  "q": "Give a short account about: Advantages of vasectomy.",
+  "qa": "اكتب باختصار عن: مزايا قطع القناة المنوية.",
+  "rp": 1,
+  "a": "1. Very effective; 2. Permanent. A single, quick procedure leads to lifelong, safe, and very effective family planning; 3. Nothing to remember except to use condoms or another; 3. months; 4. No interference with sex. Does not affect a man‘s ability effective method for at least the first; 5. Increased sexual enjoyment because no need to worry; 6. No supplies to get, and no repeated clinic visits required about pregnancy; 7. No apparent long-term health risks; 20. ejaculations or to have sex the first",
+  "aa": "1. فعالة جدًا؛ 2. دائمة: إجراء واحد سريع يؤدي إلى تنظيم أسرة دائم وآمن وفعال جدًا مدى الحياة؛ 3. لا شيء يجب تذكره سوى استخدام الواقي الذكري أو وسيلة فعالة أخرى لمدة 3 أشهر على الأقل أو أول 20 قذفة؛ 4. لا تتعارض مع الجماع ولا تؤثر على قدرة الرجل الجنسية؛ 5. زيادة المتعة الجنسية لعدم القلق من الحمل؛ 6. لا حاجة لإمدادات ولا زيارات متكررة للعيادة؛ 7. لا مخاطر صحية طويلة المدى ظاهرة",
+  "kw": [
+   [
+    "veri",
+    "effect"
+   ],
+   [
+    "permanent",
+    "singl",
+    "quick",
+    "procedur"
+   ],
+   [
+    "noth",
+    "remember",
+    "condom",
+    "month",
+    "ejaculation"
+   ],
+   [
+    "no",
+    "interfer",
+    "sex",
+    "abil"
+   ],
+   [
+    "increas",
+    "sexual",
+    "enjoy"
+   ],
+   [
+    "no",
+    "suppli",
+    "clinic",
+    "visit"
+   ],
+   [
+    "no",
+    "long",
+    "term",
+    "health",
+    "risk"
+   ]
+  ],
+  "h": "Advantages of vasectomy",
+  "e": "Vasectomy is very effective and permanent, needs nothing to remember except condoms or another effective method for at least the first 3 months or 20 ejaculations, does not interfere with sex, increases sexual enjoyment, and has no apparent long-term health risks.",
+  "ea": "قطع القناة المنوية فعال جدًا ودائم، ولا يحتاج إلى تذكر شيء سوى استخدام الواقي الذكري أو وسيلة فعالة أخرى لمدة 3 أشهر على الأقل أو أول 20 قذفة، ولا يتعارض مع الجماع، ويزيد المتعة الجنسية، ولا مخاطر صحية طويلة المدى ظاهرة له."
+ },
+ {
+  "id": "ob315n47",
+  "t": "c",
+  "tp": "fph",
+  "q": "Complete: Norplant is ______",
+  "qa": "أكمل: النوربلانت هو ______",
+  "rp": 1,
+  "a": "Consist of 6tiny silicone rubber capsules containing the progestin levonorgestrel",
+  "aa": "يتكون من 6 كبسولات صغيرة من مطاط السيليكون تحتوي على البروجستين ليفونورجيستريل",
+  "kw": [
+   [
+    "norplant",
+    "six",
+    "silicon",
+    "capsul",
+    "progestin",
+    "levonorgestrel"
+   ]
+  ],
+  "h": "Norplant",
+  "e": "Norplant consists of six tiny silicone rubber capsules containing the progestin levonorgestrel.",
+  "ea": "النوربلانت يتكون من ست كبسولات صغيرة من مطاط السيليكون تحتوي على البروجستين ليفونورجيستريل."
+ },
+ {
+  "id": "ob315n48",
+  "t": "c",
+  "tp": "fpb",
+  "q": "Complete: Condom is ______",
+  "qa": "أكمل: الواقي الذكري هو ______",
+  "rp": 1,
+  "a": "Is a barrier method for contraception",
+  "aa": "وسيلة حاجزة لمنع الحمل",
+  "kw": [
+   [
+    "condom",
+    "barrier",
+    "contracept"
+   ]
+  ],
+  "h": "Condom",
+  "e": "The condom is a barrier method of contraception.",
+  "ea": "الواقي الذكري وسيلة حاجزة لمنع الحمل."
+ },
+ {
+  "id": "ob315n49",
+  "t": "c",
+  "tp": "fps",
+  "q": "Complete: Vasectomy is ______",
+  "qa": "أكمل: قطع القناة المنوية هو ______",
+  "rp": 1,
+  "a": "The sterilization procedure of male",
+  "aa": "إجراء تعقيم الرجل",
+  "kw": [
+   [
+    "vasectom",
+    "steril",
+    "male"
+   ]
+  ],
+  "h": "Vasectomy",
+  "e": "Vasectomy is the sterilization procedure of the male.",
+  "ea": "قطع القناة المنوية هو إجراء تعقيم الرجل."
+ },
+ {
+  "id": "ob315n50",
+  "t": "c",
+  "tp": "fps",
+  "q": "Complete: Tubal ligation is ______",
+  "qa": "أكمل: ربط قناتي فالوب هو ______",
+  "rp": 1,
+  "a": "Is surgical methods of contraception",
+  "aa": "وسيلة جراحية لمنع الحمل",
+  "kw": [
+   [
+    "tubal",
+    "ligat",
+    "surgical",
+    "contracept"
+   ]
+  ],
+  "h": "Tubal ligation",
+  "e": "Tubal ligation is a surgical method of contraception.",
+  "ea": "ربط قناتي فالوب وسيلة جراحية لمنع الحمل."
+ }
+]

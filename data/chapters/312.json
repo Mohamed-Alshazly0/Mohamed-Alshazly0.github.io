@@ -1,1 +1,2034 @@
-[{"id":"n312d0","t":"d","tp":"emm","q":"Define: Obstetric emergencies.","qa":"عرّف: طوارئ التوليد.","a":"Life-threatening medical conditions that occur in pregnancy or during or after labor and delivery.","aa":"حالات طبية مهددة للحياة تحدث أثناء الحمل أو أثناء الولادة أو بعدها.","kw":[["life-threatening","life threatening"],["pregnancy"],["labor","delivery"]],"h":"Life-threatening conditions"},{"id":"n312d1","t":"d","tp":"emm","q":"Define: Ruptured uterus.","qa":"عرّف: تمزق الرحم.","a":"Abrupt tearing of the uterus, either complete (all layers including peritoneum) or incomplete (endometrium and myometrium).","aa":"تمزق مفاجئ في الرحم إما كامل (كل الطبقات بما فيها البريتون) أو غير كامل (بطانة الرحم والعضلة).","kw":[["tearing"],["complete"],["incomplete"],["peritoneum","myometrium"]],"h":"Abrupt uterine tear"},{"id":"n312d2","t":"d","tp":"emm","q":"Define: Shock.","qa":"عرّف: الصدمة.","a":"A generalized physiologic state of reduced blood flow to the tissues with resulting dysfunction of organs and cells; progressive collapse of the circulatory system that can cause death if untreated.","aa":"حالة فسيولوجية عامة من نقص تدفق الدم للأنسجة مع خلل في الأعضاء والخلايا؛ انهيار تدريجي للدورة الدموية وقد تؤدي للوفاة إن لم تعالج.","kw":[["reduction","reduced","blood flow"],["tissues"],["collapse","dysfunction"]],"h":"Low tissue perfusion"},{"id":"n312d3","t":"d","tp":"emp","q":"Define: Premature rupture of membranes (PROM).","qa":"عرّف: التمزق المبكر للأغشية.","a":"Rupture of the membranes (chorion and amnion) 1 hour or more before the onset of labor.","aa":"تمزق الأغشية (الكوريون والأمنيون) قبل بدء الولادة بساعة أو أكثر.","kw":[["rupture","membranes"],["1 hour","one hour"],["before","onset of labor"]],"h":"Rupture before labor"},{"id":"n312d4","t":"d","tp":"emd","q":"Define: Shoulder dystocia.","qa":"عرّف: عسر ولادة الكتف.","a":"Impaction of the anterior shoulder (less commonly the posterior) after delivery of the vertex; arrest of the baby's shoulder behind the pubic bone.","aa":"انحشار الكتف الأمامي (وأحيانًا الخلفي) بعد خروج الرأس؛ توقف كتف الطفل خلف عظمة العانة.","kw":[["impaction","arrest"],["anterior shoulder","shoulder"],["pubic bone","symphysis"]],"h":"Shoulder stuck behind pubis"},{"id":"n312d5","t":"d","tp":"emf","q":"Define: Cord prolapse, cord presentation and occult prolapse.","qa":"عرّف: هبوط الحبل السري وعرض الحبل والهبوط الخفي.","a":"Cord prolapse: descent of the cord into the vagina in front of the presenting part after rupture of membranes. Cord presentation: descent of the cord in front of the presenting part before rupture of membranes. Occult prolapse: the cord lies beside the presenting part.","aa":"هبوط الحبل: نزول الحبل أمام الجزء المتقدم بعد تمزق الأغشية. عرض الحبل: قبل تمزق الأغشية. الهبوط الخفي: الحبل بجانب الجزء المتقدم.","kw":[["after","rom","rupture"],["before"],["beside"]],"h":"After ROM, before ROM, beside"},{"id":"n312d6","t":"d","tp":"emf","q":"Define: Fetal distress.","qa":"عرّف: ضائقة الجنين.","a":"Decrease of oxygen and increase of carbon dioxide leading to hypoxia and acidosis during intra-uterine life.","aa":"نقص الأكسجين وزيادة ثاني أكسيد الكربون مما يؤدي لنقص التأكسج والحماض أثناء الحياة داخل الرحم.","kw":[["oxygen"],["carbon dioxide"],["hypoxia","acidosis"]],"h":"Hypoxia and acidosis"},{"id":"n312m0","t":"m","tp":"emm","q":"Which is a cause of ruptured uterus?","qa":"أي مما يلي سبب لتمزق الرحم؟","o":["Obstructed labor","Anemia","Hypotension","Hypothyroidism"],"oa":["الولادة المتعسرة","الأنيميا","هبوط الضغط","قصور الغدة الدرقية"],"c":0,"e":"Also over-distension, hypertonic contractions, grand multipara, trauma.","ea":"وأيضًا فرط التمدد وكثرة الولادات."},{"id":"n312m1","t":"m","tp":"emm","q":"Hypovolemic shock is caused by:","qa":"الصدمة نقص الحجم سببها:","o":["Hemorrhage","Infection","Severe pain","Allergy"],"oa":["النزف","العدوى","الألم الشديد","الحساسية"],"c":0,"e":"Loss of circulating fluid volume.","ea":"فقد حجم السوائل."},{"id":"n312m2","t":"m","tp":"emm","q":"Septic shock may result from:","qa":"الصدمة الإنتانية قد تنتج عن:","o":["Septic abortion","Hemorrhage","Vomiting","Dehydration"],"oa":["الإجهاض الإنتاني","النزف","القيء","الجفاف"],"c":0,"e":"Systemic inflammatory response to infection.","ea":"استجابة التهابية للعدوى."},{"id":"n312m3","t":"m","tp":"emp","q":"PROM means rupture of membranes before the onset of labor by at least:","qa":"التمزق المبكر للأغشية قبل بدء الولادة بما لا يقل عن:","o":["1 hour","6 hours","12 hours","24 hours"],"oa":["ساعة","6 ساعات","12 ساعة","24 ساعة"],"c":0,"e":"1 hour or more.","ea":"ساعة أو أكثر."},{"id":"n312m4","t":"m","tp":"emp","q":"In PROM at 34 weeks or more, labor is induced if it has not started after about:","qa":"في التمزق المبكر عند 34 أسبوعًا فأكثر يحفز الطلق إن لم يبدأ بعد حوالي:","o":["1 hour","12 hours","3 days","1 week"],"oa":["ساعة","12 ساعة","3 أيام","أسبوع"],"c":1,"e":"Approximately 12 hours after PROM.","ea":"حوالي 12 ساعة."},{"id":"n312m5","t":"m","tp":"emd","q":"In HELPERR the letter L stands for:","qa":"الحرف L في HELPERR يعني:","o":["Legs (McRoberts maneuver)","Labor","Lie","Lochia"],"oa":["الساقان (ماكروبرتس)","الولادة","الوضع","الإفرازات"],"c":0,"e":"Flex the legs toward the chest.","ea":"ثني الساقين نحو الصدر."},{"id":"n312m6","t":"m","tp":"emd","q":"Pressure applied in shoulder dystocia is:","qa":"الضغط المستخدم في عسر ولادة الكتف:","o":["Suprapubic, not fundal","Fundal","Abdominal massage","None"],"oa":["فوق العانة وليس على القاع","على القاع","تدليك البطن","لا شيء"],"c":0,"e":"Suprapubic pressure disengages the anterior shoulder.","ea":"يحرر الكتف الأمامي."},{"id":"n312m7","t":"m","tp":"emf","q":"The position for cord prolapse is:","qa":"وضع الأم في هبوط الحبل السري:","o":["Knee-chest","Supine flat","Sitting","Prone with hips down"],"oa":["الركبتين والصدر","مستلقية مسطحة","جالسة","على البطن والأرداف لأسفل"],"c":0,"e":"Or Trendelenburg with hips elevated.","ea":"أو ترندلنبرج."},{"id":"n312m8","t":"m","tp":"emf","q":"Which is a cause of cord prolapse?","qa":"أي مما يلي سبب لهبوط الحبل السري؟","o":["Long cord","Short cord","Post-term","Anemia"],"oa":["حبل طويل","حبل قصير","بعد الميعاد","أنيميا"],"c":0,"e":"Also multiple birth, malpresentation, high liquor volume, placenta previa.","ea":"وأيضًا التوائم والوضع غير الطبيعي."},{"id":"n312m9","t":"m","tp":"emf","q":"The first nursing action for fetal distress due to oxytocin is:","qa":"أول إجراء تمريضي لضائقة الجنين أثناء الأوكسيتوسين:","o":["Stop oxytocin","Increase oxytocin","Give food","Walk"],"oa":["إيقاف الأوكسيتوسين","زيادة الأوكسيتوسين","إعطاء طعام","المشي"],"c":0,"e":"Then lateral position, oxygen and IV fluids.","ea":"ثم الوضع الجانبي والأكسجين."},{"id":"n312t0","t":"t","tp":"emm","q":"In shock the woman's legs are lowered.","qa":"في الصدمة تخفض ساقا الأم.","v":false,"e":"Elevate the legs to increase venous return.","ea":"ترفع الساقان."},{"id":"n312t1","t":"t","tp":"emm","q":"The fetus is easily felt through the abdominal wall in ruptured uterus.","qa":"يحس الجنين بسهولة عبر جدار البطن في تمزق الرحم.","v":true,"e":"One of its signs.","ea":"من العلامات."},{"id":"n312t2","t":"t","tp":"emp","q":"Corticosteroids are given in PROM before 34 weeks to improve fetal lung maturity.","qa":"يعطى الكورتيزون في التمزق المبكر قبل 34 أسبوعًا لنضج رئة الجنين.","v":true,"e":"Along with antibiotics and tocolytics.","ea":"مع المضادات الحيوية."},{"id":"n312t3","t":"t","tp":"emd","q":"Fundal pressure is used in shoulder dystocia.","qa":"يستخدم الضغط على القاع في عسر ولادة الكتف.","v":false,"e":"Suprapubic pressure, not fundal.","ea":"فوق العانة وليس القاع."},{"id":"n312t4","t":"t","tp":"emf","q":"Occult cord prolapse means the cord lies beside the presenting part.","qa":"الهبوط الخفي يعني أن الحبل بجانب الجزء المتقدم.","v":true,"e":"Definition of occult prolapse.","ea":"تعريف الهبوط الخفي."},{"id":"n312s0","t":"s","tp":"emm","q":"Mention the maternal and fetal emergencies in labor.","qa":"اذكر طوارئ الأم والجنين أثناء الولادة.","a":"Maternal: late vaginal bleeding, severe preeclampsia, obstructed labor, maternal distress, ruptured uterus, PROM, shock, shoulder dystocia. Fetal: cord prolapse and cord presentation, fetal distress.","aa":"الأم: نزيف مهبلي متأخر، تسمم حمل شديد، ولادة متعسرة، ضائقة الأم، تمزق الرحم، تمزق الأغشية المبكر، صدمة، عسر ولادة الكتف. الجنين: هبوط وعرض الحبل، ضائقة الجنين.","kw":[["bleeding"],["preeclampsia"],["obstructed"],["rupture","uterus"],["shock"],["shoulder dystocia"],["cord prolapse"],["fetal distress"]],"h":"Maternal and fetal lists"},{"id":"n312s1","t":"s","tp":"emm","q":"Mention the causes of ruptured uterus.","qa":"اذكر أسباب تمزق الرحم.","a":"Over-distension of the uterus, hypertonic contractions, obstructed labor, grand multipara, abdominal trauma, trauma with obstetric instruments.","aa":"فرط تمدد الرحم، انقباضات شديدة، ولادة متعسرة، كثرة الولادات، رضوض البطن، إصابة بالأدوات التوليدية.","kw":[["distension","distention"],["hypertonic"],["obstructed"],["grand","multipara"],["trauma"]],"h":"Distension, hypertonic, obstruction, grand multipara, trauma"},{"id":"n312s2","t":"s","tp":"emm","q":"Mention the signs and nursing management of ruptured uterus.","qa":"اذكر علامات وتمريض تمزق الرحم.","a":"Signs: internal and/or external blood loss, abdominal pain, tachycardia, fetus easily felt through the abdominal wall. Management: anti-shock measures (oxygen mask, IV lines, drugs, antibiotics), preparation for surgery (monitor VS and FHR, urinary catheter, blood transfusion). Operation: remove the placenta and fetus and perform hysterectomy; the scar may be sutured if clean-cut or the woman is young.","aa":"العلامات: فقد دم داخلي أو خارجي، ألم بالبطن، سرعة النبض، الجنين محسوس بسهولة عبر جدار البطن. التمريض: مقاومة الصدمة (قناع أكسجين وخطوط وريدية وأدوية ومضادات حيوية)، تجهيز للجراحة، قسطرة، دم. الجراحة: إخراج المشيمة والجنين واستئصال الرحم وقد يخاط التمزق إن كان نظيفًا أو المرأة صغيرة.","kw":[["blood loss"],["abdominal pain"],["tachycardia"],["anti-shock","anti shock","oxygen"],["surgery","hysterectomy"],["catheter","transfusion"]],"h":"Bleeding, pain, anti-shock, surgery"},{"id":"n312s3","t":"s","tp":"emm","q":"Mention the types of shock with their causes.","qa":"اذكر أنواع الصدمة وأسبابها.","a":"Hypovolemic: loss of circulating fluid volume as in hemorrhage or severe vomiting. Septic: systemic inflammatory response to infection as in septic abortion. Neurogenic: severe pain related to trauma, ruptured uterus, precipitate labor, uterine inversion.","aa":"نقص الحجم: فقد السوائل مثل النزف أو القيء الشديد. إنتاني: استجابة التهابية للعدوى مثل الإجهاض الإنتاني. عصبي: ألم شديد بسبب الرضوض أو تمزق الرحم أو الولادة السريعة أو انقلاب الرحم.","kw":[["hypovolemic","hemorrhage"],["septic","infection"],["neurogenic","pain"]],"h":"Hypovolemic, septic, neurogenic"},{"id":"n312s4","t":"s","tp":"emm","q":"Mention the nursing management of shock in labor.","qa":"اذكر التمريض في حالة الصدمة أثناء الولادة.","a":"Anti-shock measures (oxygen mask, IV lines, drugs, antibiotics, sedative); monitor vital signs; turn the woman onto her side to minimize aspiration; keep her warm; elevate the legs; rapidly infuse IV fluids in the first hour; determine the cause (bleeding, infection) after stabilization.","aa":"مقاومة الصدمة (قناع أكسجين وخطوط وريدية وأدوية)؛ متابعة العلامات الحيوية؛ تقليب الأم على جنبها؛ التدفئة؛ رفع الساقين؛ سوائل وريدية سريعة في الساعة الأولى؛ تحديد السبب بعد الاستقرار.","kw":[["oxygen","iv"],["vital signs"],["side","aspiration"],["warm"],["elevate","legs"],["fluids"],["cause"]],"h":"Oxygen, fluids, legs up, warm, find cause"},{"id":"n312s5","t":"s","tp":"emp","q":"Mention the causes and management of PROM.","qa":"اذكر أسباب وتمريض التمزق المبكر للأغشية.","a":"Causes: malpresentation, weak areas in the membranes, infection, incompetent cervix. Pregnancy of 34 weeks or more: induction if labor has not begun about 12 hours after PROM. Less than 34 weeks: bed rest, hydration, sedation and tocolytics, high vaginal swab, corticosteroids for fetal lung maturity, antibiotics, observation for maternal infection; induce with oxytocin at 34 weeks.","aa":"الأسباب: وضع غير طبيعي للجنين، مناطق ضعيفة بالأغشية، عدوى، عنق رحم غير كفء. 34 أسبوعًا فأكثر: تحفيز الولادة بعد حوالي 12 ساعة. أقل من 34: راحة بالفراش، سوائل، مهدئات ومثبطات انقباض، مسحة مهبلية، كورتيزون لنضج الرئة، مضادات حيوية، مراقبة العدوى؛ تحفيز عند 34 أسبوعًا.","kw":[["malpresentation","infection","incompetent"],["34"],["12"],["bed rest"],["corticosteroid"],["antibiotic"]],"h":"34 weeks cut-off"},{"id":"n312s6","t":"s","tp":"emd","q":"Mention the risk factors of shoulder dystocia.","qa":"اذكر عوامل خطورة عسر ولادة الكتف.","a":"Post-term pregnancy, high parity, previous shoulder dystocia, previous large babies, maternal obesity, age over 35, maternal or gestational diabetes, abnormal pelvic anatomy, fetal macrosomia.","aa":"الحمل بعد الميعاد، كثرة الولادات، عسر كتف سابق، أطفال كبار سابقين، سمنة الأم، عمر فوق 35، السكري، شكل حوض غير طبيعي، كبر حجم الجنين.","kw":[["post-term","post term"],["parity"],["previous"],["obesity"],["35"],["diabetes"],["macrosomia"]],"h":"Post-term, obesity, diabetes, macrosomia"},{"id":"n312s7","t":"s","tp":"emd","q":"Mention the HELPERR mnemonic for shoulder dystocia.","qa":"اذكر اختصار HELPERR لعسر ولادة الكتف.","a":"H: call for help; E: evaluate for episiotomy; L: legs (McRoberts maneuver); P: suprapubic (not fundal) pressure; E: enter internal rotation maneuvers (Wood screw); R: remove the posterior arm; R: roll the patient over.","aa":"H: استدعاء المساعدة؛ E: تقييم الحاجة لإبيزيوتومي؛ L: الساقان (مناورة ماكروبرتس)؛ P: ضغط فوق العانة (وليس على القاع)؛ E: مناورات الدوران الداخلي (وود سكرو)؛ R: إخراج الذراع الخلفية؛ R: تقليب المريضة.","kw":[["help"],["episiotomy"],["legs","mcroberts"],["suprapubic"],["internal rotation","wood"],["posterior arm"],["roll"]],"h":"Help, Episiotomy, Legs, Pressure, Enter, Remove, Roll"},{"id":"n312s8","t":"s","tp":"emf","q":"Mention the causes and nursing management of cord prolapse.","qa":"اذكر أسباب وتمريض هبوط الحبل السري.","a":"Causes: multiple birth, malpresentation, increased liquor volume, placenta previa, long cord. Management: knee-chest or Trendelenburg position; assess the cord for pulsation; firm upward manual pressure on the presenting part; wrap the cord in gauze soaked in warm sterile saline; evaluate FHR frequently; prepare for CS (forceps if fully dilated).","aa":"الأسباب: توائم، وضع غير طبيعي، زيادة السائل الأمنيوسي، المشيمة المنزاحة، حبل طويل. التمريض: وضع الركبتين والصدر أو ترندلنبرج؛ فحص نبض الحبل؛ ضغط يدوي لأعلى على الجزء المتقدم؛ لف الحبل بشاش مبلل بمحلول ملحي دافئ معقم؛ متابعة نبض الجنين؛ تجهيز للقيصرية.","kw":[["multiple","malpresentation","long cord"],["knee","trendelenburg"],["pulsation"],["upward","pressure"],["saline","gauze"],["cs","forceps"]],"h":"Knee-chest, push up, wet gauze, CS"},{"id":"n312s9","t":"s","tp":"emf","q":"Mention the signs and nursing management of fetal distress.","qa":"اذكر علامات وتمريض ضائقة الجنين.","a":"Signs: meconium in cephalic presentation, bradycardia (less than 120 b/min), tachycardia (more than 160), increased or decreased fetal movement, excessive caput succedaneum and moulding. Management: stop oxytocin, put the mother in the lateral position, give oxygen, IV fluids, check FHR, PV examination, prepare for delivery, shorten the second stage by episiotomy.","aa":"العلامات: عقي مع العرض الرأسي، بطء القلب (أقل من 120)، سرعة القلب (أكثر من 160)، زيادة أو نقص حركة الجنين، كابوت وتشكل زائد. التمريض: إيقاف الأوكسيتوسين، وضع الأم على جنبها، أكسجين، سوائل وريدية، فحص نبض الجنين، فحص مهبلي، تجهيز للولادة، تقصير المرحلة الثانية بإبيزيوتومي.","kw":[["meconium"],["bradycardia","120"],["tachycardia","160"],["movement"],["oxytocin"],["lateral","side"],["oxygen"],["episiotomy"]],"h":"Stop oxytocin, left side, oxygen, fluids"},{"id":"n312s10","t":"s","tp":"emf","q":"Explain the ACTION model of obstetric emergencies.","qa":"اشرح نموذج ACTION لطوارئ التوليد.","a":"A: availability of facilities; C: call for assistance; T: team work; I: insert one or more IV lines and O2 mask; O: organized skilled actions; N: needs and patient's rights must be maintained.","aa":"A: توفر الإمكانيات؛ C: طلب المساعدة؛ T: العمل الجماعي؛ I: وضع خط وريدي أو أكثر وقناع أكسجين؛ O: إجراءات ماهرة منظمة؛ N: مراعاة احتياجات وحقوق المريضة.","kw":[["availability","facilities"],["call","assistance"],["team"],["iv","o2"],["organized"],["needs","rights"]],"h":"Availability, Call, Team, Insert, Organized, Needs"}]
+[
+ {
+  "id": "n312d0",
+  "t": "d",
+  "tp": "emm",
+  "q": "Define: Obstetric emergencies.",
+  "qa": "عرّف: طوارئ التوليد.",
+  "a": "Life-threatening medical conditions that occur in pregnancy or during or after labor and delivery.",
+  "aa": "حالات طبية مهددة للحياة تحدث أثناء الحمل أو أثناء الولادة أو بعدها.",
+  "kw": [
+   [
+    "life-threatening",
+    "life threatening"
+   ],
+   [
+    "pregnancy"
+   ],
+   [
+    "labor",
+    "delivery"
+   ]
+  ],
+  "h": "Life-threatening conditions"
+ },
+ {
+  "id": "n312d1",
+  "t": "d",
+  "tp": "emm",
+  "q": "Define: Ruptured uterus.",
+  "qa": "عرّف: تمزق الرحم.",
+  "a": "Abrupt tearing of the uterus, either complete (all layers including peritoneum) or incomplete (endometrium and myometrium).",
+  "aa": "تمزق مفاجئ في الرحم إما كامل (كل الطبقات بما فيها البريتون) أو غير كامل (بطانة الرحم والعضلة).",
+  "kw": [
+   [
+    "tearing"
+   ],
+   [
+    "complete"
+   ],
+   [
+    "incomplete"
+   ],
+   [
+    "peritoneum",
+    "myometrium"
+   ]
+  ],
+  "h": "Abrupt uterine tear"
+ },
+ {
+  "id": "n312d2",
+  "t": "d",
+  "tp": "emm",
+  "q": "Define: Shock.",
+  "qa": "عرّف: الصدمة.",
+  "a": "A generalized physiologic state of reduced blood flow to the tissues with resulting dysfunction of organs and cells; progressive collapse of the circulatory system that can cause death if untreated.",
+  "aa": "حالة فسيولوجية عامة من نقص تدفق الدم للأنسجة مع خلل في الأعضاء والخلايا؛ انهيار تدريجي للدورة الدموية وقد تؤدي للوفاة إن لم تعالج.",
+  "kw": [
+   [
+    "reduction",
+    "reduced",
+    "blood flow"
+   ],
+   [
+    "tissues"
+   ],
+   [
+    "collapse",
+    "dysfunction"
+   ]
+  ],
+  "h": "Low tissue perfusion"
+ },
+ {
+  "id": "n312d3",
+  "t": "d",
+  "tp": "emp",
+  "q": "Define: Premature rupture of membranes (PROM).",
+  "qa": "عرّف: التمزق المبكر للأغشية.",
+  "a": "Rupture of the membranes (chorion and amnion) 1 hour or more before the onset of labor.",
+  "aa": "تمزق الأغشية (الكوريون والأمنيون) قبل بدء الولادة بساعة أو أكثر.",
+  "kw": [
+   [
+    "rupture",
+    "membranes"
+   ],
+   [
+    "1 hour",
+    "one hour"
+   ],
+   [
+    "before",
+    "onset of labor"
+   ]
+  ],
+  "h": "Rupture before labor"
+ },
+ {
+  "id": "n312d4",
+  "t": "d",
+  "tp": "emd",
+  "q": "Define: Shoulder dystocia.",
+  "qa": "عرّف: عسر ولادة الكتف.",
+  "a": "Impaction of the anterior shoulder (less commonly the posterior) after delivery of the vertex; arrest of the baby's shoulder behind the pubic bone.",
+  "aa": "انحشار الكتف الأمامي (وأحيانًا الخلفي) بعد خروج الرأس؛ توقف كتف الطفل خلف عظمة العانة.",
+  "kw": [
+   [
+    "impaction",
+    "arrest"
+   ],
+   [
+    "anterior shoulder",
+    "shoulder"
+   ],
+   [
+    "pubic bone",
+    "symphysis"
+   ]
+  ],
+  "h": "Shoulder stuck behind pubis"
+ },
+ {
+  "id": "n312d5",
+  "t": "d",
+  "tp": "emf",
+  "q": "Define: Cord prolapse, cord presentation and occult prolapse.",
+  "qa": "عرّف: هبوط الحبل السري وعرض الحبل والهبوط الخفي.",
+  "a": "Cord prolapse: descent of the cord into the vagina in front of the presenting part after rupture of membranes. Cord presentation: descent of the cord in front of the presenting part before rupture of membranes. Occult prolapse: the cord lies beside the presenting part.",
+  "aa": "هبوط الحبل: نزول الحبل أمام الجزء المتقدم بعد تمزق الأغشية. عرض الحبل: قبل تمزق الأغشية. الهبوط الخفي: الحبل بجانب الجزء المتقدم.",
+  "kw": [
+   [
+    "after",
+    "rom",
+    "rupture"
+   ],
+   [
+    "before"
+   ],
+   [
+    "beside"
+   ]
+  ],
+  "h": "After ROM, before ROM, beside"
+ },
+ {
+  "id": "n312d6",
+  "t": "d",
+  "tp": "emf",
+  "q": "Define: Fetal distress.",
+  "qa": "عرّف: ضائقة الجنين.",
+  "a": "Decrease of oxygen and increase of carbon dioxide leading to hypoxia and acidosis during intra-uterine life.",
+  "aa": "نقص الأكسجين وزيادة ثاني أكسيد الكربون مما يؤدي لنقص التأكسج والحماض أثناء الحياة داخل الرحم.",
+  "kw": [
+   [
+    "oxygen"
+   ],
+   [
+    "carbon dioxide"
+   ],
+   [
+    "hypoxia",
+    "acidosis"
+   ]
+  ],
+  "h": "Hypoxia and acidosis"
+ },
+ {
+  "id": "n312m0",
+  "t": "m",
+  "tp": "emm",
+  "q": "Which is a cause of ruptured uterus?",
+  "qa": "أي مما يلي سبب لتمزق الرحم؟",
+  "o": [
+   "Obstructed labor",
+   "Anemia",
+   "Hypotension",
+   "Hypothyroidism"
+  ],
+  "oa": [
+   "الولادة المتعسرة",
+   "الأنيميا",
+   "هبوط الضغط",
+   "قصور الغدة الدرقية"
+  ],
+  "c": 0,
+  "e": "Also over-distension, hypertonic contractions, grand multipara, trauma.",
+  "ea": "وأيضًا فرط التمدد وكثرة الولادات."
+ },
+ {
+  "id": "n312m1",
+  "t": "m",
+  "tp": "emm",
+  "q": "Hypovolemic shock is caused by:",
+  "qa": "الصدمة نقص الحجم سببها:",
+  "o": [
+   "Hemorrhage",
+   "Infection",
+   "Severe pain",
+   "Allergy"
+  ],
+  "oa": [
+   "النزف",
+   "العدوى",
+   "الألم الشديد",
+   "الحساسية"
+  ],
+  "c": 0,
+  "e": "Loss of circulating fluid volume.",
+  "ea": "فقد حجم السوائل."
+ },
+ {
+  "id": "n312m2",
+  "t": "m",
+  "tp": "emm",
+  "q": "Septic shock may result from:",
+  "qa": "الصدمة الإنتانية قد تنتج عن:",
+  "o": [
+   "Septic abortion",
+   "Hemorrhage",
+   "Vomiting",
+   "Dehydration"
+  ],
+  "oa": [
+   "الإجهاض الإنتاني",
+   "النزف",
+   "القيء",
+   "الجفاف"
+  ],
+  "c": 0,
+  "e": "Systemic inflammatory response to infection.",
+  "ea": "استجابة التهابية للعدوى."
+ },
+ {
+  "id": "n312m3",
+  "t": "m",
+  "tp": "emp",
+  "q": "PROM means rupture of membranes before the onset of labor by at least:",
+  "qa": "التمزق المبكر للأغشية قبل بدء الولادة بما لا يقل عن:",
+  "o": [
+   "1 hour",
+   "6 hours",
+   "12 hours",
+   "24 hours"
+  ],
+  "oa": [
+   "ساعة",
+   "6 ساعات",
+   "12 ساعة",
+   "24 ساعة"
+  ],
+  "c": 0,
+  "e": "1 hour or more.",
+  "ea": "ساعة أو أكثر."
+ },
+ {
+  "id": "n312m4",
+  "t": "m",
+  "tp": "emp",
+  "q": "In PROM at 34 weeks or more, labor is induced if it has not started after about:",
+  "qa": "في التمزق المبكر عند 34 أسبوعًا فأكثر يحفز الطلق إن لم يبدأ بعد حوالي:",
+  "o": [
+   "1 hour",
+   "12 hours",
+   "3 days",
+   "1 week"
+  ],
+  "oa": [
+   "ساعة",
+   "12 ساعة",
+   "3 أيام",
+   "أسبوع"
+  ],
+  "c": 1,
+  "e": "Approximately 12 hours after PROM.",
+  "ea": "حوالي 12 ساعة."
+ },
+ {
+  "id": "n312m5",
+  "t": "m",
+  "tp": "emd",
+  "q": "In HELPERR the letter L stands for:",
+  "qa": "الحرف L في HELPERR يعني:",
+  "o": [
+   "Legs (McRoberts maneuver)",
+   "Labor",
+   "Lie",
+   "Lochia"
+  ],
+  "oa": [
+   "الساقان (ماكروبرتس)",
+   "الولادة",
+   "الوضع",
+   "الإفرازات"
+  ],
+  "c": 0,
+  "e": "Flex the legs toward the chest.",
+  "ea": "ثني الساقين نحو الصدر."
+ },
+ {
+  "id": "n312m6",
+  "t": "m",
+  "tp": "emd",
+  "q": "Pressure applied in shoulder dystocia is:",
+  "qa": "الضغط المستخدم في عسر ولادة الكتف:",
+  "o": [
+   "Suprapubic, not fundal",
+   "Fundal",
+   "Abdominal massage",
+   "None"
+  ],
+  "oa": [
+   "فوق العانة وليس على القاع",
+   "على القاع",
+   "تدليك البطن",
+   "لا شيء"
+  ],
+  "c": 0,
+  "e": "Suprapubic pressure disengages the anterior shoulder.",
+  "ea": "يحرر الكتف الأمامي."
+ },
+ {
+  "id": "n312m7",
+  "t": "m",
+  "tp": "emf",
+  "q": "The position for cord prolapse is:",
+  "qa": "وضع الأم في هبوط الحبل السري:",
+  "o": [
+   "Knee-chest",
+   "Supine flat",
+   "Sitting",
+   "Prone with hips down"
+  ],
+  "oa": [
+   "الركبتين والصدر",
+   "مستلقية مسطحة",
+   "جالسة",
+   "على البطن والأرداف لأسفل"
+  ],
+  "c": 0,
+  "e": "Or Trendelenburg with hips elevated.",
+  "ea": "أو ترندلنبرج."
+ },
+ {
+  "id": "n312m8",
+  "t": "m",
+  "tp": "emf",
+  "q": "Which is a cause of cord prolapse?",
+  "qa": "أي مما يلي سبب لهبوط الحبل السري؟",
+  "o": [
+   "Long cord",
+   "Short cord",
+   "Post-term",
+   "Anemia"
+  ],
+  "oa": [
+   "حبل طويل",
+   "حبل قصير",
+   "بعد الميعاد",
+   "أنيميا"
+  ],
+  "c": 0,
+  "e": "Also multiple birth, malpresentation, high liquor volume, placenta previa.",
+  "ea": "وأيضًا التوائم والوضع غير الطبيعي."
+ },
+ {
+  "id": "n312m9",
+  "t": "m",
+  "tp": "emf",
+  "q": "The first nursing action for fetal distress due to oxytocin is:",
+  "qa": "أول إجراء تمريضي لضائقة الجنين أثناء الأوكسيتوسين:",
+  "o": [
+   "Stop oxytocin",
+   "Increase oxytocin",
+   "Give food",
+   "Walk"
+  ],
+  "oa": [
+   "إيقاف الأوكسيتوسين",
+   "زيادة الأوكسيتوسين",
+   "إعطاء طعام",
+   "المشي"
+  ],
+  "c": 0,
+  "e": "Then lateral position, oxygen and IV fluids.",
+  "ea": "ثم الوضع الجانبي والأكسجين."
+ },
+ {
+  "id": "n312t0",
+  "t": "t",
+  "tp": "emm",
+  "q": "In shock the woman's legs are lowered.",
+  "qa": "في الصدمة تخفض ساقا الأم.",
+  "v": false,
+  "e": "Elevate the legs to increase venous return.",
+  "ea": "ترفع الساقان."
+ },
+ {
+  "id": "n312t1",
+  "t": "t",
+  "tp": "emm",
+  "q": "The fetus is easily felt through the abdominal wall in ruptured uterus.",
+  "qa": "يحس الجنين بسهولة عبر جدار البطن في تمزق الرحم.",
+  "v": true,
+  "e": "One of its signs.",
+  "ea": "من العلامات."
+ },
+ {
+  "id": "n312t2",
+  "t": "t",
+  "tp": "emp",
+  "q": "Corticosteroids are given in PROM before 34 weeks to improve fetal lung maturity.",
+  "qa": "يعطى الكورتيزون في التمزق المبكر قبل 34 أسبوعًا لنضج رئة الجنين.",
+  "v": true,
+  "e": "Along with antibiotics and tocolytics.",
+  "ea": "مع المضادات الحيوية."
+ },
+ {
+  "id": "n312t3",
+  "t": "t",
+  "tp": "emd",
+  "q": "Fundal pressure is used in shoulder dystocia.",
+  "qa": "يستخدم الضغط على القاع في عسر ولادة الكتف.",
+  "v": false,
+  "e": "Suprapubic pressure, not fundal.",
+  "ea": "فوق العانة وليس القاع."
+ },
+ {
+  "id": "n312t4",
+  "t": "t",
+  "tp": "emf",
+  "q": "Occult cord prolapse means the cord lies beside the presenting part.",
+  "qa": "الهبوط الخفي يعني أن الحبل بجانب الجزء المتقدم.",
+  "v": true,
+  "e": "Definition of occult prolapse.",
+  "ea": "تعريف الهبوط الخفي."
+ },
+ {
+  "id": "n312s0",
+  "t": "s",
+  "tp": "emm",
+  "q": "Mention the maternal and fetal emergencies in labor.",
+  "qa": "اذكر طوارئ الأم والجنين أثناء الولادة.",
+  "a": "Maternal: late vaginal bleeding, severe preeclampsia, obstructed labor, maternal distress, ruptured uterus, PROM, shock, shoulder dystocia. Fetal: cord prolapse and cord presentation, fetal distress.",
+  "aa": "الأم: نزيف مهبلي متأخر، تسمم حمل شديد، ولادة متعسرة، ضائقة الأم، تمزق الرحم، تمزق الأغشية المبكر، صدمة، عسر ولادة الكتف. الجنين: هبوط وعرض الحبل، ضائقة الجنين.",
+  "kw": [
+   [
+    "bleeding"
+   ],
+   [
+    "preeclampsia"
+   ],
+   [
+    "obstructed"
+   ],
+   [
+    "rupture",
+    "uterus"
+   ],
+   [
+    "shock"
+   ],
+   [
+    "shoulder dystocia"
+   ],
+   [
+    "cord prolapse"
+   ],
+   [
+    "fetal distress"
+   ]
+  ],
+  "h": "Maternal and fetal lists"
+ },
+ {
+  "id": "n312s1",
+  "t": "s",
+  "tp": "emm",
+  "q": "Mention the causes of ruptured uterus.",
+  "qa": "اذكر أسباب تمزق الرحم.",
+  "a": "Over-distension of the uterus, hypertonic contractions, obstructed labor, grand multipara, abdominal trauma, trauma with obstetric instruments.",
+  "aa": "فرط تمدد الرحم، انقباضات شديدة، ولادة متعسرة، كثرة الولادات، رضوض البطن، إصابة بالأدوات التوليدية.",
+  "kw": [
+   [
+    "distension",
+    "distention"
+   ],
+   [
+    "hypertonic"
+   ],
+   [
+    "obstructed"
+   ],
+   [
+    "grand",
+    "multipara"
+   ],
+   [
+    "trauma"
+   ]
+  ],
+  "h": "Distension, hypertonic, obstruction, grand multipara, trauma"
+ },
+ {
+  "id": "n312s2",
+  "t": "s",
+  "tp": "emm",
+  "q": "Mention the signs and nursing management of ruptured uterus.",
+  "qa": "اذكر علامات وتمريض تمزق الرحم.",
+  "a": "Signs: internal and/or external blood loss, abdominal pain, tachycardia, fetus easily felt through the abdominal wall. Management: anti-shock measures (oxygen mask, IV lines, drugs, antibiotics), preparation for surgery (monitor VS and FHR, urinary catheter, blood transfusion). Operation: remove the placenta and fetus and perform hysterectomy; the scar may be sutured if clean-cut or the woman is young.",
+  "aa": "العلامات: فقد دم داخلي أو خارجي، ألم بالبطن، سرعة النبض، الجنين محسوس بسهولة عبر جدار البطن. التمريض: مقاومة الصدمة (قناع أكسجين وخطوط وريدية وأدوية ومضادات حيوية)، تجهيز للجراحة، قسطرة، دم. الجراحة: إخراج المشيمة والجنين واستئصال الرحم وقد يخاط التمزق إن كان نظيفًا أو المرأة صغيرة.",
+  "kw": [
+   [
+    "blood loss"
+   ],
+   [
+    "abdominal pain"
+   ],
+   [
+    "tachycardia"
+   ],
+   [
+    "anti-shock",
+    "anti shock",
+    "oxygen"
+   ],
+   [
+    "surgery",
+    "hysterectomy"
+   ],
+   [
+    "catheter",
+    "transfusion"
+   ]
+  ],
+  "h": "Bleeding, pain, anti-shock, surgery"
+ },
+ {
+  "id": "n312s3",
+  "t": "s",
+  "tp": "emm",
+  "q": "Mention the types of shock with their causes.",
+  "qa": "اذكر أنواع الصدمة وأسبابها.",
+  "a": "Hypovolemic: loss of circulating fluid volume as in hemorrhage or severe vomiting. Septic: systemic inflammatory response to infection as in septic abortion. Neurogenic: severe pain related to trauma, ruptured uterus, precipitate labor, uterine inversion.",
+  "aa": "نقص الحجم: فقد السوائل مثل النزف أو القيء الشديد. إنتاني: استجابة التهابية للعدوى مثل الإجهاض الإنتاني. عصبي: ألم شديد بسبب الرضوض أو تمزق الرحم أو الولادة السريعة أو انقلاب الرحم.",
+  "kw": [
+   [
+    "hypovolemic",
+    "hemorrhage"
+   ],
+   [
+    "septic",
+    "infection"
+   ],
+   [
+    "neurogenic",
+    "pain"
+   ]
+  ],
+  "h": "Hypovolemic, septic, neurogenic"
+ },
+ {
+  "id": "n312s4",
+  "t": "s",
+  "tp": "emm",
+  "q": "Mention the nursing management of shock in labor.",
+  "qa": "اذكر التمريض في حالة الصدمة أثناء الولادة.",
+  "a": "Anti-shock measures (oxygen mask, IV lines, drugs, antibiotics, sedative); monitor vital signs; turn the woman onto her side to minimize aspiration; keep her warm; elevate the legs; rapidly infuse IV fluids in the first hour; determine the cause (bleeding, infection) after stabilization.",
+  "aa": "مقاومة الصدمة (قناع أكسجين وخطوط وريدية وأدوية)؛ متابعة العلامات الحيوية؛ تقليب الأم على جنبها؛ التدفئة؛ رفع الساقين؛ سوائل وريدية سريعة في الساعة الأولى؛ تحديد السبب بعد الاستقرار.",
+  "kw": [
+   [
+    "oxygen",
+    "iv"
+   ],
+   [
+    "vital signs"
+   ],
+   [
+    "side",
+    "aspiration"
+   ],
+   [
+    "warm"
+   ],
+   [
+    "elevate",
+    "legs"
+   ],
+   [
+    "fluids"
+   ],
+   [
+    "cause"
+   ]
+  ],
+  "h": "Oxygen, fluids, legs up, warm, find cause"
+ },
+ {
+  "id": "n312s5",
+  "t": "s",
+  "tp": "emp",
+  "q": "Mention the causes and management of PROM.",
+  "qa": "اذكر أسباب وتمريض التمزق المبكر للأغشية.",
+  "a": "Causes: malpresentation, weak areas in the membranes, infection, incompetent cervix. Pregnancy of 34 weeks or more: induction if labor has not begun about 12 hours after PROM. Less than 34 weeks: bed rest, hydration, sedation and tocolytics, high vaginal swab, corticosteroids for fetal lung maturity, antibiotics, observation for maternal infection; induce with oxytocin at 34 weeks.",
+  "aa": "الأسباب: وضع غير طبيعي للجنين، مناطق ضعيفة بالأغشية، عدوى، عنق رحم غير كفء. 34 أسبوعًا فأكثر: تحفيز الولادة بعد حوالي 12 ساعة. أقل من 34: راحة بالفراش، سوائل، مهدئات ومثبطات انقباض، مسحة مهبلية، كورتيزون لنضج الرئة، مضادات حيوية، مراقبة العدوى؛ تحفيز عند 34 أسبوعًا.",
+  "kw": [
+   [
+    "malpresentation",
+    "infection",
+    "incompetent"
+   ],
+   [
+    "34"
+   ],
+   [
+    "12"
+   ],
+   [
+    "bed rest"
+   ],
+   [
+    "corticosteroid"
+   ],
+   [
+    "antibiotic"
+   ]
+  ],
+  "h": "34 weeks cut-off"
+ },
+ {
+  "id": "n312s6",
+  "t": "s",
+  "tp": "emd",
+  "q": "Mention the risk factors of shoulder dystocia.",
+  "qa": "اذكر عوامل خطورة عسر ولادة الكتف.",
+  "a": "Post-term pregnancy, high parity, previous shoulder dystocia, previous large babies, maternal obesity, age over 35, maternal or gestational diabetes, abnormal pelvic anatomy, fetal macrosomia.",
+  "aa": "الحمل بعد الميعاد، كثرة الولادات، عسر كتف سابق، أطفال كبار سابقين، سمنة الأم، عمر فوق 35، السكري، شكل حوض غير طبيعي، كبر حجم الجنين.",
+  "kw": [
+   [
+    "post-term",
+    "post term"
+   ],
+   [
+    "parity"
+   ],
+   [
+    "previous"
+   ],
+   [
+    "obesity"
+   ],
+   [
+    "35"
+   ],
+   [
+    "diabetes"
+   ],
+   [
+    "macrosomia"
+   ]
+  ],
+  "h": "Post-term, obesity, diabetes, macrosomia"
+ },
+ {
+  "id": "n312s7",
+  "t": "s",
+  "tp": "emd",
+  "q": "Mention the HELPERR mnemonic for shoulder dystocia.",
+  "qa": "اذكر اختصار HELPERR لعسر ولادة الكتف.",
+  "a": "H: call for help; E: evaluate for episiotomy; L: legs (McRoberts maneuver); P: suprapubic (not fundal) pressure; E: enter internal rotation maneuvers (Wood screw); R: remove the posterior arm; R: roll the patient over.",
+  "aa": "H: استدعاء المساعدة؛ E: تقييم الحاجة لإبيزيوتومي؛ L: الساقان (مناورة ماكروبرتس)؛ P: ضغط فوق العانة (وليس على القاع)؛ E: مناورات الدوران الداخلي (وود سكرو)؛ R: إخراج الذراع الخلفية؛ R: تقليب المريضة.",
+  "kw": [
+   [
+    "help"
+   ],
+   [
+    "episiotomy"
+   ],
+   [
+    "legs",
+    "mcroberts"
+   ],
+   [
+    "suprapubic"
+   ],
+   [
+    "internal rotation",
+    "wood"
+   ],
+   [
+    "posterior arm"
+   ],
+   [
+    "roll"
+   ]
+  ],
+  "h": "Help, Episiotomy, Legs, Pressure, Enter, Remove, Roll"
+ },
+ {
+  "id": "n312s8",
+  "t": "s",
+  "tp": "emf",
+  "q": "Mention the causes and nursing management of cord prolapse.",
+  "qa": "اذكر أسباب وتمريض هبوط الحبل السري.",
+  "a": "Causes: multiple birth, malpresentation, increased liquor volume, placenta previa, long cord. Management: knee-chest or Trendelenburg position; assess the cord for pulsation; firm upward manual pressure on the presenting part; wrap the cord in gauze soaked in warm sterile saline; evaluate FHR frequently; prepare for CS (forceps if fully dilated).",
+  "aa": "الأسباب: توائم، وضع غير طبيعي، زيادة السائل الأمنيوسي، المشيمة المنزاحة، حبل طويل. التمريض: وضع الركبتين والصدر أو ترندلنبرج؛ فحص نبض الحبل؛ ضغط يدوي لأعلى على الجزء المتقدم؛ لف الحبل بشاش مبلل بمحلول ملحي دافئ معقم؛ متابعة نبض الجنين؛ تجهيز للقيصرية.",
+  "kw": [
+   [
+    "multiple",
+    "malpresentation",
+    "long cord"
+   ],
+   [
+    "knee",
+    "trendelenburg"
+   ],
+   [
+    "pulsation"
+   ],
+   [
+    "upward",
+    "pressure"
+   ],
+   [
+    "saline",
+    "gauze"
+   ],
+   [
+    "cs",
+    "forceps"
+   ]
+  ],
+  "h": "Knee-chest, push up, wet gauze, CS"
+ },
+ {
+  "id": "n312s9",
+  "t": "s",
+  "tp": "emf",
+  "q": "Mention the signs and nursing management of fetal distress.",
+  "qa": "اذكر علامات وتمريض ضائقة الجنين.",
+  "a": "Signs: meconium in cephalic presentation, bradycardia (less than 120 b/min), tachycardia (more than 160), increased or decreased fetal movement, excessive caput succedaneum and moulding. Management: stop oxytocin, put the mother in the lateral position, give oxygen, IV fluids, check FHR, PV examination, prepare for delivery, shorten the second stage by episiotomy.",
+  "aa": "العلامات: عقي مع العرض الرأسي، بطء القلب (أقل من 120)، سرعة القلب (أكثر من 160)، زيادة أو نقص حركة الجنين، كابوت وتشكل زائد. التمريض: إيقاف الأوكسيتوسين، وضع الأم على جنبها، أكسجين، سوائل وريدية، فحص نبض الجنين، فحص مهبلي، تجهيز للولادة، تقصير المرحلة الثانية بإبيزيوتومي.",
+  "kw": [
+   [
+    "meconium"
+   ],
+   [
+    "bradycardia",
+    "120"
+   ],
+   [
+    "tachycardia",
+    "160"
+   ],
+   [
+    "movement"
+   ],
+   [
+    "oxytocin"
+   ],
+   [
+    "lateral",
+    "side"
+   ],
+   [
+    "oxygen"
+   ],
+   [
+    "episiotomy"
+   ]
+  ],
+  "h": "Stop oxytocin, left side, oxygen, fluids"
+ },
+ {
+  "id": "n312s10",
+  "t": "s",
+  "tp": "emf",
+  "q": "Explain the ACTION model of obstetric emergencies.",
+  "qa": "اشرح نموذج ACTION لطوارئ التوليد.",
+  "a": "A: availability of facilities; C: call for assistance; T: team work; I: insert one or more IV lines and O2 mask; O: organized skilled actions; N: needs and patient's rights must be maintained.",
+  "aa": "A: توفر الإمكانيات؛ C: طلب المساعدة؛ T: العمل الجماعي؛ I: وضع خط وريدي أو أكثر وقناع أكسجين؛ O: إجراءات ماهرة منظمة؛ N: مراعاة احتياجات وحقوق المريضة.",
+  "kw": [
+   [
+    "availability",
+    "facilities"
+   ],
+   [
+    "call",
+    "assistance"
+   ],
+   [
+    "team"
+   ],
+   [
+    "iv",
+    "o2"
+   ],
+   [
+    "organized"
+   ],
+   [
+    "needs",
+    "rights"
+   ]
+  ],
+  "h": "Availability, Call, Team, Insert, Organized, Needs"
+ },
+ {
+  "id": "ob312n1",
+  "t": "d",
+  "tp": "emm",
+  "q": "Define: Shock.",
+  "qa": "عرّف: الصدمة (Shock).",
+  "rp": 1,
+  "a": "It is a generalized physiologic state characterized by a reduction in blood flow to the tissues with resulting dysfunction of organs & cells",
+  "aa": "هي حالة فسيولوجية عامة تتميز بانخفاض تدفق الدم إلى الأنسجة مما يؤدي إلى خلل في وظائف الأعضاء والخلايا",
+  "kw": [
+   [
+    "shock",
+    "blood",
+    "flow",
+    "tissue"
+   ],
+   [
+    "organ",
+    "cell",
+    "dysfunction"
+   ]
+  ],
+  "h": "Definition of shock",
+  "e": "Shock is a generalized state of reduced blood flow to the tissues, causing organ and cell dysfunction.",
+  "ea": "الصدمة هي حالة عامة من انخفاض تدفق الدم إلى الأنسجة، مما يسبب خللًا في وظائف الأعضاء والخلايا."
+ },
+ {
+  "id": "ob312n2",
+  "t": "d",
+  "tp": "emp",
+  "q": "Define: PROM (premature rupture of membranes).",
+  "qa": "عرّف: تمزق الأغشية المبكر (PROM).",
+  "rp": 1,
+  "a": "It refers to rupture of membranes (chorion & amnion) 1 hour or more before the onset of labor.",
+  "aa": "هو تمزق الأغشية (المشيماء والسلى) قبل بدء الولادة بساعة أو أكثر",
+  "kw": [
+   [
+    "rupture",
+    "membrane",
+    "chorion",
+    "amnion"
+   ],
+   [
+    "before",
+    "labor",
+    "hour"
+   ]
+  ],
+  "h": "Definition of premature rupture of membranes",
+  "e": "PROM is rupture of the chorion and amnion one hour or more before the onset of labor.",
+  "ea": "تمزق الأغشية المبكر هو تمزق المشيماء والسلى قبل بدء الولادة بساعة أو أكثر."
+ },
+ {
+  "id": "ob312n3",
+  "t": "d",
+  "tp": "emf",
+  "q": "Define: Fetal distress.",
+  "qa": "عرّف: الضائقة الجنينية (Fetal distress).",
+  "rp": 1,
+  "a": "It is defined as decrease of oxygen and increase of carbon dioxide, leading to a state of ―hypoxia and acidosis ‖ during intra-uterine life. : \" . \"",
+  "aa": "هي نقص الأكسجين وزيادة ثاني أكسيد الكربون، مما يؤدي إلى حالة من نقص الأكسجة والحماض أثناء الحياة داخل الرحم",
+  "kw": [
+   [
+    "fetal",
+    "distress",
+    "oxygen",
+    "carbon",
+    "dioxide"
+   ],
+   [
+    "hypoxia",
+    "acidosis"
+   ]
+  ],
+  "h": "Definition of fetal distress",
+  "e": "Fetal distress is decreased oxygen and increased carbon dioxide leading to hypoxia and acidosis during intrauterine life.",
+  "ea": "الضائقة الجنينية هي نقص الأكسجين وزيادة ثاني أكسيد الكربون، مما يؤدي إلى نقص الأكسجة والحماض أثناء الحياة داخل الرحم."
+ },
+ {
+  "id": "ob312n4",
+  "t": "d",
+  "tp": "emm",
+  "q": "Define: Obstetric emergency.",
+  "qa": "عرّف: الطارئ التوليدي (Obstetric emergency).",
+  "rp": 1,
+  "a": "are life-threatening medical conditions that occur in pregnancy or during or after labor and delivery",
+  "aa": "هي حالات طبية مهددة للحياة تحدث أثناء الحمل أو أثناء الولادة أو بعدها",
+  "kw": [
+   [
+    "obstetric",
+    "emergency",
+    "life",
+    "threatening"
+   ],
+   [
+    "pregnancy",
+    "labor",
+    "delivery"
+   ]
+  ],
+  "h": "Definition of obstetric emergency",
+  "e": "Obstetric emergencies are life-threatening conditions occurring in pregnancy or during or after labor and delivery.",
+  "ea": "الطوارئ التوليدية هي حالات طبية مهددة للحياة تحدث أثناء الحمل أو أثناء الولادة أو بعدها."
+ },
+ {
+  "id": "ob312n5",
+  "t": "d",
+  "tp": "emm",
+  "q": "Define: Ruptured uterus.",
+  "qa": "عرّف: تمزق الرحم (Ruptured uterus).",
+  "rp": 1,
+  "a": "It means abrupt tearing of the uterus either complete (all layers of uterus include peritoneum) or incomplete (include endometrium & myometrium).",
+  "aa": "يعني تمزقًا مفاجئًا في الرحم، إما كاملًا (جميع طبقات الرحم بما فيها الصفاق) أو غير كامل (يشمل بطانة الرحم وعضلة الرحم)",
+  "kw": [
+   [
+    "ruptured",
+    "uterus",
+    "tearing"
+   ],
+   [
+    "complete",
+    "peritoneum"
+   ],
+   [
+    "incomplete",
+    "endometrium",
+    "myometrium"
+   ]
+  ],
+  "h": "Definition of ruptured uterus",
+  "e": "Ruptured uterus is abrupt tearing of the uterus, complete (all layers including peritoneum) or incomplete (endometrium and myometrium).",
+  "ea": "تمزق الرحم هو تمزق مفاجئ في الرحم، إما كامل (جميع الطبقات بما فيها الصفاق) أو غير كامل (يشمل بطانة الرحم وعضلة الرحم)."
+ },
+ {
+  "id": "ob312n6",
+  "t": "d",
+  "tp": "emd",
+  "q": "Define: Shoulder dystocia. (Exam 2026)",
+  "qa": "عرّف: عسر ولادة الكتف (Shoulder dystocia). (امتحان 2026)",
+  "rp": 2,
+  "a": "Defined as impaction of the anterior shoulder (and less commonly the posterior shoulder) following delivery of the vertex : Or Arrest of baby shoulder behind pubic bone",
+  "aa": "هو انحشار الكتف الأمامي (وأقل شيوعًا الكتف الخلفي) بعد ولادة قمة الرأس؛ أو توقف كتف الطفل خلف عظم العانة",
+  "kw": [
+   [
+    "shoulder",
+    "dystocia",
+    "impaction",
+    "anterior"
+   ],
+   [
+    "vertex",
+    "delivery"
+   ],
+   [
+    "pubic",
+    "bone"
+   ]
+  ],
+  "h": "Definition of shoulder dystocia",
+  "e": "Shoulder dystocia is impaction of the anterior shoulder after delivery of the vertex, or arrest of the baby's shoulder behind the pubic bone.",
+  "ea": "عسر ولادة الكتف هو انحشار الكتف الأمامي بعد ولادة قمة الرأس، أو توقف كتف الطفل خلف عظم العانة."
+ },
+ {
+  "id": "ob312n7",
+  "t": "d",
+  "tp": "emf",
+  "q": "Define: Cord prolapsed. (Exams 2021, 2022)",
+  "qa": "عرّف: تدلي الحبل السري (Cord prolapsed). (امتحانات 2021، 2022)",
+  "rp": 3,
+  "a": "It is descent of the cord into the vagina in front the presenting part after ROM",
+  "aa": "هو نزول الحبل السري إلى المهبل أمام الجزء المتقدم بعد تمزق الأغشية",
+  "kw": [
+   [
+    "cord",
+    "prolapse",
+    "descent",
+    "vagina"
+   ],
+   [
+    "presenting",
+    "part"
+   ],
+   [
+    "rupture",
+    "membrane"
+   ]
+  ],
+  "h": "Definition of cord prolapse",
+  "e": "Cord prolapse is descent of the cord into the vagina in front of the presenting part after rupture of the membranes.",
+  "ea": "تدلي الحبل السري هو نزول الحبل السري إلى المهبل أمام الجزء المتقدم بعد تمزق الأغشية."
+ },
+ {
+  "id": "ob312n8",
+  "t": "d",
+  "tp": "emf",
+  "q": "Define: Cord presentation. (Exams 2020, 2026)",
+  "qa": "عرّف: عرض الحبل السري (Cord presentation). (امتحانات 2020، 2026)",
+  "rp": 3,
+  "a": "is decent of the cord in front the presenting part before ROM",
+  "aa": "هو نزول الحبل السري أمام الجزء المتقدم قبل تمزق الأغشية",
+  "kw": [
+   [
+    "cord",
+    "presentation",
+    "descent"
+   ],
+   [
+    "presenting",
+    "part"
+   ],
+   [
+    "before",
+    "rupture",
+    "membrane"
+   ]
+  ],
+  "h": "Definition of cord presentation",
+  "e": "Cord presentation is descent of the cord in front of the presenting part before rupture of the membranes.",
+  "ea": "عرض الحبل السري هو نزول الحبل السري أمام الجزء المتقدم قبل تمزق الأغشية."
+ },
+ {
+  "id": "ob312n9",
+  "t": "c",
+  "tp": "emf",
+  "q": "Complete: Disadvantages of bearing down during first stage of labor ______, ______, ______, ______, ______. (Exam 2026)",
+  "qa": "أكمل: أضرار الدفع لأسفل أثناء المرحلة الأولى من الولادة ______، ______، ______، ______، ______. (امتحان 2026)",
+  "rp": 2,
+  "a": "1. Weakness of pelvic muscles; 2. Genital or cord prolapse; 3. Edema of the cervix; 4. Placental insufficiency; 5. Exhausted mother",
+  "aa": "1. ضعف عضلات الحوض؛ 2. تدلي الأعضاء التناسلية أو الحبل السري؛ 3. وذمة عنق الرحم؛ 4. قصور المشيمة؛ 5. إجهاد الأم",
+  "kw": [
+   [
+    "weakness",
+    "pelvic",
+    "muscle"
+   ],
+   [
+    "genital",
+    "cord",
+    "prolapse"
+   ],
+   [
+    "edema",
+    "cervix"
+   ],
+   [
+    "placental",
+    "insufficiency"
+   ],
+   [
+    "exhausted",
+    "mother"
+   ]
+  ],
+  "h": "Disadvantages of bearing down in the first stage",
+  "e": "Bearing down in the first stage causes weakness of pelvic muscles, genital or cord prolapse, cervical edema, placental insufficiency, and maternal exhaustion.",
+  "ea": "الدفع لأسفل في المرحلة الأولى يسبب ضعف عضلات الحوض، وتدلي الأعضاء التناسلية أو الحبل السري، ووذمة عنق الرحم، وقصور المشيمة، وإجهاد الأم."
+ },
+ {
+  "id": "ob312n11",
+  "t": "c",
+  "tp": "emd",
+  "q": "Complete: Risk factors of shoulder dystocia are ______, ______, ______, ______, ______, ______, ______, ______, ______, ______. (Exam 2022)",
+  "qa": "أكمل: عوامل خطر عسر ولادة الكتف هي ______، ______، ______، ______، ______، ______، ______، ______، ______، ______. (امتحان 2022)",
+  "rp": 2,
+  "a": "1. Post-term pregnancy; 2. High parity; 3. Previous history of shoulder dystocia; 4. Previous large babies; 5. Maternal obesity; 6. Maternal age over; 35. years; 7. Maternal diabetes and gestational; 8. Abnormal pelvic anatomy; 9. Fetal macrosomia diabetes",
+  "aa": "1. حمل بعد الموعد؛ 2. تعدد الولادات؛ 3. تاريخ سابق لعسر ولادة الكتف؛ 4. أطفال كبار سابقون؛ 5. سمنة الأم؛ 6. عمر الأم فوق 35 سنة؛ 7. سكري الأم وسكري الحمل؛ 8. تشوه تشريح الحوض؛ 9. عملقة الجنين",
+  "kw": [
+   [
+    "post-term",
+    "pregnancy"
+   ],
+   [
+    "high",
+    "parity"
+   ],
+   [
+    "previous",
+    "history",
+    "shoulder",
+    "dystocia"
+   ],
+   [
+    "previous",
+    "large",
+    "babies"
+   ],
+   [
+    "maternal",
+    "obesity"
+   ],
+   [
+    "maternal",
+    "age",
+    "35"
+   ],
+   [
+    "maternal",
+    "diabetes",
+    "gestational"
+   ],
+   [
+    "abnormal",
+    "pelvic",
+    "anatomy"
+   ],
+   [
+    "fetal",
+    "macrosomia"
+   ]
+  ],
+  "h": "Risk factors of shoulder dystocia",
+  "e": "Risk factors of shoulder dystocia include post-term pregnancy, high parity, previous shoulder dystocia or large babies, maternal obesity, age over 35, diabetes, abnormal pelvic anatomy, and fetal macrosomia.",
+  "ea": "تشمل عوامل خطر عسر ولادة الكتف الحمل بعد الموعد، وتعدد الولادات، والتاريخ السابق لعسر ولادة الكتف أو أطفال كبار، وسمنة الأم، وعمر الأم فوق 35 سنة، والسكري، وتشوه تشريح الحوض، وعملقة الجنين."
+ },
+ {
+  "id": "ob312n12",
+  "t": "c",
+  "tp": "emf",
+  "q": "Complete: Signs of fetal distress during labor are . / 120 ______, ______, ______, ______, ______, ______, ______, ______. (Exams 2023, 2024)",
+  "qa": "أكمل: علامات الضائقة الجنينية أثناء الولادة هي ______، ______، ______، ______، ______، ______، ______، ______. (امتحانات 2023، 2024)",
+  "rp": 3,
+  "a": "1. Passage of Meconium in cephalic presentation; 2. Bradycardia; decrease fetal heart rate less than; 120. b/min; 3. Tachycardia;increase fetal heart rate more than; 160. b/min; 4. Increased or decreased fetal movement; 5. Excessive formation of caput succedaneum; 6. Excessive formation of moulding",
+  "aa": "1. خروج العقي في المجيء الرأسي؛ 2. بطء القلب: انخفاض معدل ضربات قلب الجنين عن 120 نبضة/دقيقة؛ 3. تسارع القلب: زيادة معدل ضربات قلب الجنين عن 160 نبضة/دقيقة؛ 4. زيادة أو نقص حركة الجنين؛ 5. تكوّن مفرط لقبعة الولادة (caput succedaneum)؛ 6. تكوّن مفرط للتشكل (moulding)",
+  "kw": [
+   [
+    "meconium",
+    "cephalic",
+    "presentation"
+   ],
+   [
+    "bradycardia",
+    "fetal",
+    "heart",
+    "rate",
+    "120"
+   ],
+   [
+    "tachycardia",
+    "fetal",
+    "heart",
+    "rate",
+    "160"
+   ],
+   [
+    "fetal",
+    "movement"
+   ],
+   [
+    "caput",
+    "succedaneum"
+   ],
+   [
+    "moulding"
+   ]
+  ],
+  "h": "Signs of fetal distress during labor",
+  "e": "Signs of fetal distress include passage of meconium in cephalic presentation, bradycardia below 120 b/min, tachycardia above 160 b/min, changed fetal movement, and excessive caput succedaneum and moulding.",
+  "ea": "تشمل علامات الضائقة الجنينية خروج العقي في المجيء الرأسي، وبطء القلب أقل من 120 نبضة/دقيقة، وتسارع القلب أكثر من 160 نبضة/دقيقة، وتغير حركة الجنين، وتكوّن مفرط لقبعة الولادة والتشكل."
+ },
+ {
+  "id": "ob312n13",
+  "t": "c",
+  "tp": "emp",
+  "q": "Complete: Contraindications of vaginal examination include ______, ______, ______, ______, ______, ______.",
+  "qa": "أكمل: موانع الفحص المهبلي تشمل ______، ______، ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Antepartum hemorrhage; 2. Premature rupture of membranes; 3. Cord prolapse; 4. Urinary tract infection; 5. Previous history of abortion; 6. Obstructed labour",
+  "aa": "1. النزيف قبل الولادة؛ 2. تمزق الأغشية المبكر؛ 3. تدلي الحبل السري؛ 4. التهاب المسالك البولية؛ 5. تاريخ سابق للإجهاض؛ 6. الولادة المتعسرة",
+  "kw": [
+   [
+    "antepartum",
+    "hemorrhage"
+   ],
+   [
+    "premature",
+    "rupture",
+    "membrane"
+   ],
+   [
+    "cord",
+    "prolapse"
+   ],
+   [
+    "urinary",
+    "tract",
+    "infection"
+   ],
+   [
+    "previous",
+    "history",
+    "abortion"
+   ],
+   [
+    "obstructed",
+    "labour"
+   ]
+  ],
+  "h": "Contraindications of vaginal examination",
+  "e": "Vaginal examination is contraindicated in antepartum hemorrhage, premature rupture of membranes, cord prolapse, urinary tract infection, previous abortion, and obstructed labour.",
+  "ea": "يُمنع الفحص المهبلي في حالات النزيف قبل الولادة، وتمزق الأغشية المبكر، وتدلي الحبل السري، والتهاب المسالك البولية، والتاريخ السابق للإجهاض، والولادة المتعسرة."
+ },
+ {
+  "id": "ob312n14",
+  "t": "c",
+  "tp": "emm",
+  "q": "Complete: Dangers sings during fourth stage of labor are ______, ______, ______, ______.",
+  "qa": "أكمل: علامات الخطر أثناء المرحلة الرابعة من الولادة هي ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Sever perineal pain suggestive for haematoma formation; 2. Rapid pulse increases hypotension; 3. Sever headache hyperreflexia may precede eclampsia; 4. Distended bladder often visible will lead to enhanced uterine bleeding, catheterization for retention when necessary",
+  "aa": "1. ألم شديد في العجان يوحي بتكوّن ورم دموي؛ 2. نبض سريع مع انخفاض ضغط الدم؛ 3. صداع شديد وزيادة المنعكسات قد تسبق تسمم الحمل؛ 4. مثانة منتفخة غالبًا ما تكون ظاهرة وتؤدي إلى زيادة نزيف الرحم، ويُركَّب قسطرة عند الاحتباس عند الضرورة",
+  "kw": [
+   [
+    "severe",
+    "perineal",
+    "pain",
+    "haematoma"
+   ],
+   [
+    "rapid",
+    "pulse",
+    "hypotension"
+   ],
+   [
+    "severe",
+    "headache",
+    "hyperreflexia",
+    "eclampsia"
+   ],
+   [
+    "distended",
+    "bladder",
+    "uterine",
+    "bleeding",
+    "catheterization"
+   ]
+  ],
+  "h": "Danger signs during the fourth stage of labor",
+  "e": "Danger signs in the fourth stage are severe perineal pain suggesting haematoma, rapid pulse with hypotension, severe headache with hyperreflexia preceding eclampsia, and a distended bladder causing increased uterine bleeding.",
+  "ea": "علامات الخطر في المرحلة الرابعة هي ألم شديد في العجان يوحي بورم دموي، ونبض سريع مع انخفاض الضغط، وصداع شديد مع زيادة المنعكسات قد يسبق تسمم الحمل، ومثانة منتفخة تزيد نزيف الرحم."
+ },
+ {
+  "id": "ob312n15",
+  "t": "c",
+  "tp": "emm",
+  "q": "Complete: Signs of maternal distress during first stage of labor ______, ______, ______, ______, ______, ______, ______, ______.",
+  "qa": "أكمل: علامات الضائقة الأمومية أثناء المرحلة الأولى من الولادة ______، ______، ______، ______، ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Flushing of face; 2. Elevating pulse rate; 3. Epigastric pain; 4. Excessive respiration; 5. Elevation of the temperature 38o C; 6. Dark vomiting; 7. Headache; 8. Appearance of ketone bodies in urine",
+  "aa": "1. احمرار الوجه؛ 2. ارتفاع معدل النبض؛ 3. ألم في أعلى البطن؛ 4. تنفس مفرط؛ 5. ارتفاع درجة الحرارة إلى 38 درجة مئوية؛ 6. قيء داكن؛ 7. صداع؛ 8. ظهور أجسام كيتونية في البول",
+  "kw": [
+   [
+    "flushing",
+    "face"
+   ],
+   [
+    "elevating",
+    "pulse",
+    "rate"
+   ],
+   [
+    "epigastric",
+    "pain"
+   ],
+   [
+    "excessive",
+    "respiration"
+   ],
+   [
+    "elevation",
+    "temperature",
+    "38"
+   ],
+   [
+    "dark",
+    "vomiting"
+   ],
+   [
+    "headache"
+   ],
+   [
+    "ketone",
+    "bodies",
+    "urine"
+   ]
+  ],
+  "h": "Signs of maternal distress in the first stage",
+  "e": "Signs of maternal distress in the first stage include flushing of the face, rising pulse, epigastric pain, excessive respiration, temperature of 38°C, dark vomiting, headache, and ketone bodies in the urine.",
+  "ea": "تشمل علامات الضائقة الأمومية في المرحلة الأولى احمرار الوجه، وارتفاع النبض، وألم أعلى البطن، وتنفسًا مفرطًا، وحرارة 38 درجة مئوية، وقيئًا داكنًا، وصداعًا، وظهور أجسام كيتونية في البول."
+ },
+ {
+  "id": "ob312n16",
+  "t": "c",
+  "tp": "emm",
+  "q": "Complete: Causes of ruptured uterus ______, ______, ______, ______, ______, ______.",
+  "qa": "أكمل: أسباب تمزق الرحم ______، ______، ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Over distension of uterus; 2. Hypertonic contraction; 3. Obstructed labor; 4. Grand multipara; 5. Abdominal trauma; 6. Trauma with obstetric instruments",
+  "aa": "1. تمدد مفرط للرحم؛ 2. انقباضات مفرطة التوتر؛ 3. الولادة المتعسرة؛ 4. كثرة الولادات (grand multipara)؛ 5. صدمة بطنية؛ 6. صدمة بأدوات التوليد",
+  "kw": [
+   [
+    "over",
+    "distension",
+    "uterus"
+   ],
+   [
+    "hypertonic",
+    "contraction"
+   ],
+   [
+    "obstructed",
+    "labor"
+   ],
+   [
+    "grand",
+    "multipara"
+   ],
+   [
+    "abdominal",
+    "trauma"
+   ],
+   [
+    "trauma",
+    "obstetric",
+    "instrument"
+   ]
+  ],
+  "h": "Causes of ruptured uterus",
+  "e": "Causes of ruptured uterus are over-distension of the uterus, hypertonic contractions, obstructed labor, grand multiparity, abdominal trauma, and trauma with obstetric instruments.",
+  "ea": "أسباب تمزق الرحم هي التمدد المفرط للرحم، والانقباضات مفرطة التوتر، والولادة المتعسرة، وكثرة الولادات، والصدمة البطنية، والصدمة بأدوات التوليد."
+ },
+ {
+  "id": "ob312n17",
+  "t": "c",
+  "tp": "emm",
+  "q": "Complete: list maternal emergencies ______, ______, ______, ______, ______, ______, ______, ______.",
+  "qa": "أكمل: اذكر الطوارئ الأمومية ______، ______، ______، ______، ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Late vaginal bleeding; 2. Severe preeclampsia; 3. Obstructed labor; 4. Maternal distress; 5. Rupture uterus; 6. Premature rupture of membrane; 7. Shock; 8. Shoulder dystocia",
+  "aa": "1. النزيف المهبلي المتأخر؛ 2. تسمم الحمل الشديد؛ 3. الولادة المتعسرة؛ 4. الضائقة الأمومية؛ 5. تمزق الرحم؛ 6. تمزق الأغشية المبكر؛ 7. الصدمة؛ 8. عسر ولادة الكتف",
+  "kw": [
+   [
+    "late",
+    "vaginal",
+    "bleeding"
+   ],
+   [
+    "severe",
+    "preeclampsia"
+   ],
+   [
+    "obstructed",
+    "labor"
+   ],
+   [
+    "maternal",
+    "distress"
+   ],
+   [
+    "rupture",
+    "uterus"
+   ],
+   [
+    "premature",
+    "rupture",
+    "membrane"
+   ],
+   [
+    "shock"
+   ],
+   [
+    "shoulder",
+    "dystocia"
+   ]
+  ],
+  "h": "List of maternal emergencies",
+  "e": "Maternal emergencies include late vaginal bleeding, severe preeclampsia, obstructed labor, maternal distress, ruptured uterus, premature rupture of membranes, shock, and shoulder dystocia.",
+  "ea": "تشمل الطوارئ الأمومية النزيف المهبلي المتأخر، وتسمم الحمل الشديد، والولادة المتعسرة، والضائقة الأمومية، وتمزق الرحم، وتمزق الأغشية المبكر، والصدمة، وعسر ولادة الكتف."
+ },
+ {
+  "id": "ob312n18",
+  "t": "c",
+  "tp": "emp",
+  "q": "Complete: causes of PROM ______, ______, ______, ______.",
+  "qa": "أكمل: أسباب تمزق الأغشية المبكر (PROM) ______، ______، ______، ______.",
+  "rp": 1,
+  "a": "1. Malpresentation; 2. Possible weak areas in the; 3. Infection membranes; 4. Incompetent cervix",
+  "aa": "1. المجيء غير الطبيعي؛ 2. وجود مناطق ضعيفة في الأغشية؛ 3. العدوى؛ 4. قصور عنق الرحم",
+  "kw": [
+   [
+    "malpresentation"
+   ],
+   [
+    "weak",
+    "areas",
+    "membrane"
+   ],
+   [
+    "infection"
+   ],
+   [
+    "incompetent",
+    "cervix"
+   ]
+  ],
+  "h": "Causes of premature rupture of membranes",
+  "e": "Causes of PROM are malpresentation, weak areas in the membranes, infection, and incompetent cervix.",
+  "ea": "أسباب تمزق الأغشية المبكر هي المجيء غير الطبيعي، ووجود مناطق ضعيفة في الأغشية، والعدوى، وقصور عنق الرحم."
+ },
+ {
+  "id": "ob312n19",
+  "t": "m",
+  "tp": "emm",
+  "q": "All are Signs of maternal distress except (Exam 2025)",
+  "qa": "كل ما يلي من علامات الضائقة الأمومية ما عدا (امتحان 2025)",
+  "rp": 2,
+  "o": [
+   "Increase heart rate",
+   "Dehydration",
+   "Elevated respiratory rate",
+   "Anemia"
+  ],
+  "oa": [
+   "زيادة معدل ضربات القلب",
+   "الجفاف",
+   "ارتفاع معدل التنفس",
+   "فقر الدم (الأنيميا)"
+  ],
+  "c": 3,
+  "e": "The correct answer is anemia, because it is not a sign of maternal distress; increased heart rate, dehydration, and elevated respiratory rate are.",
+  "ea": "الإجابة الصحيحة هي فقر الدم (الأنيميا)، لأنها ليست من علامات الضائقة الأمومية، بينما زيادة ضربات القلب والجفاف وارتفاع معدل التنفس من علاماتها."
+ },
+ {
+  "id": "ob312n20",
+  "t": "m",
+  "tp": "emf",
+  "q": "The color of amniotic fluid in severe fetal distress is (Exam 2025)",
+  "qa": "لون السائل الأمنيوسي في حالة الضائقة الجنينية الشديدة هو (امتحان 2025)",
+  "rp": 2,
+  "o": [
+   "Clear pale straw color",
+   "Yellow color",
+   "Dark green color (meconium-stained)",
+   "None"
+  ],
+  "oa": [
+   "لون شفاف مائل إلى القش الباهت",
+   "لون أصفر",
+   "لون أخضر داكن (ملوث بالعقي)",
+   "لا شيء مما سبق"
+  ],
+  "c": 2,
+  "e": "The correct answer is dark green color (meconium-stained), because passage of meconium in severe fetal distress stains the amniotic fluid dark green.",
+  "ea": "الإجابة الصحيحة هي اللون الأخضر الداكن (الملوث بالعقي)، لأن خروج العقي في الضائقة الجنينية الشديدة يصبغ السائل الأمنيوسي بالأخضر الداكن."
+ },
+ {
+  "id": "ob312n21",
+  "t": "m",
+  "tp": "emp",
+  "q": "Causes of premature rupture of membranes (PROM) include (Exam 2020)",
+  "qa": "أسباب تمزق الأغشية المبكر (PROM) تشمل (امتحان 2020)",
+  "rp": 2,
+  "o": [
+   "Incompetent cervix",
+   "Malpresentation",
+   "Infection",
+   "All of the above"
+  ],
+  "oa": [
+   "قصور عنق الرحم",
+   "المجيء غير الطبيعي",
+   "العدوى",
+   "كل ما سبق"
+  ],
+  "c": 3,
+  "e": "The correct answer is all of the above: incompetent cervix, malpresentation, and infection are all causes of PROM.",
+  "ea": "الإجابة الصحيحة هي كل ما سبق: فقصور عنق الرحم والمجيء غير الطبيعي والعدوى كلها من أسباب تمزق الأغشية المبكر."
+ },
+ {
+  "id": "ob312n22",
+  "t": "m",
+  "tp": "emm",
+  "q": "Maternal obstetric emergencies include (Exam 2020)",
+  "qa": "الطوارئ التوليدية الأمومية تشمل (امتحان 2020)",
+  "rp": 2,
+  "o": [
+   "Late vaginal bleeding",
+   "Cord prolapse and cord presentation",
+   "Ruptured uterus",
+   "A&C"
+  ],
+  "oa": [
+   "النزيف المهبلي المتأخر",
+   "تدلي الحبل السري وعرض الحبل السري",
+   "تمزق الرحم",
+   "أ وَ ج"
+  ],
+  "c": 3,
+  "e": "The correct answer is A&C: late vaginal bleeding and ruptured uterus are maternal obstetric emergencies.",
+  "ea": "الإجابة الصحيحة هي أ وَ ج: فالنزيف المهبلي المتأخر وتمزق الرحم من الطوارئ التوليدية الأمومية."
+ },
+ {
+  "id": "ob312n23",
+  "t": "t",
+  "tp": "emm",
+  "q": "The golden rules is used in case of obstetric emergency",
+  "qa": "تُستخدم القواعد الذهبية في حالة الطارئ التوليدي",
+  "rp": 1,
+  "v": true,
+  "e": "True: the golden rules are applied in obstetric emergencies to guide rapid, life-saving management.",
+  "ea": "صح: تُطبَّق القواعد الذهبية في الطوارئ التوليدية لتوجيه التدبير السريع المنقذ للحياة."
+ },
+ {
+  "id": "ob312n24",
+  "t": "t",
+  "tp": "emp",
+  "q": "During labor, the ideal time for rupture of membranes is the end of the first stage",
+  "qa": "أثناء الولادة، الوقت المثالي لتمزق الأغشية هو نهاية المرحلة الأولى",
+  "rp": 1,
+  "v": false,
+  "e": "False: the ideal time for rupture of membranes is at full dilatation of the cervix, not simply at the end of the first stage.",
+  "ea": "خطأ: الوقت المثالي لتمزق الأغشية هو عند اكتمال اتساع عنق الرحم، وليس مجرد نهاية المرحلة الأولى."
+ },
+ {
+  "id": "ob312n25",
+  "t": "t",
+  "tp": "emf",
+  "q": "Passage of meconium in the amniotic fluid of laboring woman with cephalic presentation indicates fetal distress (Exam 2026)",
+  "qa": "خروج العقي في السائل الأمنيوسي لسيدة في الولادة ذات مجيء رأسي يدل على ضائقة جنينية (امتحان 2026)",
+  "rp": 2,
+  "v": true,
+  "e": "True: meconium in the amniotic fluid with a cephalic presentation is a sign of fetal distress.",
+  "ea": "صح: خروج العقي في السائل الأمنيوسي مع المجيء الرأسي من علامات الضائقة الجنينية."
+ },
+ {
+  "id": "ob312n26",
+  "t": "t",
+  "tp": "emm",
+  "q": "P.V. should be avoided in a woman with bleeding (Exam 2024)",
+  "qa": "يجب تجنب الفحص المهبلي (P.V.) في السيدة التي تعاني من نزيف (امتحان 2024)",
+  "rp": 2,
+  "v": true,
+  "e": "True: vaginal examination should be avoided in a woman with bleeding, as in antepartum hemorrhage, to prevent worsening the bleeding.",
+  "ea": "صح: يجب تجنب الفحص المهبلي في السيدة التي تعاني من نزيف، كما في النزيف قبل الولادة، حتى لا يزداد النزيف سوءًا."
+ },
+ {
+  "id": "ob312n27",
+  "t": "t",
+  "tp": "emm",
+  "q": "Ruptured uterus It means abrupt tearing of the uterus (Exams 2022, 2023)",
+  "qa": "تمزق الرحم يعني تمزقًا مفاجئًا في الرحم (امتحانات 2022، 2023)",
+  "rp": 3,
+  "v": true,
+  "e": "True: ruptured uterus means abrupt tearing of the uterus, complete or incomplete.",
+  "ea": "صح: تمزق الرحم يعني تمزقًا مفاجئًا في الرحم، سواء كان كاملًا أو غير كامل."
+ },
+ {
+  "id": "ob312n28",
+  "t": "t",
+  "tp": "emf",
+  "q": "Signs of fetal distress include epigastric pain (Exam 2021)",
+  "qa": "تشمل علامات الضائقة الجنينية ألم أعلى البطن (امتحان 2021)",
+  "rp": 2,
+  "v": false,
+  "e": "False: epigastric pain is a sign of maternal distress, not fetal distress.",
+  "ea": "خطأ: ألم أعلى البطن من علامات الضائقة الأمومية وليس الضائقة الجنينية."
+ },
+ {
+  "id": "ob312n29",
+  "t": "t",
+  "tp": "emd",
+  "q": "Gestational diabetes may lead to macrosomia which increases the risk of shoulder dystocia (Exam 2023)",
+  "qa": "قد يؤدي سكري الحمل إلى عملقة الجنين مما يزيد خطر عسر ولادة الكتف (امتحان 2023)",
+  "rp": 2,
+  "v": true,
+  "e": "True: gestational diabetes can cause fetal macrosomia, which is a risk factor for shoulder dystocia.",
+  "ea": "صح: قد يسبب سكري الحمل عملقة الجنين، وهي من عوامل خطر عسر ولادة الكتف."
+ },
+ {
+  "id": "ob312n30",
+  "t": "t",
+  "tp": "emf",
+  "q": "In labor, frank meconium may indicate a breech presentation (or fetal distress) (Exam 2019)",
+  "qa": "أثناء الولادة، قد يدل العقي الصريح على مجيء مقعدي (أو ضائقة جنينية) (امتحان 2019)",
+  "rp": 2,
+  "v": true,
+  "e": "True: frank meconium in labor may indicate a breech presentation or fetal distress.",
+  "ea": "صح: قد يدل العقي الصريح أثناء الولادة على مجيء مقعدي أو على ضائقة جنينية."
+ },
+ {
+  "id": "ob312n31",
+  "t": "s",
+  "tp": "emp",
+  "q": "Give a short account about: Criteria of second stage of labor: OR signs ,2. (Exam 2019)",
+  "qa": "اكتب باختصار عن: معايير المرحلة الثانية من الولادة أو علاماتها. (امتحان 2019)",
+  "rp": 2,
+  "a": "1. Full dilatation, complete effacement; 2. Strong uterine contraction; 3. Spontaneous rupture of membranes of cervix; 4. Urge to bear down; 5. Appearance of presenting part from; 6. Plugging of perineum the vulva; 7. Flushing of the face; 8. Changing in woman voice begin to cry",
+  "aa": "1. اتساع كامل وطمس كامل لعنق الرحم؛ 2. انقباضات رحمية قوية؛ 3. تمزق تلقائي للأغشية؛ 4. الرغبة في الدفع لأسفل؛ 5. ظهور الجزء المتقدم من فتحة المهبل؛ 6. انتفاخ العجان؛ 7. احمرار الوجه؛ 8. تغير صوت السيدة وبدء البكاء",
+  "kw": [
+   [
+    "full",
+    "dilatation",
+    "effacement",
+    "cervix"
+   ],
+   [
+    "strong",
+    "uterine",
+    "contraction"
+   ],
+   [
+    "spontaneous",
+    "rupture",
+    "membrane"
+   ],
+   [
+    "urge",
+    "bear",
+    "down"
+   ],
+   [
+    "presenting",
+    "part",
+    "vulva"
+   ],
+   [
+    "perineum",
+    "bulging"
+   ],
+   [
+    "flushing",
+    "face"
+   ],
+   [
+    "voice",
+    "cry"
+   ]
+  ],
+  "h": "Criteria and signs of the second stage of labor",
+  "e": "The second stage is recognized by full dilatation and effacement, strong contractions, spontaneous rupture of membranes, the urge to bear down, appearance of the presenting part, bulging of the perineum, flushing of the face, and a change in the woman's voice.",
+  "ea": "تُعرف المرحلة الثانية بالاتساع الكامل وطمس عنق الرحم، والانقباضات القوية، والتمزق التلقائي للأغشية، والرغبة في الدفع، وظهور الجزء المتقدم، وانتفاخ العجان، واحمرار الوجه، وتغير صوت السيدة."
+ },
+ {
+  "id": "ob312n32",
+  "t": "s",
+  "tp": "emm",
+  "q": "Give a short account about: Nursing management of shock. (Exam 2024)",
+  "qa": "اكتب باختصار عن: التدبير التمريضي للصدمة. (امتحان 2024)",
+  "rp": 2,
+  "a": "1. Anti-shock measures (oxygen mask, one or more IV lines; 2. Monitor vital signs (pulse, blood pressure, respiration, to restore circulation, drug therapy, antibiotics & temperature) sedatives); 3. Turn the woman onto her side to minimize the risk of; 4. Keep the woman warm aspiration; 5. Elevate the legs to increase return of blood to the heart; 6. Rapidly infuse IV fluids initially in the first hour; 7. Administer antibiotics & sedatives; 8. Finally determine the cause of shock (bleeding, infection) after the woman is stabilized",
+  "aa": "1. إجراءات مكافحة الصدمة (قناع أكسجين، وخط وريدي أو أكثر لاستعادة الدوران، والعلاج الدوائي)؛ 2. مراقبة العلامات الحيوية (النبض، وضغط الدم، والتنفس، ودرجة الحرارة)؛ 3. وضع السيدة على جانبها لتقليل خطر الشفط؛ 4. تدفئة السيدة؛ 5. رفع الساقين لزيادة عودة الدم إلى القلب؛ 6. إعطاء السوائل الوريدية بسرعة في الساعة الأولى؛ 7. إعطاء المضادات الحيوية والمهدئات؛ 8. أخيرًا تحديد سبب الصدمة (نزيف، عدوى) بعد استقرار حالة السيدة",
+  "kw": [
+   [
+    "anti-shock",
+    "oxygen",
+    "iv",
+    "line"
+   ],
+   [
+    "monitor",
+    "vital",
+    "signs",
+    "pulse",
+    "blood",
+    "pressure"
+   ],
+   [
+    "side",
+    "position",
+    "aspiration"
+   ],
+   [
+    "keep",
+    "warm"
+   ],
+   [
+    "elevate",
+    "legs",
+    "blood",
+    "return"
+   ],
+   [
+    "rapid",
+    "iv",
+    "fluid"
+   ],
+   [
+    "antibiotic",
+    "sedative"
+   ],
+   [
+    "determine",
+    "cause",
+    "shock",
+    "bleeding",
+    "infection"
+   ]
+  ],
+  "h": "Nursing management of shock",
+  "e": "Nursing management of shock includes anti-shock measures, monitoring vital signs, positioning the woman on her side, keeping her warm, elevating the legs, rapid IV fluids, antibiotics and sedatives, and finally determining the cause once she is stabilized.",
+  "ea": "يشمل التدبير التمريضي للصدمة إجراءات مكافحة الصدمة، ومراقبة العلامات الحيوية، ووضع السيدة على جانبها، وتدفئتها، ورفع ساقيها، وإعطاء السوائل الوريدية بسرعة، والمضادات الحيوية والمهدئات، ثم تحديد سبب الصدمة بعد استقرارها."
+ },
+ {
+  "id": "ob312n33",
+  "t": "s",
+  "tp": "emp",
+  "q": "Give a short account about: Relive measures during fourth stage of labor.",
+  "qa": "اكتب باختصار عن: إجراءات تخفيف الألم أثناء المرحلة الرابعة من الولادة.",
+  "rp": 1,
+  "a": "1. Icepacks; 2. Apply an ice pack to the perineum promptly after vaginal birth to reduce edema and limit hematoma formation; 3. Analgesia; 4. The nurse should encourage the woman to take analgesics on a regular schedule to stay ahead of both perineal and after pain discomfort Regular; 5. Massage, abdominal effleurage, breathing exercise; 6. Warmth; 7. A warm blanket shortens the chill common after birth. A; 8. Encourage the mother take warm fluids initially portable radiant warmer provides warmth to both the mother and infant; 9. Voiding; 10. Encourage the mother to empty her bladder;urination reduces the severity of after pains because the uterus contracts most effectively; 11. Psychological support",
+  "aa": "1. كمادات الثلج؛ 2. وضع كمادة ثلج على العجان فور الولادة المهبلية لتقليل الوذمة والحد من تكوّن الورم الدموي؛ 3. المسكنات؛ 4. تشجيع السيدة على تناول المسكنات بانتظام للسيطرة على ألم العجان وآلام ما بعد الولادة؛ 5. التدليك، والمسح البطني، وتمارين التنفس؛ 6. الدفء؛ 7. بطانية دافئة تقصر مدة القشعريرة الشائعة بعد الولادة، كما يوفر جهاز التدفئة المشع المحمول الدفء للأم والطفل؛ 8. تشجيع الأم على تناول سوائل دافئة في البداية؛ 9. التبول؛ 10. تشجيع الأم على إفراغ مثانتها، فالتبول يقلل شدة آلام ما بعد الولادة لأن الرحم ينقبض بكفاءة أكبر؛ 11. الدعم النفسي",
+  "kw": [
+   [
+    "ice",
+    "pack",
+    "perineum",
+    "edema",
+    "hematoma"
+   ],
+   [
+    "analgesia",
+    "regular",
+    "schedule"
+   ],
+   [
+    "massage",
+    "effleurage",
+    "breathing"
+   ],
+   [
+    "warmth",
+    "blanket",
+    "radiant",
+    "warmer"
+   ],
+   [
+    "warm",
+    "fluid"
+   ],
+   [
+    "voiding",
+    "bladder",
+    "after",
+    "pain"
+   ],
+   [
+    "psychological",
+    "support"
+   ]
+  ],
+  "h": "Relief measures during the fourth stage of labor",
+  "e": "Relief measures in the fourth stage include ice packs, regular analgesia, massage and breathing exercises, warmth, warm fluids, encouraging voiding, and psychological support.",
+  "ea": "تشمل إجراءات التخفيف في المرحلة الرابعة كمادات الثلج، والمسكنات المنتظمة، والتدليك وتمارين التنفس، والدفء، والسوائل الدافئة، وتشجيع التبول، والدعم النفسي."
+ },
+ {
+  "id": "ob312n34",
+  "t": "s",
+  "tp": "emp",
+  "q": "Give a short account about: Nursing role during fourth stage of labor.",
+  "qa": "اكتب باختصار عن: دور التمريض أثناء المرحلة الرابعة من الولادة.",
+  "rp": 1,
+  "a": "1. Observation: should be provided to mother and newborn,; 2. Maternal for the following; 3. Vital signs; should be assessed every; 4. Uterus; Assess the firmness, height, and positioning of the first hour uterine fundus; 5. Lochia; assess the amount, color and Oder of lochia; 6. Perineal and Labial Areas. Observe these areas for hematoma formation using REEDA scale; 7. Newborn; 8. The nurse should observe VS, reflexes, cord, defecation/urination, skin color of the newborn; 9. Comfort measures; 10. Position: The mother is allowed to sleep in any comfortable position, prone position or either lateral positions should be encouraged in order to facilitate involution and to help drainage of lochia; 11. Hygienic measures; 12. Clean the vulva and perineal area with warm water and antiseptic solution, this area must be kept clean and dry and free from infection; 13. Breast care should be done before and after feeding; 14. Instruct the mother how to care an episiotomy; 15. minutes in the; 15. Avoid touching the open wound to avoid infection; 16. Cold packs to the perineum to decrease swelling; 17. Don't sit in a warm bath three or four times a day after; 18. Apply a topical spray to the perineum to relieve pain perineal care to soothe the perineum & cleanse the wound; 19. Sit on a pillow or inflatable ring to avoid pain; 20. Walking can be good exercise to increase blood flow & speed healing; 21. Promoting early family attachment; 22. Ideal time at one hour after birth; 23. Provide privacy when parents observe their baby; 24. Put the baby in the parent‘s arm; 25. Encourage the breast-feeding; 26. Consider cultural especially",
+  "aa": "1. الملاحظة: تُقدَّم للأم والمولود؛ 2. الأم: العلامات الحيوية (تُقاس كل 15 دقيقة في الساعة الأولى)؛ 3. الرحم: تقييم صلابة قاع الرحم وارتفاعه وموضعه؛ 4. الهلابة (Lochia): تقييم كميتها ولونها ورائحتها؛ 5. منطقة العجان والشفرين: ملاحظتها لاكتشاف تكوّن ورم دموي باستخدام مقياس REEDA؛ 6. المولود: ملاحظة العلامات الحيوية وردود الأفعال والحبل السري والتبرز والتبول ولون الجلد؛ 7. إجراءات الراحة؛ 8. الوضع: يُسمح للأم بالنوم في أي وضع مريح، ويُشجَّع الوضع على البطن أو على أحد الجانبين لتسهيل انكماش الرحم وتصريف الهلابة؛ 9. الإجراءات الصحية؛ 10. تنظيف الفرج ومنطقة العجان بالماء الدافئ ومحلول مطهر، والحفاظ على نظافة المنطقة وجفافها وخلوها من العدوى؛ 11. العناية بالثدي قبل الرضاعة وبعدها؛ 12. تعليم الأم كيفية العناية بشق العجان؛ 13. تجنب لمس الجرح المفتوح لمنع العدوى؛ 14. كمادات باردة على العجان لتقليل التورم؛ 15. الجلوس في حمام دافئ (مغطس) ثلاث أو أربع مرات يوميًا بعد العناية بالعجان لتهدئة العجان وتنظيف الجرح؛ 16. وضع بخاخ موضعي على العجان لتخفيف الألم؛ 17. الجلوس على وسادة أو حلقة قابلة للنفخ لتجنب الألم؛ 18. المشي تمرين جيد لزيادة تدفق الدم وتسريع الشفاء؛ 19. تعزيز الترابط الأسري المبكر؛ 20. الوقت المثالي بعد ساعة من الولادة؛ 21. توفير الخصوصية عندما يراقب الوالدان طفلهما؛ 22. وضع الطفل في ذراعي الوالدين؛ 23. تشجيع الرضاعة الطبيعية؛ 24. مراعاة الجوانب الثقافية",
+  "kw": [
+   [
+    "observation",
+    "mother",
+    "newborn"
+   ],
+   [
+    "vital",
+    "signs"
+   ],
+   [
+    "uterus",
+    "fundus",
+    "firmness"
+   ],
+   [
+    "lochia",
+    "amount",
+    "color",
+    "odor"
+   ],
+   [
+    "perineal",
+    "hematoma",
+    "reeda"
+   ],
+   [
+    "newborn",
+    "vital",
+    "signs",
+    "reflex",
+    "cord"
+   ],
+   [
+    "comfort",
+    "measure"
+   ],
+   [
+    "position",
+    "prone",
+    "lateral",
+    "involution"
+   ],
+   [
+    "hygienic",
+    "measure",
+    "vulva",
+    "perineum"
+   ],
+   [
+    "breast",
+    "care"
+   ],
+   [
+    "episiotomy",
+    "care"
+   ],
+   [
+    "cold",
+    "pack",
+    "perineum"
+   ],
+   [
+    "warm",
+    "bath",
+    "sitz"
+   ],
+   [
+    "pillow",
+    "ring"
+   ],
+   [
+    "walking",
+    "blood",
+    "flow",
+    "healing"
+   ],
+   [
+    "family",
+    "attachment"
+   ],
+   [
+    "breastfeeding"
+   ],
+   [
+    "cultural"
+   ]
+  ],
+  "h": "Nursing role during the fourth stage of labor",
+  "e": "The nursing role in the fourth stage covers observation of mother and newborn, comfort measures, positioning, hygienic and episiotomy care, and promoting early family attachment and breastfeeding.",
+  "ea": "يشمل دور التمريض في المرحلة الرابعة ملاحظة الأم والمولود، وإجراءات الراحة، والوضعية، والعناية الصحية وبشق العجان، وتعزيز الترابط الأسري المبكر والرضاعة الطبيعية."
+ },
+ {
+  "id": "ob312n35",
+  "t": "s",
+  "tp": "emf",
+  "q": "Give a short account about: Nursing management during 2nd stage of labor. (Exam 2025)",
+  "qa": "اكتب باختصار عن: التدبير التمريضي أثناء المرحلة الثانية من الولادة. (امتحان 2025)",
+  "rp": 2,
+  "a": "1. It includes the following actions; 2. Preparation: (Place, attendant & mother)): (; 3. Observation: V.S, UC, FHR, FD; 4. Assist doctor during delivery; 5. Documentation; 6. Preparation: Prepare the equipment & preparation of attendant Prepare the mother: This is through; 7. Transfer her to the delivery room; 8. Put her in lithotomy position as through this position; 9. Empty the bladder; 10. Perineal care; 11. Apply a sterile pad; 12. Drape the woman; 13. Help the mother to push down with each contraction; 14. Observation of the mother and the fetus through until vertex crown; 15. Check the F.H.S after every contraction. F.H.S; 16. Take Bp every ¼ hour and if signs of exertion appears; 17. Check pulse every other contraction; 18. Observe for bleeding; 19. Watch for passage of meconium in non breech; 20. Assist doctor during delivery presentation; 21. Aid the flexion of the head by pressing occiput toward; 22. Help the doctor during episiotomy the perineum as the mother bears down during contraction with the other hand support the perineum during contraction to decrease incidence of laceration",
+  "aa": "1. يشمل الإجراءات التالية؛ 2. التحضير: (المكان، والطاقم، والأم)؛ 3. الملاحظة: العلامات الحيوية، والانقباضات الرحمية، ومعدل ضربات قلب الجنين، والضائقة الجنينية؛ 4. مساعدة الطبيب أثناء الولادة؛ 5. التوثيق؛ 6. التحضير: تجهيز المعدات وتجهيز الطاقم؛ 7. تجهيز الأم من خلال: نقلها إلى غرفة الولادة؛ 8. وضعها في وضعية بضع الحصاة (lithotomy)؛ 9. إفراغ المثانة؛ 10. العناية بالعجان؛ 11. وضع فوطة معقمة؛ 12. تغطية السيدة؛ 13. مساعدة الأم على الدفع مع كل انقباضة؛ 14. ملاحظة الأم والجنين حتى تتويج قمة الرأس؛ 15. فحص معدل ضربات قلب الجنين بعد كل انقباضة؛ 16. قياس ضغط الدم كل ربع ساعة، وإذا ظهرت علامات إجهاد؛ 17. فحص النبض كل انقباضة أخرى؛ 18. ملاحظة النزيف؛ 19. مراقبة خروج العقي في غير المجيء المقعدي؛ 20. مساعدة الطبيب أثناء الولادة؛ 21. المساعدة في ثني الرأس بالضغط على مؤخرة الرأس نحو العجان بينما تدفع الأم أثناء الانقباضة، وباليد الأخرى دعم العجان أثناء الانقباضة لتقليل حدوث التمزق؛ 22. مساعدة الطبيب أثناء شق العجان",
+  "kw": [
+   [
+    "preparation",
+    "place",
+    "attendant",
+    "mother"
+   ],
+   [
+    "observation",
+    "vital",
+    "signs",
+    "uterine",
+    "contraction",
+    "fetal",
+    "heart"
+   ],
+   [
+    "assist",
+    "doctor",
+    "delivery"
+   ],
+   [
+    "documentation"
+   ],
+   [
+    "equipment",
+    "preparation"
+   ],
+   [
+    "transfer",
+    "delivery",
+    "room"
+   ],
+   [
+    "lithotomy",
+    "position"
+   ],
+   [
+    "empty",
+    "bladder"
+   ],
+   [
+    "perineal",
+    "care"
+   ],
+   [
+    "sterile",
+    "pad"
+   ],
+   [
+    "push",
+    "contraction"
+   ],
+   [
+    "fetal",
+    "heart",
+    "rate"
+   ],
+   [
+    "blood",
+    "pressure"
+   ],
+   [
+    "pulse"
+   ],
+   [
+    "bleeding"
+   ],
+   [
+    "meconium"
+   ],
+   [
+    "flexion",
+    "head",
+    "occiput",
+    "perineum"
+   ],
+   [
+    "episiotomy"
+   ]
+  ],
+  "h": "Nursing management during the second stage of labor",
+  "e": "Nursing management in the second stage includes preparation of place, attendant and mother, observation of mother and fetus, assisting the doctor during delivery and episiotomy, and documentation.",
+  "ea": "يشمل التدبير التمريضي في المرحلة الثانية تجهيز المكان والطاقم والأم، وملاحظة الأم والجنين، ومساعدة الطبيب أثناء الولادة وشق العجان، والتوثيق."
+ },
+ {
+  "id": "ob312n36",
+  "t": "c",
+  "tp": "emd",
+  "q": "Complete: Shoulder dystocia is ______",
+  "qa": "أكمل: عسر ولادة الكتف هو ______",
+  "rp": 1,
+  "a": "Is impaction of the anterior shoulder following delivery of the vertex",
+  "aa": "انحشار الكتف الأمامي بعد ولادة قمة الرأس",
+  "kw": [
+   [
+    "shoulder",
+    "dystocia",
+    "impaction",
+    "anterior",
+    "shoulder"
+   ],
+   [
+    "vertex",
+    "delivery"
+   ]
+  ],
+  "h": "Definition of shoulder dystocia",
+  "e": "Shoulder dystocia is impaction of the anterior shoulder following delivery of the vertex.",
+  "ea": "عسر ولادة الكتف هو انحشار الكتف الأمامي بعد ولادة قمة الرأس."
+ },
+ {
+  "id": "ob312n37",
+  "t": "c",
+  "tp": "emf",
+  "q": "Complete: Meconium is ______ (Exam 2025)",
+  "qa": "أكمل: العقي هو ______ (امتحان 2025)",
+  "rp": 2,
+  "a": "Indicate fetal distress during P.V. examination Meconium",
+  "aa": "يدل على الضائقة الجنينية ويُلاحَظ أثناء الفحص المهبلي",
+  "kw": [
+   [
+    "meconium",
+    "fetal",
+    "distress"
+   ],
+   [
+    "vaginal",
+    "examination"
+   ]
+  ],
+  "h": "Meconium as a sign of fetal distress",
+  "e": "Meconium indicates fetal distress and may be noted during vaginal examination.",
+  "ea": "العقي يدل على الضائقة الجنينية وقد يُلاحظ أثناء الفحص المهبلي."
+ },
+ {
+  "id": "ob312n38",
+  "t": "c",
+  "tp": "emf",
+  "q": "Complete: Cord prolapsed is ______",
+  "qa": "أكمل: تدلي الحبل السري هو ______",
+  "rp": 1,
+  "a": "It is decent of the cord into the vagina in front the presenting part after ROM",
+  "aa": "نزول الحبل السري إلى المهبل أمام الجزء المتقدم بعد تمزق الأغشية",
+  "kw": [
+   [
+    "cord",
+    "prolapse",
+    "descent",
+    "vagina"
+   ],
+   [
+    "presenting",
+    "part"
+   ],
+   [
+    "rupture",
+    "membrane"
+   ]
+  ],
+  "h": "Definition of cord prolapse",
+  "e": "Cord prolapse is descent of the cord into the vagina in front of the presenting part after rupture of the membranes.",
+  "ea": "تدلي الحبل السري هو نزول الحبل السري إلى المهبل أمام الجزء المتقدم بعد تمزق الأغشية."
+ }
+]
