@@ -449,11 +449,12 @@ function legendHtml() {
     row('🔥', 'Most repeated — this question appears often in banks and exams', 'الأكثر تكراراً — السؤال ده متكرر في البنوك والامتحانات') +
     row('✏️', 'Book-only — from the ministry book, not in any bank or exam', 'من الكتاب بس — مش موجود في بنك ولا امتحان') +
     row('❗', 'Sources disagree on its answer — the stored answer follows the book', 'في اختلاف بين المصادر على إجابته — والإجابة المخزنة هي الصح حسب الكتاب') +
-    row('❓', 'Source unknown — we could not tell where this question came from', 'مصدر السؤال مش معروف') + '</div>';
+    row('❓', 'Source unknown — we could not tell where this question came from', 'مصدر السؤال مش معروف') +
+    row('✂️', 'Truncated — the question text was cut off during extraction', 'مقصوص — نص السؤال اتقطع أثناء الاستخراج') + '</div>';
 }
 function openNotes(ctx: any) {
   const s: any = S; s.bell = 0; save();
-  ctx.modal(mwrap(ctx, '<div class="row sb"><h2>Notifications</h2><button class="icon-btn" data-act="mclose" aria-label="close">' + icH('x') + '</button></div><div class="mt">' + (NOTES.length + ANNS.length ? ANNS.concat(NOTES).map(noteHtml).join('') : '<div class="empty">No new notifications · مفيش إشعارات</div>') + '</div>' + legendHtml()));
+  ctx.modal(mwrap(ctx, '<div class="row sb"><h2>Notifications</h2><button class="icon-btn" data-act="mclose" aria-label="close">' + icH('x') + '</button></div>' + legendHtml() + '<div class="mt">' + (NOTES.length + ANNS.length ? ANNS.concat(NOTES).map(noteHtml).join('') : '<div class="empty">No new notifications · مفيش إشعارات</div>') + '</div>'));
   NOTES.filter(n => n.type !== 'challenge').forEach(n => DB.req('DELETE', '/inbox/' + S.uid + '/' + n.id).catch(() => { }));
   s.annSeen = s.annSeen || {}; ANNS.forEach(n => { s.annSeen[n.aid] = 1; }); ANNS = []; save();
   NOTES = NOTES.filter(n => n.type === 'challenge'); emit();

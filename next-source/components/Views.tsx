@@ -83,32 +83,38 @@ function chLabelAr(n: string) { const same = subChaptersL(CHAPTERS()[n].sub); co
 const EN5_GROUPS: { k: string; ar: string; en: string; chs: string[] }[] = [
   { k: 'w', ar: 'الكتابة والترقيم', en: 'Writing & punctuation', chs: ['61', '62'] },
   { k: 'g', ar: 'القواعد', en: 'Grammar', chs: ['700', '701', '702', '703', '704', '705', '706', '707', '708', '709'] },
-  { k: 'r', ar: 'القراءة', en: 'Reading', chs: ['710', '711', '712', '713', '714', '715', '716', '717'] },
+  { k: 'r', ar: 'قطع كتاب', en: 'Book passages', chs: ['710', '711', '712', '713', '714', '715', '716', '717'] },
   { k: 'x', ar: 'قطع امتحانات', en: 'Exam passages', chs: ['718'] },
   { k: 'c', ar: 'أسئلة تراكمية', en: 'Cumulative', chs: ['719'] },
 ];
 function en5GroupOf(n: string) { return EN5_GROUPS.find((g) => g.chs.includes(String(n))) || null; }
-/* Which en5 groups are expanded in the Study accordion (module state, survives
-   re-renders; first group open by default). Toggled by ACT.en5grp. */
-const EN5_OPEN = new Set<string>(['w']);
+/* Active English tab on the Study page (module state, survives re-renders;
+   first group by default). The tabs are one page, not nested levels: tapping
+   a tab shows that group's chapters below; selections (cfg.chs) persist
+   across tabs, so the user can pick 2 grammar chapters, switch to a passage
+   tab, pick one, switch to cumulative, pick it — freely. */
+let EN5_TAB = 'w';
 function en5GroupCount(g: { chs: string[] }) { return g.chs.reduce((a, n) => a + chCount(n), 0); }
 /* The chapter check buttons of the Study page (same .check button, same ACT.ch
    behaviour, same 'on' state — only the layout differs inside a group). */
 function chCheckBtn(cn: string) { return '<button class="check' + (cfg.chs.has(cn) ? ' on' : '') + '" data-act="ch" data-k="' + cn + '"><i>' + icH('check') + '</i><span>' + esc(chLabelAr(cn)) + '</span></button>'; }
-/* Grouped en5 chapter list for the Study page: 5 accordion groups + the
-   standalone most-repeated section. Multi-select is unchanged: the .check
-   buttons inside each group toggle cfg.chs via ACT.ch, and the whole-subject
-   button above still selects all 22 chapters at once. */
+/* English chapters as TABS on the Study page (one page, no nested levels):
+   the 5 groups are the tab bar; tapping a tab shows that group's chapters
+   below as selectable boxes, plus a "select all in this tab" button. The
+   whole-subject button above still selects all 22 chapters at once. */
 function en5ChaptersHtml() {
   const rep = subRepeated('en5');
-  const groups = EN5_GROUPS.map((g) => {
-    const open = EN5_OPEN.has(g.k);
+  if (!EN5_GROUPS.some((x) => x.k === EN5_TAB)) EN5_TAB = 'w';
+  const tabs = EN5_GROUPS.map((g) => {
     const sel = g.chs.filter((n) => cfg.chs.has(n)).length;
-    return '<div class="card mt" style="padding:10px 12px"><button class="row sb" data-act="en5grp" data-k="' + g.k + '" style="width:100%;background:none;border:0;padding:2px 0;cursor:pointer;text-align:start"><b>' + esc(g.ar) + ' · ' + esc(g.en) + '</b><span class="sub">' + nfmt(en5GroupCount(g)) + ' ' + tr('questions', 'سؤال') + (sel ? ' · ✓ ' + sel : '') + ' ' + (open ? '▾' : '▸') + '</span></button>' +
-      (open ? '<div class="grid g2 mt tpv tpv4">' + g.chs.map(chCheckBtn).join('') + '</div>' : '') + '</div>';
+    const active = EN5_TAB === g.k;
+    return '<button class="chip' + (active ? ' on' : '') + '" data-act="en5tab" data-k="' + g.k + '">' + esc(g.ar) + ' (' + nfmt(en5GroupCount(g)) + ')' + (sel ? ' · ✓ ' + sel : '') + '</button>';
   }).join('');
+  const g = EN5_GROUPS.find((x) => x.k === EN5_TAB) || EN5_GROUPS[0];
+  const allSel = g.chs.every((n) => cfg.chs.has(n));
+  const body = '<div class="row wrap mt"><button class="chip' + (allSel ? ' on' : '') + '" data-act="en5grpall" data-k="' + g.k + '">' + (allSel ? '✕ إلغاء الكل' : '✓ اختار الكل') + ' (' + g.chs.length + ')</button></div><div class="grid g2 mt tpv tpv4">' + g.chs.map(chCheckBtn).join('') + '</div>';
   const repSec = '<div class="card mt" style="padding:10px 12px;border-color:rgba(251,146,60,.45)"><div class="row sb wrap"><b>🔥 الأسئلة الأكثر تكراراً · Most repeated</b><span class="sub">' + nfmt(rep.length) + ' ' + tr('questions', 'سؤال') + '</span></div><div class="sub mt">الأكثر تكراراً في البنوك والامتحانات — مرتبة من الأكثر للأقل.</div><button class="btn ghost block mt" data-go="repeated">▶ ابدأ جلسة من الأكثر تكراراً (' + rep.length + ')</button></div>';
-  return groups + repSec;
+  return '<div class="row wrap mt">' + tabs + '</div>' + body + repSec;
 }
 function chSelect() {
   const y = curYear(), subs = subjectsForL(y);
@@ -488,9 +494,18 @@ ACT.tp = (el, ctx, bump) => { const k = el.dataset.k!; cfg.topics.has(k) ? cfg.t
 ACT.ch = (el, ctx, bump) => { const k = el.dataset.k!; if (cfg.chs.has(k)) cfg.chs.delete(k); else cfg.chs.add(k); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
 /* Whole subject: select every chapter of the current subject. */
 ACT.chall = (el, ctx, bump) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; cfg.chs = new Set(subChaptersL(s)); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
-/* Toggle one en5 accordion group open/closed on the Study page (module state
-   EN5_OPEN survives re-renders; the .check buttons inside are untouched). */
-ACT.en5grp = (el, ctx, bump) => { const k = el.dataset.k!; if (EN5_OPEN.has(k)) EN5_OPEN.delete(k); else EN5_OPEN.add(k); bump(); };
+/* Switch the active English tab on the Study page (module state EN5_TAB
+   survives re-renders; the selections in cfg.chs are untouched, so picks
+   persist across tabs). */
+ACT.en5tab = (el, ctx, bump) => { EN5_TAB = el.dataset.k!; bump(); };
+/* Select/deselect every chapter in one English group (the active tab). */
+ACT.en5grpall = (el, ctx, bump) => {
+  const k = el.dataset.k!;
+  const g = EN5_GROUPS.find((x) => x.k === k); if (!g) return;
+  const all = g.chs.every((n) => cfg.chs.has(n));
+  g.chs.forEach((n) => { if (all) cfg.chs.delete(n); else cfg.chs.add(n); });
+  syncTopicsFromChs(METAR!); saveCfg(); bump();
+};
 ACT.ty = (el, ctx, bump) => { const k = el.dataset.k!; cfg.types.has(k) ? cfg.types.delete(k) : cfg.types.add(k); saveCfg(); bump(); };
 ACT.md = (el, ctx, bump) => { cfg.mode = el.dataset.k!; saveCfg(); bump(); };
 ACT.go = () => { const p = poolNow(); saveCfg(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
@@ -879,7 +894,7 @@ function RepeatedView({ ctx }: { ctx: any }) {
   }} />;
 }
 
-const COVFILE: Record<string, string> = {"ob": "ob", "ped": "ped", "he5": "he5", "rm5": "rm5", "en5": "en5", "ob3": "ob", "obp3": "obp", "ped3": "ped", "pedp3": "pedp", "en3": "en5", "fn4": "fn", "fn1": "fn", "hu4": "hu4", "ps4": "ps4", "mi4": "mi4", "ph4": "ph4", "an4": "anat", "anat": "anat", "psy3": "psy3", "ar1": "ar", "ar2": "ar", "ar3": "ar", "dv3": "dv3", "st2": "st", "stat2": "st", "st3": "st", "cp1": "cp", "cp2": "cp", "cp3": "cp", "isl1": "isl", "isl2": "isl", "isl3": "isl", "chr1": "chr", "chr2": "chr", "chr3": "chr", "app3": "app3", "lsk3": "lsk3", "msn": "msn", "sg2": "sg2", "im2": "im2", "pc1": "pc", "pc2": "pc", "chn": "chn", "msp": "msp", "en2": "en2", "bio2": "bio", "bi1": "bio", "en1": "en1", "math1": "math1", "st1": "st1"};
+const COVFILE: Record<string, string> = {"ob": "ob", "ped": "ped", "he5": "he5", "rm5": "rm5", "en5": "en5", "ob3": "ob", "obp3": "obp", "ped3": "ped", "pedp3": "pedp", "en3": "en5", "fn4": "fn", "fn1": "fn", "hu4": "hu4", "ps4": "ps4", "mi4": "mi4", "ph4": "ph4", "an4": "anat", "anat": "anat", "psy3": "psy3", "ar1": "ar", "ar2": "ar", "ar3": "ar", "dv3": "dv3", "st2": "st", "stat2": "st", "st3": "st", "st5": "st5", "cp1": "cp", "cp2": "cp", "cp3": "cp", "isl1": "isl", "isl2": "isl", "isl3": "isl", "chr1": "chr", "chr2": "chr", "chr3": "chr", "app3": "app3", "lsk3": "lsk3", "msn": "msn", "sg2": "sg2", "im2": "im2", "pc1": "pc", "pc2": "pc", "chn": "chn", "msp": "msp", "en2": "en2", "bio2": "bio", "bi1": "bio", "en1": "en1", "math1": "math1", "st1": "st1"};
 const COVG = ['#0b3b8f,#2f6bff', '#6a1b9a,#e040fb', '#00695c,#1de9b6', '#b3541e,#ffb74d', '#1a237e,#5c6bc0', '#ad1457,#ff6090', '#37474f,#78909c'];
 function subCovers() {
   const subs = subjectsForL(); if (!subs.length) return '';
@@ -891,9 +906,9 @@ function subCovers() {
   return '<div class="covs">' + cards + '</div><div class="covdots">' + subs.map((k) => '<i class="' + (k === eff ? 'on' : '') + '"></i>').join('') + '</div>';
 }
 ACT.subcover = (el, ctx, bump) => {
-  const k = el.dataset.sub!; S.sub = k; S.ch = +subChaptersL(k)[0]; cfg.chs = new Set([String(S.ch)]); syncTopicsFromChs(METAR!); saveCfg(); save();
+  const k = el.dataset.sub!; S.sub = k; S.ch = +subChaptersL(k)[0]; cfg.chs = new Set(subChaptersL(k)); syncTopicsFromChs(METAR!); saveCfg(); save();
   window.dispatchEvent(new CustomEvent('rfq-subctx', { detail: k }));
-  bump();
+  ctx.go('study');
 };
 /* ================= results ================= */
 function Results({ ctx }: { ctx: any }) {
