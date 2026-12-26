@@ -33,3 +33,30 @@ export function allLoaded(): Q[] | null {
   for (const s of subs) all.push(...subjectCache[s]);
   return all;
 }
+
+/* Source label shown next to every question, in every subject.
+   Specific source (Bank 2026, Exam 2022, Ismailia Bank, ...) is read from the
+   explanation when it names one. Otherwise the category from the flags:
+   book-only -> الكتاب, unknown -> مصدر غير معروف, else بنك/امتحان
+   (the bank's questions come from banks/exams/drills by collection rule).
+   Only ~2% of questions carry a specific source name in the data, so most
+   show the generic بنك/امتحان category — never invent a specific source. */
+const SRC_PATS: RegExp[] = [
+  /Exam\s*20\d\d(?:\s*,\s*20\d\d)?/i,
+  /Bank\s*20\d\d/i,
+  /(Ismailia|Mansoura|Zagazig|Alexandria|Port Said|Banha|Tanta|Imbaba|El-?Gazzar|Gazzar)\s*Bank/i,
+  /بنك\s+[^\s,.;]{1,20}(?:\s+[^\s,.;]{1,20})?/,
+  /امتحان\s+20\d\d/,
+  /Exam sheet/i,
+];
+export function qSource(q: any): string {
+  if (!q) return '';
+  const e = String((q.e || '') + ' ' + (q.ea || ''));
+  for (const p of SRC_PATS) {
+    const m = e.match(p);
+    if (m) return m[0].trim().slice(0, 32);
+  }
+  if (q.bk) return 'الكتاب';
+  if (q.uq) return 'مصدر غير معروف';
+  return 'بنك/امتحان';
+}
