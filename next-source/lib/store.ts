@@ -12,7 +12,7 @@ export const defState = (): any => ({
   gauth: false, rev: 0, resetAt: 0,
   lang: (typeof navigator !== 'undefined' && (navigator.language || 'ar').toLowerCase().startsWith('en') ? 'en' : 'ar'),
   avatar: '', cover: '', cvt: '', pshare: true, sbc: false, year: '', yearAt: 0,
-  db: DEFAULT_DB, days: {}, week: { k: '', p: 0 }, ar: true, duas: true,
+  db: DEFAULT_DB, days: {}, week: { k: '', p: 0 }, ar: true,
   rooms: [], bell: 0, ch: 1, sub: 'ob', saved: {}, savedAutoRemove: false,
   errSnaps: [],
   dgoal: { enabled: true, target: 20, tz: '', today: '', ids: [], streak: 0, achieved: {}, lastCelebrated: '', remindInApp: false, remindTime: '', remindedDate: '', updatedAt: 0 },

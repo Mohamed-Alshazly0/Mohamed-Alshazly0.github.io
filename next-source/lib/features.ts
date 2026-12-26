@@ -205,11 +205,5 @@ registerMerger('dgoal', (cloud: any, local: any) => {
 export function maybeToast(meta: Meta, levelUp: boolean) {
   const parts: string[] = [];
   if (levelUp) parts.push(meta.CHEERS[Math.floor(Math.random() * meta.CHEERS.length)] + ' (مستوى ' + (Math.floor(S.pts / 150) + 1) + ')');
-  if (S.duas && S.ans % 5 === 0) {
-    const k = S.ans / 5 - 1;
-    parts.push(meta.DUAS[k % meta.DUAS.length]);
-    parts.push(meta.DEAD[k % meta.DEAD.length]);
-    S.bell = 1;
-  }
   if (parts.length) toast(parts.map((p) => '<div>' + p + '</div>').join('<div style="height:6px"></div>') + '<small>اضغط لإغلاق الإشعار</small>', 8000);
 }

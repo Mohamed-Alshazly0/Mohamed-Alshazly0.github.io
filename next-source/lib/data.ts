@@ -9,6 +9,25 @@ export interface Q {
   /* rp = repeat count: how many times this question appeared across banks/exams.
      Absent (or 0) = no repeat data yet for this question. */
   rp?: number;
+  /* bk = book-only: question comes from the ministry book and is in NO bank or
+     exam. Shown with a ✏️ next to its text. Set in the chapter shards. */
+  bk?: boolean;
+  /* dg = sources disagree: the book and a bank key (or two banks / chapter
+     solutions) give different answers for this question. The stored answer
+     was verified correct, but the disagreement is real. Shown with a ❗
+     next to its text. Set in the chapter shards. */
+  dg?: boolean;
+  /* uq = source unknown: an old en5 question whose source (book / bank /
+     exam) could not be recovered from the files. Shown with a ❓ next to
+     its text so the user can spot it while testing and say which to delete.
+     Set in the chapter shards. */
+  uq?: boolean;
+  /* tr = truncated: the stored stem or answer was cut off mid-text when it
+     was extracted (NotebookLM display cut). Shown with a ✂️ next to its
+     text. Set in the chapter shards. */
+  tr?: boolean;
+  /* ch = owning chapter key (set by scripts/build-data.mjs in all.json). */
+  ch?: string;
 }
 export interface Meta {
   TOPICS: Record<string, { en: string; ar: string; ic: string }>;
@@ -16,7 +35,7 @@ export interface Meta {
   CHAPTERS: Record<string, { sub: string; en: string; ar: string; topics: string[] }>;
   TYPES: Record<QType, { en: string; ar: string; pts: number; sec: number }>;
   YEARS: { k: string; en: string; ar: string }[];
-  DUAS: string[]; CHEERS: string[]; DEAD: string[];
+  CHEERS: string[];
 }
 let META: Meta | null = null;
 export function metaNow() { return META; }
