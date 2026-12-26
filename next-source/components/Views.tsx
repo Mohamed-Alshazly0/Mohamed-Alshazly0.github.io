@@ -7,7 +7,7 @@ import { S, save, toast, tr, esc, L, nfmt, lvlOf, dkey, weekKey, fmt, ago, maste
 import { findQuestionById } from '@/lib/data';
 import type { Q, Meta } from '@/lib/data';
 import { loadAllQuestionsP } from '@/lib/datax';
-import { YEARS, curYear, yearLocked, setYear, cfg, saveCfg, initCfg, chsTopics, syncTopicsFromChs } from '@/lib/cfg';
+import { YEARS, curYear, yearLocked, setYear, cfg, saveCfg, initCfg, chsTopics, syncTopicsFromChs, ALL_N } from '@/lib/cfg';
 import { RF, doSearch } from '@/lib/features';
 import { R2 } from '@/lib/r2';
 import { buildProfile, profileLocal, pushProfile, pushImages, makeThumb, fmtDur } from '@/lib/profile';
@@ -49,28 +49,84 @@ function subChaptersL(s: string) { return Object.keys(CHAPTERS()).filter((n) => 
 function chTopics() { const c = CHAPTERS()[S.ch] || CHAPTERS()[1]; if (!c || !subjectsForL().includes(c.sub)) return []; return c.topics.filter((k) => ALL.some((q) => q.tp === k)); }
 /* Topics of all chapters currently selected for a multi-chapter quiz. */
 function selTopics() { return chsTopics(METAR!).filter((k) => ALL.some((q) => q.tp === k)); }
-function chPool() { const t = chTopics(); return ALL.filter((q) => t.includes(q.tp)); }
-function chCount(n: string) { return ALL.filter((q) => CHAPTERS()[n].topics.includes(q.tp)).length; }
+function chPool() { const t = chTopics(); return ALL.filter((q) => t.includes(q.tp) && String((q as any).ch || '') === String(S.ch)); }
+/* Chapter question count — by the question's OWNING chapter file (q.ch), not by
+   topic. Topics can be shared between chapters (e.g. e5_pcnx in en5 ch703+705,
+   e5_lb in ch714+719), which made the old topic-based count inflate ch705 to
+   150 and ch719 to 77. Falls back to topics only for questions without ch. */
+function chCount(n: string) { return ALL.filter((q) => (q as any).ch ? String((q as any).ch) === String(n) : CHAPTERS()[n].topics.includes(q.tp)).length; }
 function topicMastery(tp: string) { const l = ALL.filter((q) => q.tp === tp); return l.length ? Math.round((100 * l.filter((q) => mastered(q.id)).length) / l.length) : 0; }
 function topicAcc(tp: string): number | null { let c = 0, w = 0; ALL.forEach((q) => { if (q.tp === tp && S.q[q.id]) { c += S.q[q.id].c; w += S.q[q.id].w; } }); return c + w ? Math.round((100 * c) / (c + w)) : null; }
 function mistakes() { return ALL.filter((q) => S.q[q.id] && S.q[q.id].ok === false); }
 /* Most-repeated questions of a subject, sorted by repeat count (rp) descending.
    Questions without rp data (rp absent or 0) are excluded — never invented. */
+/* Most-repeated session count — chosen on the Repeated page slider; defaults
+   to ALL_N (the full repeated pool), never a fixed cap. */
+let RP_N = ALL_N;
 function subRepeated(sub: string) {
   const tps = new Set<string>();
   subChaptersL(sub).forEach((n) => CHAPTERS()[n].topics.forEach((t) => tps.add(t)));
   return ALL.filter((q) => tps.has(q.tp) && (q.rp || 0) > 0).sort((a, b) => (b.rp || 0) - (a.rp || 0));
 }
-function poolNow() { return ALL.filter((q) => cfg.topics.has(q.tp) && cfg.types.has(q.t)); }
+/* Session pool — filtered by selected TOPICS, TYPES and CHAPTERS. The chapter
+   filter matters because topics can be shared between chapters (e5_pcnx in
+   en5 ch703+705, e5_lb in ch714+719): without it, picking ch705 also pulled
+   ch703's questions. Empty chs means "nothing selected" (topics are empty too),
+   so the guard keeps the old empty-pool behaviour. */
+function poolNow() { return ALL.filter((q) => cfg.topics.has(q.tp) && cfg.types.has(q.t) && (!cfg.chs.size || cfg.chs.has(String((q as any).ch || '')))); }
 function chLabel(n: string) { const same = subChaptersL(CHAPTERS()[n].sub); const i = same.indexOf(String(n)) + 1; const en = CHAPTERS()[n].en.replace(/Chapter \d+/, 'Chapter ' + i), ar = CHAPTERS()[n].ar.replace(/الشابتر \d+/, 'الشابتر ' + i); return (L() === 'ar' ? ar + ' — ' + en : en + ' — ' + ar) + ' (' + chCount(n) + ')'; }
 function chLabelAr(n: string) { const same = subChaptersL(CHAPTERS()[n].sub); const i = same.indexOf(String(n)) + 1; return CHAPTERS()[n].ar.replace(/الشابتر \d+/, 'الشابتر ' + i) + ' (' + chCount(n) + ')'; }
+/* en5 chapter groups, in book order — the 22 chapters shown as 5 collapsible
+   groups + a most-repeated section. Used by the Study page accordion, the
+   chapter <select> (as <optgroup>s) and the flashcards per-subject view.
+   Other subjects keep their flat chapter list. */
+const EN5_GROUPS: { k: string; ar: string; en: string; chs: string[] }[] = [
+  { k: 'w', ar: 'الكتابة والترقيم', en: 'Writing & punctuation', chs: ['61', '62'] },
+  { k: 'g', ar: 'القواعد', en: 'Grammar', chs: ['700', '701', '702', '703', '704', '705', '706', '707', '708', '709'] },
+  { k: 'r', ar: 'القراءة', en: 'Reading', chs: ['710', '711', '712', '713', '714', '715', '716', '717'] },
+  { k: 'x', ar: 'قطع امتحانات', en: 'Exam passages', chs: ['718'] },
+  { k: 'c', ar: 'أسئلة تراكمية', en: 'Cumulative', chs: ['719'] },
+];
+function en5GroupOf(n: string) { return EN5_GROUPS.find((g) => g.chs.includes(String(n))) || null; }
+/* Which en5 groups are expanded in the Study accordion (module state, survives
+   re-renders; first group open by default). Toggled by ACT.en5grp. */
+const EN5_OPEN = new Set<string>(['w']);
+function en5GroupCount(g: { chs: string[] }) { return g.chs.reduce((a, n) => a + chCount(n), 0); }
+/* The chapter check buttons of the Study page (same .check button, same ACT.ch
+   behaviour, same 'on' state — only the layout differs inside a group). */
+function chCheckBtn(cn: string) { return '<button class="check' + (cfg.chs.has(cn) ? ' on' : '') + '" data-act="ch" data-k="' + cn + '"><i>' + icH('check') + '</i><span>' + esc(chLabelAr(cn)) + '</span></button>'; }
+/* Grouped en5 chapter list for the Study page: 5 accordion groups + the
+   standalone most-repeated section. Multi-select is unchanged: the .check
+   buttons inside each group toggle cfg.chs via ACT.ch, and the whole-subject
+   button above still selects all 22 chapters at once. */
+function en5ChaptersHtml() {
+  const rep = subRepeated('en5');
+  const groups = EN5_GROUPS.map((g) => {
+    const open = EN5_OPEN.has(g.k);
+    const sel = g.chs.filter((n) => cfg.chs.has(n)).length;
+    return '<div class="card mt" style="padding:10px 12px"><button class="row sb" data-act="en5grp" data-k="' + g.k + '" style="width:100%;background:none;border:0;padding:2px 0;cursor:pointer;text-align:start"><b>' + esc(g.ar) + ' · ' + esc(g.en) + '</b><span class="sub">' + nfmt(en5GroupCount(g)) + ' ' + tr('questions', 'سؤال') + (sel ? ' · ✓ ' + sel : '') + ' ' + (open ? '▾' : '▸') + '</span></button>' +
+      (open ? '<div class="grid g2 mt tpv tpv4">' + g.chs.map(chCheckBtn).join('') + '</div>' : '') + '</div>';
+  }).join('');
+  const repSec = '<div class="card mt" style="padding:10px 12px;border-color:rgba(251,146,60,.45)"><div class="row sb wrap"><b>🔥 الأسئلة الأكثر تكراراً · Most repeated</b><span class="sub">' + nfmt(rep.length) + ' ' + tr('questions', 'سؤال') + '</span></div><div class="sub mt">الأكثر تكراراً في البنوك والامتحانات — مرتبة من الأكثر للأقل.</div><button class="btn ghost block mt" data-go="repeated">▶ ابدأ جلسة من الأكثر تكراراً (' + rep.length + ')</button></div>';
+  return groups + repSec;
+}
 function chSelect() {
   const y = curYear(), subs = subjectsForL(y);
   const yo = YEARS.find((x) => x.k === y) || YEARS[4];
   const yr = '<label>🎓 Year · السنة</label><span class="chip on" style="font-weight:800">' + (L() === 'ar' ? yo.ar + ' — ' + yo.en : yo.en + ' — ' + yo.ar) + (yearLocked() ? ' 🔒' : '') + '</span>' + (!yearLocked() ? '<button class="btn ghost sm" data-act="yearchg">Change year · غيّر السنة</button>' : '');
   if (!subs.length) return '<div class="chbar">' + yr + '<div class="sub" style="flex-basis:100%">No subjects for this year yet — coming soon. · لسه مفيش مواد للسنة دي، قريبًا.</div></div>';
   const eff = subs.includes(S.sub) ? S.sub : subs[0];
-  return '<div class="chbar">' + yr + '<label for="subsel">📖 Subject · المادة</label><select id="subsel" data-subsel>' + subs.map((s) => '<option value="' + s + '"' + (eff === s ? ' selected' : '') + '>' + ((SUBJECTS()[s] as any).ice || SUBJECTS()[s].ic) + ' ' + (L() === 'ar' ? SUBJECTS()[s].ar : SUBJECTS()[s].en + ' — ' + SUBJECTS()[s].ar) + '</option>').join('') + '</select><label for="chsel">📚 Chapter · الشابتر</label><select id="chsel" data-chsel>' + subChaptersL(eff).map((n) => '<option value="' + n + '"' + (+S.ch === +n ? ' selected' : '') + '>' + esc(L() === 'ar' ? chLabelAr(n) : chLabel(n)) + '</option>').join('') + '</select></div>';
+  /* en5 chapters are grouped in the dropdown too (<optgroup> per book group);
+     every other subject keeps its flat chapter list. */
+  const chOpts = chOptsFor(eff);
+  return '<div class="chbar">' + yr + '<label for="subsel">📖 Subject · المادة</label><select id="subsel" data-subsel>' + subs.map((s) => '<option value="' + s + '"' + (eff === s ? ' selected' : '') + '>' + ((SUBJECTS()[s] as any).ice || SUBJECTS()[s].ic) + ' ' + (L() === 'ar' ? SUBJECTS()[s].ar : SUBJECTS()[s].en + ' — ' + SUBJECTS()[s].ar) + '</option>').join('') + '</select><label for="chsel">📚 Chapter · الشابتر</label><select id="chsel" data-chsel>' + chOpts + '</select></div>';
+}
+/* Chapter <option>s for a subject — grouped <optgroup>s for en5, flat otherwise.
+   Shared by chSelect() and the subject-change handler so the dropdown never
+   falls back to a flat en5 list. */
+function chOptsFor(sub: string) {
+  if (sub === 'en5') return EN5_GROUPS.map((g) => '<optgroup label="' + esc(g.ar) + ' · ' + esc(g.en) + ' (' + nfmt(en5GroupCount(g)) + ')">' + g.chs.map((n) => '<option value="' + n + '"' + (+S.ch === +n ? ' selected' : '') + '>' + esc(L() === 'ar' ? chLabelAr(n) : chLabel(n)) + '</option>').join('') + '</optgroup>').join('');
+  return subChaptersL(sub).map((n) => '<option value="' + n + '"' + (+S.ch === +n ? ' selected' : '') + '>' + esc(L() === 'ar' ? chLabelAr(n) : chLabel(n)) + '</option>').join('');
 }
 function copyText(t: string) { try { navigator.clipboard.writeText(t).then(() => toast('<div>Copied ✓ · تم النسخ</div>', 1800)); } catch (e) { toast('<div>Copied ✓ · تم النسخ</div>', 1800); } }
 function glinkBanner() { return (!S.accountKey || S.glinked) ? '' : '<div class="card mt2" style="border-color:rgba(245,165,36,.6)"><div class="row sb wrap"><div><b>⚠ Link your account with Google · اربط حسابك بجوجل</b><div class="sub">Sign-in will move to Google only soon. · الدخول قريبًا بجوجل بس.</div></div><button class="btn sm" data-act="glink">Link now · اربط الآن</button></div></div>'; }
@@ -216,7 +272,7 @@ function HtmlShell({ ctx, html, bind, bump }: { ctx: any; html: string; bind?: (
         S.sub = (t as HTMLSelectElement).value; S.ch = +subChaptersL(S.sub)[0];
         cfg.chs = new Set([String(S.ch)]); syncTopicsFromChs(METAR!); saveCfg(); save();
         const cs = document.getElementById('chsel') as HTMLSelectElement | null;
-        if (cs) cs.innerHTML = subChaptersL(S.sub).map((n) => '<option value="' + n + '"' + (+S.ch === +n ? ' selected' : '') + '>' + esc(chLabel(n)) + '</option>').join('');
+        if (cs) cs.innerHTML = chOptsFor(S.sub);
         bump();
       } else if (t.hasAttribute('data-chsel')) {
         S.ch = +(t as HTMLSelectElement).value;
@@ -432,13 +488,19 @@ ACT.tp = (el, ctx, bump) => { const k = el.dataset.k!; cfg.topics.has(k) ? cfg.t
 ACT.ch = (el, ctx, bump) => { const k = el.dataset.k!; if (cfg.chs.has(k)) cfg.chs.delete(k); else cfg.chs.add(k); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
 /* Whole subject: select every chapter of the current subject. */
 ACT.chall = (el, ctx, bump) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; cfg.chs = new Set(subChaptersL(s)); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
+/* Toggle one en5 accordion group open/closed on the Study page (module state
+   EN5_OPEN survives re-renders; the .check buttons inside are untouched). */
+ACT.en5grp = (el, ctx, bump) => { const k = el.dataset.k!; if (EN5_OPEN.has(k)) EN5_OPEN.delete(k); else EN5_OPEN.add(k); bump(); };
 ACT.ty = (el, ctx, bump) => { const k = el.dataset.k!; cfg.types.has(k) ? cfg.types.delete(k) : cfg.types.add(k); saveCfg(); bump(); };
 ACT.md = (el, ctx, bump) => { cfg.mode = el.dataset.k!; saveCfg(); bump(); };
 ACT.go = () => { const p = poolNow(); saveCfg(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
-ACT.qmis = () => { const m = mistakes(); if (!m.length) { toast('<div>مفيش أخطاء محفوظة 🎉</div>', 2500); return; } startSession(m, 'review', Math.min(20, m.length)); };
-/* Start a session from the subject's most-repeated questions (top 20). */
-ACT.rpgo = (el, ctx) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; const list = subRepeated(s); if (!list.length) { toast('<div>لسه مفيش بيانات تكرار للمادة دي.</div>', 2500); return; } startSession(list.slice(0, 20), 'review', Math.min(20, list.length)); };
-ACT.qexam = () => { cfg.mode = 'exam'; startSession(chPool(), 'exam', 20); };
+ACT.qmis = () => { const m = mistakes(); if (!m.length) { toast('<div>مفيش أخطاء محفوظة 🎉</div>', 2500); return; } startSession(m, 'review', m.length); };
+/* Start a session from the subject's most-repeated questions — the count comes
+   from the Repeated page slider (RP_N), which defaults to ALL_N (the full
+   repeated pool, all rp > 0). The top-20 is only a DISPLAY list; the
+   session itself is never capped. */
+ACT.rpgo = (el, ctx) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; const list = subRepeated(s); if (!list.length) { toast('<div>لسه مفيش بيانات تكرار للمادة دي.</div>', 2500); return; } const n = Math.min(RP_N, list.length); startSession(list, 'review', n); };
+ACT.qexam = () => { cfg.mode = 'exam'; const p = chPool(); startSession(p, 'exam', p.length); };
 ACT.rmis = () => { const m = LAST && LAST.bad.length ? LAST.bad : mistakes(); if (!m.length) { toast('<div>مفيش أخطاء 🎉</div>', 2500); return; } startSession(m, 'review', m.length); };
 ACT.rretry = () => { const p = poolNow(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
 ACT.yearchg = (el, ctx) => { if (!yearLocked()) ctx.modal(mwrap(ctx, yearModalHtml())); };
@@ -461,7 +523,6 @@ ACT.lang = () => { S.lang = L() === 'ar' ? 'en' : 'ar'; save(true); location.rel
 ACT.setlang = (el) => { if (el.dataset.k === L()) return; ACT.lang(el, null, () => {}); };
 ACT.th = (el, ctx, bump) => { S.theme = S.theme === 'light' ? 'dark' : 'light'; save(); applyTheme(); bump(); };
 ACT.ar = (el, ctx, bump) => { S.ar = !S.ar; save(); applyTheme(); bump(); };
-ACT.du = (el, ctx, bump) => { S.duas = !S.duas; save(); bump(); };
 ACT.reset = (el, ctx, bump) => {
   if (confirm('مسح كل التقدم؟ مش هينفع ترجعه.')) {
     const keep = { name: S.name, uid: S.uid, db: S.db, theme: S.theme, accountKey: S.accountKey, glinked: S.glinked, gauth: S.gauth, year: S.year, yearAt: S.yearAt };
@@ -517,7 +578,7 @@ ACT.glinkgo = async (el,ctx,bump)=>{
  S.glinked=true;S.gauth=true;save(true);ctx.modal('');await syncNow();bump();toast(tr('Linked','تم الربط'),2500);
  }catch(e:any){toast(esc(e.message||'Failed'),4500);(el as HTMLButtonElement).disabled=false;}
 };
-ACT.r2SrsStart = () => { const qs = R2.dueList(BYID).slice(0, 20).map((x: any) => x.q); if (!qs.length) { toast('<div>' + tr('Nothing due now', 'مفيش مراجعة مستحقة دلوقتي') + '</div>', 2500); return; } startSession(qs, 'review', qs.length); };
+ACT.r2SrsStart = () => { const qs = R2.dueList(BYID).map((x: any) => x.q); if (!qs.length) { toast('<div>' + tr('Nothing due now', 'مفيش مراجعة مستحقة دلوقتي') + '</div>', 2500); return; } startSession(qs, 'review', qs.length); };
 ACT.r2Prac = (el, ctx) => {
   const n = el.dataset.ch!, c = CHAPTERS()[n]; if (!c) return;
   S.ch = +n; S.sub = c.sub;
@@ -688,7 +749,7 @@ function Dashboard({ ctx }: { ctx: any }) {
   const d = R2.today(), mine = S.dchal && S.dchal[d], got = R2.BADGES.filter((b: any) => S.badges[b.id]).length;
   const qa = [
     ['act', 'qmis', 'refresh', tr('Review mistakes', 'راجع أخطاءك'), tr('Go back over the questions you got wrong and repeat them until you master each one.', 'ارجع للأسئلة اللي غلطت فيها وكرّرها لحد ما تتقنها.'), mis < 0 ? '…' : mis ? tr(nfmt(mis) + ' to review', nfmt(mis) + ' سؤال للمراجعة') : tr('Nothing to review yet', 'لسه مفيش حاجة للمراجعة')],
-    ['act', 'qexam', 'clock', tr('Quick exam', 'امتحان سريع'), tr('20 timed questions with no hints, to measure your real level before the exam.', '٢٠ سؤال بوقت ومن غير تلميحات، تقيس بيهم مستواك الحقيقي قبل الامتحان.'), tr('20 questions', '٢٠ سؤال')],
+    ['act', 'qexam', 'clock', tr('Quick exam', 'امتحان سريع'), tr('All chapter questions, timed, with no hints — to measure your real level before the exam.', 'كل أسئلة الشابتر بوقت ومن غير تلميحات، تقيس بيهم مستواك الحقيقي قبل الامتحان.'), tr('All questions', 'كل الأسئلة')],
     ['go', 'flash', 'cards', tr('Flashcards', 'البطاقات والجداول'), tr('Quick revision cards and comparison tables for last-minute study.', 'بطاقات وجداول مقارنة للمراجعة السريعة قبل الامتحان.'), tr('Revise fast', 'مراجعة سريعة')],
     ['go', 'arena', 'users', tr('Friends Arena', 'ساحة الأصدقاء'), tr('Create a room or join one with a code and compete with friends on the same questions.', 'اعمل روم أو ادخل بكود وتنافس مع صحابك على نفس الأسئلة.'), tr('Play together', 'العبوا سوا')],
   ];
@@ -699,7 +760,7 @@ function Dashboard({ ctx }: { ctx: any }) {
     '<div class="r2-mini3"><div class="r2-dcard"><b>🔁 ' + tr('Spaced review', 'مراجعة الأخطاء') + '</b><div class="rf-mini">' + (due < 0 ? '…' : due ? tr(nfmt(due) + ' due now', nfmt(due) + ' مستحق دلوقتي') : tr('Nothing due now', 'مفيش مراجعة مستحقة')) + '</div><button class="btn" data-go="srs">' + tr('Open', 'افتح') + '</button></div>' +
     '<div class="r2-dcard"><b>📊 ' + tr('My stats', 'إحصائياتي') + '</b><div class="rf-mini">' + tr('Strongest and weakest chapters', 'أقوى وأضعف الشابترات') + '</div><button class="btn" data-go="stats">' + tr('Open', 'افتح') + '</button></div>' +
     '<div class="r2-dcard"><b>🏅 ' + tr('Badges', 'الشارات') + '</b><div class="rf-mini">' + nfmt(got) + ' / ' + nfmt(R2.BADGES.length) + '</div><button class="btn" data-go="badges">' + tr('Open', 'افتح') + '</button></div></div>' +
-    '<div class="card mt2" style="border-color:rgba(251,191,36,.35)"><div class="row"><span style="font-size:22px">🤲</span><div class="grow"><b>' + tr("Du'a reminder", 'تذكير بالدعاء') + '</b><div class="dua" style="margin-top:4px">اللهم ارحم <b>أحمد بغدادي</b> و<b>عبد الله محمد</b> واغفر لهما، واجعل قبرهما روضة من رياض الجنة. وجزى الله خيرًا <b>محمد عبد الله</b> صاحب هذا الموقع.</div></div></div></div></div>';
+    '</div>';
   return <HtmlShell ctx={ctx} html={html + PLdash()} bump={bump} />;
 }
 
@@ -715,7 +776,7 @@ function Study({ ctx, arg }: { ctx: any; arg?: any }) {
   const tk = selTopics(), yk = Object.keys(TYPES());
   const pool = poolNow(); const nn = Math.min(n, pool.length || 1);
   const subs = subjectsForL(); const eff = subs.includes(S.sub) ? S.sub : subs[0]; const subChs = eff ? subChaptersL(eff) : [];
-  const html = '<div class="fade"><h1>Study & Practice</h1><div class="sub">Configure your session<span class="ar ar-opt"> · جهّز جلسة المذاكرة</span></div>' + chSelect() + '<div class="grid g21 mt2"><div class="card"><h3>📚 Chapters · الشباتر</h3><div class="sub">اختار شابتر أو أكتر، أو المادة كلها — الجلسة هتشمل كل الشباتر اللي اخترتها.</div><div class="row wrap mt"><button class="chip' + (subChs.length && cfg.chs.size === subChs.length ? ' on' : '') + '" data-act="chall">📖 المادة كلها · Whole subject (' + subChs.length + ')</button></div><div class="grid g2 mt tpv tpv4">' + subChs.map((cn) => '<button class="check' + (cfg.chs.has(cn) ? ' on' : '') + '" data-act="ch" data-k="' + cn + '"><i>' + icH('check') + '</i><span>' + esc(chLabelAr(cn)) + '</span></button>').join('') + '</div>' +
+  const html = '<div class="fade"><h1>Study & Practice</h1><div class="sub">Configure your session<span class="ar ar-opt"> · جهّز جلسة المذاكرة</span></div>' + chSelect() + '<div class="grid g21 mt2"><div class="card"><h3>📚 Chapters · الشباتر</h3><div class="sub">اختار شابتر أو أكتر، أو المادة كلها — الجلسة هتشمل كل الشباتر اللي اخترتها.</div><div class="row wrap mt"><button class="chip' + (subChs.length && cfg.chs.size === subChs.length ? ' on' : '') + '" data-act="chall">📖 المادة كلها · Whole subject (' + subChs.length + ')</button></div>' + (eff === 'en5' ? '<div class="mt">' + en5ChaptersHtml() + '</div>' : '<div class="grid g2 mt tpv tpv4">' + subChs.map(chCheckBtn).join('') + '</div>') +
     '<h3 style="margin-top:18px">Subjects · المواضيع</h3><div class="grid g2 mt tpv tpv4">' + tk.map((k) => '<button class="check' + (cfg.topics.has(k) ? ' on' : '') + '" data-act="tp" data-k="' + k + '"><i>' + icH('check') + '</i><span>' + T(k).ic + ' ' + T(k).en + '<small class="ar ar-opt" style="display:block;color:var(--muted)">' + T(k).ar + '</small></span></button>').join('') + '</div>' +
     '<h3 style="margin-top:18px">Question types · نوع الأسئلة</h3><div class="row wrap mt">' + yk.map((k) => '<button class="chip' + (cfg.types.has(k) ? ' on' : '') + '" data-act="ty" data-k="' + k + '">' + (TYPES() as any)[k].en + '</button>').join('') + '</div>' +
     '<h3 style="margin-top:18px">Number of questions · <span id="nv">' + nn + '</span></h3><input type="range" id="nr" min="5" max="' + Math.max(5, pool.length) + '" value="' + nn + '" style="margin-top:10px"></div>' +
@@ -803,18 +864,22 @@ function RepeatedView({ ctx }: { ctx: any }) {
   const subs = subjectsForL(); const eff = subs.includes(S.sub) ? S.sub : subs[0];
   const sm = eff ? SUBJECTS()[eff] : null;
   const list = eff ? subRepeated(eff) : [];
+  const rnn = Math.min(RP_N, list.length || 1);
   const rows = list.map((q) => {
     const tp = T(q.tp);
-    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + esc(RF.qText(q)) + '</b><div class="rf-mini">🔥 تكرر ' + nfmt(q.rp || 0) + ' مرات · ' + esc(tp.en) + ' — ' + esc(tp.ar) + '</div></button>';
+    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + (q.bk ? '✏️ ' : '') + (q.dg ? '❗ ' : '') + (q.uq ? '❓ ' : '') + (q.tr ? '✂️ ' : '') + esc(RF.qText(q)) + '</b><div class="rf-mini">🔥 تكرر ' + nfmt(q.rp || 0) + ' مرات · ' + esc(tp.en) + ' — ' + esc(tp.ar) + '</div></button>';
   }).join('');
   const html = '<div class="fade"><h1>🔥 الأسئلة الأكثر تكراراً</h1><div class="sub">' + (sm ? esc(L() === 'ar' ? sm.ar : sm.en) : '') + '<span class="ar ar-opt"> · مرتبة من الأكثر تكراراً للأقل — اضغط على أي سؤال لمراجعته</span></div>' + chSelect() +
     (list.length
-      ? '<div class="row wrap mt2"><button class="btn big" data-act="rpgo">▶ ابدأ جلسة من الأكثر تكراراً (' + Math.min(20, list.length) + ')</button></div><div class="card mt2 rf-searchcard"><div class="rf-count">' + nfmt(list.length) + ' سؤال</div>' + rows + '</div>'
+      ? '<div class="card mt2"><h3>Number of questions · <span id="rnv">' + rnn + '</span></h3><input type="range" id="rnr" min="1" max="' + Math.max(1, list.length) + '" value="' + rnn + '" style="margin-top:10px"><div class="sub">من ' + nfmt(list.length) + ' سؤال — الأكثر تكراراً أولاً · The most repeated come first.</div></div><div class="row wrap mt2"><button class="btn big" data-act="rpgo">▶ ابدأ جلسة من الأكثر تكراراً (<span id="rpgoN">' + rnn + '</span>)</button></div><div class="card mt2 rf-searchcard"><div class="rf-count">' + nfmt(list.length) + ' سؤال</div>' + rows + '</div>'
       : '<div class="card mt2 empty"><h3>🔥 لسه مفيش بيانات تكرار</h3><p>لسه مفيش أسئلة ببيانات تكرار للمادة دي. الأسئلة الأكثر تكراراً هتظهر هنا لما تتضاف بيانات التكرار من بنوك الأسئلة الجديدة.</p></div>') + '</div>';
-  return <HtmlShell ctx={ctx} html={html} bump={bump} />;
+  return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
+    const r = root.querySelector('#rnr') as HTMLInputElement | null;
+    if (r) r.oninput = () => { RP_N = +r.value; const nv = root.querySelector('#rnv'); if (nv) nv.textContent = r.value; const bn = root.querySelector('#rpgoN'); if (bn) bn.textContent = r.value; };
+  }} />;
 }
 
-const COVFILE: Record<string, string> = {"ob": "ob", "ped": "ped", "he5": "he5", "rm5": "rm5", "en5": "en5", "pedp": "pedp", "obp": "obp", "ob3": "ob", "obp3": "obp", "ped3": "ped", "pedp3": "pedp", "en3": "en5", "fn4": "fn", "fn1": "fn", "hu4": "hu4", "ps4": "ps4", "mi4": "mi4", "ph4": "ph4", "an4": "anat", "anat": "anat", "psy3": "psy3", "ar1": "ar", "ar2": "ar", "ar3": "ar", "dv3": "dv3", "st2": "st", "stat2": "st", "st3": "st", "cp1": "cp", "cp2": "cp", "cp3": "cp", "isl1": "isl", "isl2": "isl", "isl3": "isl", "chr1": "chr", "chr2": "chr", "chr3": "chr", "app3": "app3", "lsk3": "lsk3", "msn": "msn", "sg2": "sg2", "im2": "im2", "pc1": "pc", "pc2": "pc", "chn": "chn", "msp": "msp", "en2": "en2", "bio2": "bio", "bi1": "bio", "en1": "en1", "math1": "math1", "st1": "st1"};
+const COVFILE: Record<string, string> = {"ob": "ob", "ped": "ped", "he5": "he5", "rm5": "rm5", "en5": "en5", "ob3": "ob", "obp3": "obp", "ped3": "ped", "pedp3": "pedp", "en3": "en5", "fn4": "fn", "fn1": "fn", "hu4": "hu4", "ps4": "ps4", "mi4": "mi4", "ph4": "ph4", "an4": "anat", "anat": "anat", "psy3": "psy3", "ar1": "ar", "ar2": "ar", "ar3": "ar", "dv3": "dv3", "st2": "st", "stat2": "st", "st3": "st", "cp1": "cp", "cp2": "cp", "cp3": "cp", "isl1": "isl", "isl2": "isl", "isl3": "isl", "chr1": "chr", "chr2": "chr", "chr3": "chr", "app3": "app3", "lsk3": "lsk3", "msn": "msn", "sg2": "sg2", "im2": "im2", "pc1": "pc", "pc2": "pc", "chn": "chn", "msp": "msp", "en2": "en2", "bio2": "bio", "bi1": "bio", "en1": "en1", "math1": "math1", "st1": "st1"};
 const COVG = ['#0b3b8f,#2f6bff', '#6a1b9a,#e040fb', '#00695c,#1de9b6', '#b3541e,#ffb74d', '#1a237e,#5c6bc0', '#ad1457,#ff6090', '#37474f,#78909c'];
 function subCovers() {
   const subs = subjectsForL(); if (!subs.length) return '';
@@ -888,8 +953,7 @@ function Settings({ ctx }: { ctx: any }) {
     '<div class="grid g2 mt2"><div class="card"><h3>' + tr('Preferences', 'التفضيلات') + '</h3>' +
     '<div class="li"><div class="t"><b>' + tr('Language', 'اللغة') + '</b><span>' + tr('Interface language', 'لغة الواجهة') + '</span></div><div class="seg" style="width:170px"><button class="' + (L() === 'ar' ? 'on' : '') + '" data-act="setlang" data-k="ar">العربية</button><button class="' + (L() === 'en' ? 'on' : '') + '" data-act="setlang" data-k="en">English</button></div></div>' +
     row(tr('Dark mode', 'الوضع الداكن'), tr('Switch between dark and light themes', 'بدّل بين الوضع الداكن والفاتح'), 'th', S.theme !== 'light') +
-    row(tr('Arabic translation in questions', 'الترجمة العربية في الأسئلة'), tr('Show the Arabic translation under each question and answer', 'اعرض الترجمة العربية تحت كل سؤال وإجابة'), 'ar', S.ar) +
-    row(tr("Du'a reminders", 'تذكير بالدعاء'), tr('A short reminder every 5 answered questions', 'تذكير قصير كل ٥ أسئلة بتحلها'), 'du', S.duas) + '</div>' +
+    row(tr('Arabic translation in questions', 'الترجمة العربية في الأسئلة'), tr('Show the Arabic translation under each question and answer', 'اعرض الترجمة العربية تحت كل سؤال وإجابة'), 'ar', S.ar) + '</div>' +
     '<div class="card"><h3>' + tr('Cloud sync', 'المزامنة السحابية') + '</h3><div class="note">' + tr('Your account, points and progress sync automatically across your devices when you sign in with Google.', 'حسابك ونقاطك وتقدمك بيتزامنوا تلقائيًا بين أجهزتك لما تسجّل دخولك بجوجل.') + '</div><div class="li mt"><div class="t"><b>' + tr('Shared sync', 'المزامنة') + '</b><span>' + tr('Automatic connection', 'اتصال تلقائي') + '</span></div><span class="badge ok">' + tr('Enabled', 'مفعّلة') + '</span></div></div></div>' +
     '<div class="card mt2"><h3>' + tr('Notifications', 'الإشعارات') + '</h3><div class="note">' + tr('Get updates and reminders from RAFIQ on this device.', 'استقبل التحديثات والتذكيرات من رفيق على الجهاز ده.') + '</div><div class="row mt wrap"><button class="btn" data-act="pushOn">' + tr('Enable notifications', 'فعّل الإشعارات') + '</button></div></div>' +
     '<div class="card mt2"><h3>' + tr('Message the admins', 'راسل الإدارة') + '</h3><div class="note">' + tr('Have a suggestion, a problem or a question? Your message goes to the platform admins only.', 'عندك اقتراح أو مشكلة أو سؤال؟ رسالتك بتوصل للمشرفين بس.') + '</div><textarea id="msgtxt" maxlength="600" rows="4" class="inp mt" style="width:100%;resize:vertical" placeholder="' + tr('Write your message…', 'اكتب رسالتك…') + '"></textarea><div class="row mt wrap"><button class="btn" data-act="msgsend">' + tr('Send', 'إرسال') + '</button></div></div>' +
@@ -971,7 +1035,7 @@ function Srs({ ctx }: { ctx: any }) {
   const html = '<div class="fade">' + r2Tabs('srs') + '<div class="r2-hero"><div class="r2-row"><div><h1>🔁 ' + tr('Spaced mistake review', 'مراجعة الأخطاء بالتكرار المتباعد') + '</h1>' +
     '<div class="rf-mini">' + tr('A wrong answer comes back after 1 day, then 3 days, 1 week, 2 weeks and a month. Get it right each time and it graduates.', 'السؤال الغلط بيرجعلك بعد يوم، بعدين ٣ أيام، أسبوع، أسبوعين وشهر. لما تجاوبه صح كل مرة بيتخرّج.') + '</div></div>' +
     '<div class="r2-big">' + nfmt(due.length) + '<small> ' + tr('due now', 'مستحق دلوقتي') + '</small></div></div>' +
-    '<div class="row wrap mt"><button class="btn big" data-act="r2SrsStart"' + (due.length ? '' : ' disabled') + '>▶ ' + tr('Review now', 'راجع دلوقتي') + ' (' + nfmt(Math.min(20, due.length)) + ')</button></div></div>' +
+    '<div class="row wrap mt"><button class="btn big" data-act="r2SrsStart"' + (due.length ? '' : ' disabled') + '>▶ ' + tr('Review now', 'راجع دلوقتي') + ' (' + nfmt(due.length) + ')</button></div></div>' +
     '<div class="r2-grid mt2"><div class="r2-kpi"><div class="v">' + nfmt(lst.length) + '</div><div class="k">' + tr('Tracked mistakes', 'أخطاء متابَعة') + '</div></div>' +
     '<div class="r2-kpi"><div class="v">' + nfmt(soon) + '</div><div class="k">' + tr('Becoming due in 24h', 'هتستحق خلال ٢٤ ساعة') + '</div></div>' +
     '<div class="r2-kpi"><div class="v">' + nfmt(week) + '</div><div class="k">' + tr('Becoming due this week', 'هتستحق الأسبوع ده') + '</div></div>' +
@@ -986,7 +1050,11 @@ function r2StatsCalc() {
   Object.keys(CHAPTERS()).forEach((n) => (CHAPTERS()[n].topics || []).forEach((t) => { tpCh[t] = n; }));
   const subs = subjectsForL(), chs: Record<string, any> = {};
   ALL.forEach((q) => {
-    const n = tpCh[q.tp]; if (!n || !subs.includes(CHAPTERS()[n].sub)) return;
+    /* Attribute each question to its OWNING chapter file (q.ch). The old
+       topic→chapter map (last chapter wins) put every e5_pcnx question in
+       ch705 and every e5_lb question in ch719, contradicting the chapter
+       lists and the saved/search views (which use first-wins chapterOf). */
+    const n = (q as any).ch ? String((q as any).ch) : tpCh[q.tp]; if (!n || !subs.includes(CHAPTERS()[n].sub)) return;
     const c = chs[n] || (chs[n] = { n, sub: CHAPTERS()[n].sub, tot: 0, seen: 0, c: 0, w: 0, m: 0 });
     c.tot++;
     const s = S.q[q.id];
@@ -1317,7 +1385,12 @@ function Admin({ ctx }: { ctx: any }) {
 }
 
 /* ================= flashcards v2 ================= */
-const FC_MIN = 60000, FC_DAY = 864e5, FC_NEW = 10, FC_MAXS = 40;
+const FC_MIN = 60000, FC_DAY = 864e5;
+/* NOTE (2026-12-26): the smart-review session used to cap at 40 cards
+   (FC_MAXS) with at most 10 new cards a day (FC_NEW). The question counter
+   is now OPEN everywhere: a smart session runs ALL due cards + ALL new
+   cards, no slicing. The daily-new bookkeeping (fcToday().nw) is still
+   recorded, it just no longer limits the pool. */
 let FLASHD: { FLASH: any[]; CMP: any[] } | null = null;
 async function loadFlashData() { if (!FLASHD) { const r = await fetch('/data/flash.json'); FLASHD = await r.json(); } return FLASHD!; }
 function fcSchedule(rec: any, rating: string, now: number) {
@@ -1386,12 +1459,12 @@ function fcStatus(c: any, now?: number) { const r = fcRec(c); if (!r) return 'ne
 function fcStats(list: any[]) { const now = fcEndDay(); let due = 0, nw = 0, ms = 0; list.forEach((c) => { const s = fcStatus(c, now); if (s === 'due') due++; else if (s === 'new') nw++; if (fcMasteredR(fcRec(c))) ms++; }); return { n: list.length, due, nw, ms }; }
 function fcToday() { fcLoad(); return FCS.days[dkey()] || { n: 0, nw: 0 }; }
 function fcStreak() { fcLoad(); let n = 0; const d = new Date(); if (!(FCS.days[dkey(d)] || {}).n) d.setDate(d.getDate() - 1); while ((FCS.days[dkey(d)] || {}).n > 0) { n++; d.setDate(d.getDate() - 1); } return n; }
-function fcNewLeft() { return Math.max(0, FC_NEW - (fcToday().nw || 0)); }
 function fcSmartPool(list: any[]) {
   const end = fcEndDay(); const due: any[] = [], nw: any[] = [];
   list.forEach((c) => { const r = fcRec(c); if (!r) nw.push(c); else if (r.due <= end) due.push(c); });
   due.sort((a, b) => fcRec(a).due - fcRec(b).due);
-  return due.concat(nw.slice(0, fcNewLeft())).slice(0, FC_MAXS);
+  // OPEN counter: every due card + every new card, no cap.
+  return due.concat(nw);
 }
 const fcSub = (s: string) => SUBJECTS()[s] ? SUBJECTS()[s].ic + ' ' + tr(SUBJECTS()[s].en, SUBJECTS()[s].ar) : tr('General', 'عام');
 const fcSubT = (s: string) => SUBJECTS()[s] ? ((SUBJECTS()[s] as any).ice || SUBJECTS()[s].ic) + ' ' + tr(SUBJECTS()[s].en, SUBJECTS()[s].ar) : tr('General', 'عام');
@@ -1516,13 +1589,13 @@ function Flash({ ctx, arg }: { ctx: any; arg?: string }) {
   if (sub && SUBJECTS()[sub] && SUBJECTS()[sub].yr === curYear()) {
     const sl = list.filter((c: any) => c.sub === sub), st = fcStats(sl);
     const html = '<div class="fade"><h1>' + tr('Rafiq cards', 'كروت رفيق') + '</h1>' + fcTabsH('ready') + '<div class="mt2">' + fcBack('ready', tr('Subjects', 'المواد')) + '</div><div class="card mt2"><h3>' + fcSub(sub) + '</h3><div class="row wrap mt" style="gap:8px"><span class="tag">' + st.n + ' ' + tr('cards', 'كارت') + '</span><span class="tag w">' + st.due + ' ' + tr('due', 'مستحق') + '</span><span class="tag g">' + st.nw + ' ' + tr('new', 'جديد') + '</span></div><div class="row wrap mt2" style="gap:8px"><button class="btn" data-act="fcgo" data-sub="' + sub + '" data-ch="" data-m="smart">' + tr('Smart review', 'مراجعة ذكية') + '</button><button class="btn ghost" data-act="fcgo" data-sub="' + sub + '" data-ch="" data-m="normal">' + tr('Normal review', 'مراجعة عادية') + '</button></div><label class="row mt" style="gap:8px"><input type="checkbox" id="fcsh"> ' + tr('Shuffle (normal review)', 'ترتيب عشوائي (للمراجعة العادية)') + '</label></div>' +
-      '<div class="mt2">' + subChaptersL(sub).map((n2) => { const cl = sl.filter((c: any) => c.ch === +n2), s2 = fcStats(cl); if (!cl.length) return ''; return '<div class="card mt"><div class="row sb wrap"><div><b>' + esc(tr(CHAPTERS()[n2].en, CHAPTERS()[n2].ar)) + '</b><div class="row wrap" style="gap:6px;margin-top:6px"><span class="tag">' + s2.n + '</span><span class="tag w">' + s2.due + ' ' + tr('due', 'مستحق') + '</span><span class="tag g">' + s2.nw + ' ' + tr('new', 'جديد') + '</span></div></div><div class="row" style="gap:6px"><button class="btn sm" data-act="fcgo" data-sub="' + sub + '" data-ch="' + n2 + '" data-m="smart">' + tr('Smart', 'ذكية') + '</button><button class="btn ghost sm" data-act="fcgo" data-sub="' + sub + '" data-ch="' + n2 + '" data-m="normal">' + tr('Normal', 'عادية') + '</button></div></div></div>'; }).join('') + '</div></div>';
+      '<div class="mt2">' + (sub === 'en5' ? EN5_GROUPS.map((g) => { const cards = g.chs.map((n2) => { const cl = sl.filter((c: any) => c.ch === +n2), s2 = fcStats(cl); if (!cl.length) return ''; return '<div class="card mt"><div class="row sb wrap"><div><b>' + esc(tr(CHAPTERS()[n2].en, CHAPTERS()[n2].ar)) + '</b><div class="row wrap" style="gap:6px;margin-top:6px"><span class="tag">' + s2.n + '</span><span class="tag w">' + s2.due + ' ' + tr('due', 'مستحق') + '</span><span class="tag g">' + s2.nw + ' ' + tr('new', 'جديد') + '</span></div></div><div class="row" style="gap:6px"><button class="btn sm" data-act="fcgo" data-sub="' + sub + '" data-ch="' + n2 + '" data-m="smart">' + tr('Smart', 'ذكية') + '</button><button class="btn ghost sm" data-act="fcgo" data-sub="' + sub + '" data-ch="' + n2 + '" data-m="normal">' + tr('Normal', 'عادية') + '</button></div></div></div>'; }).join(''); return cards ? '<h3 class="mt2">' + esc(g.ar) + ' · ' + esc(g.en) + '</h3>' + cards : ''; }).join('') : subChaptersL(sub).map((n2) => { const cl = sl.filter((c: any) => c.ch === +n2), s2 = fcStats(cl); if (!cl.length) return ''; return '<div class="card mt"><div class="row sb wrap"><div><b>' + esc(tr(CHAPTERS()[n2].en, CHAPTERS()[n2].ar)) + '</b><div class="row wrap" style="gap:6px;margin-top:6px"><span class="tag">' + s2.n + '</span><span class="tag w">' + s2.due + ' ' + tr('due', 'مستحق') + '</span><span class="tag g">' + s2.nw + ' ' + tr('new', 'جديد') + '</span></div></div><div class="row" style="gap:6px"><button class="btn sm" data-act="fcgo" data-sub="' + sub + '" data-ch="' + n2 + '" data-m="smart">' + tr('Smart', 'ذكية') + '</button><button class="btn ghost sm" data-act="fcgo" data-sub="' + sub + '" data-ch="' + n2 + '" data-m="normal">' + tr('Normal', 'عادية') + '</button></div></div></div>'; }).join('')) + '</div></div>';
     return <HtmlShell ctx={ctx} html={html} bump={bump} />;
   }
   const allSt = fcStats(list), td = fcToday(), subs2 = subjectsForL();
   const html = '<div class="fade"><h1>' + tr('Rafiq cards', 'كروت رفيق') + '</h1><div class="sub">' + esc(tr(y.en, y.ar)) + '</div>' + fcTabsH('ready') + fcSyncBanner() +
-    '<div class="card mt2"><h3>' + tr("Today's review", 'مراجعة النهاردة') + '</h3><div class="grid g3 mt"><div class="li"><div class="t"><b>' + allSt.due + '</b><span>' + tr('Due today', 'مستحق اليوم') + '</span></div></div><div class="li"><div class="t"><b>' + Math.min(allSt.nw, fcNewLeft()) + '</b><span>' + tr('New available', 'جديد متاح') + '</span></div></div><div class="li"><div class="t"><b>' + (td.n || 0) + '</b><span>' + tr('Reviewed today', 'اتراجع اليوم') + '</span></div></div></div>' +
-    (allSt.due + Math.min(allSt.nw, fcNewLeft()) ? '<button class="btn block mt2" data-act="fcgo" data-sub="" data-ch="" data-m="smart">' + tr('Start smart review', 'ابدأ المراجعة الذكية') + '</button>' : '<div class="note mt2">' + tr('Nothing due today 🎉 You can practice with normal review.', 'مفيش كروت مستحقة النهاردة 🎉 تقدر تراجع مراجعة عادية.') + '</div>') + (allSt.due > FC_MAXS ? '<div class="sub mt">' + tr('You have many overdue cards — each session shows ' + FC_MAXS + '.', 'عندك كروت متأخرة كتير — كل جلسة بتعرض ' + FC_MAXS + '.') + '</div>' : '') + '</div>' +
+    '<div class="card mt2"><h3>' + tr("Today's review", 'مراجعة النهاردة') + '</h3><div class="grid g3 mt"><div class="li"><div class="t"><b>' + allSt.due + '</b><span>' + tr('Due today', 'مستحق اليوم') + '</span></div></div><div class="li"><div class="t"><b>' + allSt.nw + '</b><span>' + tr('New available', 'جديد متاح') + '</span></div></div><div class="li"><div class="t"><b>' + (td.n || 0) + '</b><span>' + tr('Reviewed today', 'اتراجع اليوم') + '</span></div></div></div>' +
+    (allSt.due + allSt.nw ? '<button class="btn block mt2" data-act="fcgo" data-sub="" data-ch="" data-m="smart">' + tr('Start smart review', 'ابدأ المراجعة الذكية') + '</button>' : '<div class="note mt2">' + tr('Nothing due today 🎉 You can practice with normal review.', 'مفيش كروت مستحقة النهاردة 🎉 تقدر تراجع مراجعة عادية.') + '</div>') + '</div>' +
     (subs2.length ? '<div class="grid g3 mt2">' + subs2.map((s) => { const sl = list.filter((c: any) => c.sub === s), st = fcStats(sl); return '<div class="card lrow" data-go="flash" data-arg="ready|' + s + '" style="cursor:pointer"><h3>' + fcSub(s) + '</h3><div class="row wrap mt" style="gap:6px"><span class="tag">' + st.n + ' ' + tr('cards', 'كارت') + '</span><span class="tag w">' + st.due + ' ' + tr('due', 'مستحق') + '</span><span class="tag g">' + st.nw + ' ' + tr('new', 'جديد') + '</span></div></div>'; }).join('') + '</div>' : '<div class="card mt2 empty"><p>' + tr('No subjects for this year yet.', 'لسه مفيش مواد للسنة دي.') + '</p></div>') + '</div>';
   return <HtmlShell ctx={ctx} html={html} bump={bump} />;
 }

@@ -7,6 +7,11 @@ import { RF, maybeToast } from '@/lib/features';
 import { AppCtx } from './App';
 import { ic } from './Icon';
 
+/* Marker emojis shown next to a question while testing — all that apply, in
+   this order: 🔥 most-repeated (rp>0), ✏️ book-only, ❗ sources disagree,
+   ❓ source unknown, ✂️ truncated text. */
+const qMarks = (q: any) => (q.rp ? '🔥 ' : '') + (q.bk ? '✏️ ' : '') + (q.dg ? '❗ ' : '') + (q.uq ? '❓ ' : '') + (q.tr ? '✂️ ' : '');
+
 interface GState {
   mode: string; queue: Q[]; i: number; st: string[]; res: any[];
   start: number; pts: number; retried: Record<string, number>;
@@ -62,6 +67,15 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
   function initCur() {
     const g = G.current!;
     const q = g.queue[g.i];
+    const sv = (q as any)._saved;
+    if (sv && sv.done) {
+      // Returning to an already-answered question (via "السابق"): show it
+      // read-only with its previous result — no re-answering, no double points.
+      g.cur = { q, hint: sv.hint || 0, hcost: sv.hcost || 0, done: true, sel: sv.sel ?? null, xs: sv.xs || {}, wb: false, grp: null, hints: sv.hints || [], fc: !!sv.fc, r: sv.r, ok: sv.ok, earned: sv.earned, shown: !!sv.shown, skipped: !!sv.skipped, grpEarned: sv.grpEarned, grpShown: sv.grpShown, grpSkipped: sv.grpSkipped, killed: sv.killed };
+      setTaVal(sv.taVal || '');
+      setWbSeq(null); setWbGrp(null);
+      return;
+    }
     // Flashcard mode for written-answer types (d/c/s): no word-bank grouping,
     // each question stands alone — show the question, reveal the model answer,
     // then self-grade with صح / خطأ.
@@ -69,6 +83,15 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
     setTaVal('');
     if (q.t === 'd' || q.t === 'c' || q.t === 's') return;
     buildWB();
+  }
+
+  /* Save the current question's state on its queue item, so "السابق" can
+     restore it exactly (answer, feedback, points). Keyed by question object,
+     not by index, so retry re-inserts shifting the queue can't misalign it. */
+  function saveCur() {
+    const g = G.current!; const c = g.cur; if (!c) return;
+    const q: any = g.queue[g.i];
+    q._saved = { done: c.done, sel: c.sel, xs: c.xs, ok: c.ok, earned: c.earned, r: c.r, shown: c.shown, skipped: c.skipped, fc: c.fc, taVal, hints: c.hints, hint: c.hint, hcost: c.hcost, killed: c.killed, grpEarned: c.grpEarned, grpShown: c.grpShown, grpSkipped: c.grpSkipped };
   }
 
   function buildWB() {
@@ -147,7 +170,9 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
     g.st[g.i] = ok ? 'ok' : 'no';
     g.res.push({ id: q.id, q, ok, ratio: r.ratio, pts: earned, yours: r.yours, shown, retry: !!g.retried[q.id] });
     const rc = g.retried[q.id] || 0;
-    if (!ok && q.t !== 's' && g.mode === 'review' && rc < 2) {
+    /* Wrong answer → the question comes back ~4 questions later (max 2 retries),
+       in study and review modes. Exam mode is excluded so the exam stays fixed. */
+    if (!ok && q.t !== 's' && g.mode !== 'exam' && rc < 2) {
       g.retried[q.id] = rc + 1;
       const at = Math.min(g.queue.length, g.i + 4);
       g.queue.splice(at, 0, prepare(origMap.current[q.id] || q));
@@ -273,9 +298,19 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
   function next() {
     stopMic();
     const g = G.current!;
+    saveCur();
     g.i++;
     if (g.i >= g.queue.length) finish(false);
     else { initCur(); rerender(); }
+  }
+
+  function prev() {
+    stopMic();
+    const g = G.current!;
+    if (g.i <= 0) return;
+    saveCur();
+    g.i--;
+    initCur(); rerender();
   }
 
   function finish(timeUp: boolean) {
@@ -409,7 +444,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
           <div className="qen">{ARQ(q) ? 'أكمل الفراغات في الجمل التالية' : 'Fill in the blanks in the sentences below'}</div>
         ) : (
           <>
-            <div className="qen">{q.q}</div>
+            <div className="qen">{qMarks(q)}{q.q}</div>
             <div className="qar ar ar-opt" lang="ar">{q.qa}</div>
           </>
         )}
@@ -543,7 +578,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
                   <div className="head"><span>{c.grpSkipped ? <>⏭ Skipped <span className="ar" style={{ fontSize: 14, fontWeight: 600 }}>· متخطي</span></> : !c.grpShown ? <>✅ Excellent! <span className="ar" style={{ fontSize: 14, fontWeight: 600 }}>· ممتاز! إجابة كاملة</span></> : <>Answer shown <span className="ar" style={{ fontSize: 14, fontWeight: 600 }}>· تم عرض الإجابة</span></>}</span><span style={{ fontSize: 14 }}>+{c.grpEarned} pts</span></div>
                   <div className="model"><div className="lbl">Model answer · الإجابة النموذجية</div>
                     {wbGrp.mem.map((m: any, i: number) => (
-                      <div key={i}><p dir="auto">{m.q.q}</p><p dir="auto"><b>{m.q.a}</b></p></div>
+                      <div key={i}><p dir="auto">{qMarks(m.q)}{m.q.q}</p><p dir="auto"><b>{m.q.a}</b></p></div>
                     ))}
                   </div>
                 </div>
@@ -591,6 +626,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
         <div className="acts" id="acts">
           {!c.done && (
             <>
+              <button className="btn ghost" onClick={prev} disabled={g.i === 0}>← السابق</button>
               {!exam && !isFC && (
                 <>
                   <button className="btn ghost" onClick={hint}>{ic('bulb', 'sm')} Hint · تلميح</button>
@@ -620,7 +656,10 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
             </>
           )}
           {c.done && (
-            <button className="btn big" onClick={next} autoFocus>{g.i + 1 >= g.queue.length ? 'Finish · إنهاء' : 'Next · التالي'} →</button>
+            <>
+              <button className="btn ghost" onClick={prev} disabled={g.i === 0}>← السابق</button>
+              <button className="btn big" onClick={next} autoFocus style={{ flex: 1 }}>{g.i + 1 >= g.queue.length ? 'Finish · إنهاء' : 'Next · التالي'} →</button>
+            </>
           )}
         </div>
       </div>

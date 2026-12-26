@@ -20,7 +20,7 @@ const RTYPE = [
 ];
 const RAR = { d: 'ar', opts: [{ v: 'ar', en: 'Show Arabic', ar: 'إظهار العربي' }, { v: 'off', en: 'English only', ar: 'إنجليزي بس' }] };
 const RTIME = { opts: [15, 20, 30, 45, 60], d: 30 };
-const RCOUNT = { n: 10 };
+const RCOUNT = { n: 1000000 }; /* "all questions" default — the room counter is OPEN (unused constant kept for consistency with RCFG) */
 const RCAPS = { min: 2, max: 8, d: 4 };
 const CH_GAP = 150;
 function genCode() { const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ'; let c = ''; for (let i = 0; i < 5; i++) c += A[Math.floor(Math.random() * A.length)]; return c; }
@@ -44,7 +44,7 @@ export default function ArenaView({ ctx, arg }: { ctx: any; arg?: any }) {
     let alive = true;
     let R: any = null;
     let ALL: any[] = [];
-    const RCFG: any = { topics: new Set<string>(), types: new Set<string>(['m', 't']), n: 10, timer: 30, cap: 4, ar: true };
+    const RCFG: any = { topics: new Set<string>(), types: new Set<string>(['m', 't']), n: 1000000, timer: 30, cap: 4, ar: true }; /* n = 1000000 means "الكل · all questions" — the room counter is OPEN by default; smaller counts are only an explicit chip choice */
     const ACTL: Record<string, (el: HTMLElement) => any> = {};
     const $ = (s: string) => box.querySelector(s) as any;
     const main = (html: string) => {
@@ -96,11 +96,14 @@ export default function ArenaView({ ctx, arg }: { ctx: any; arg?: any }) {
     ACTL.rcreate = function () {
       const tk = chTopics();
       if (!RCFG.topics.size) tk.forEach((k: string) => RCFG.topics.add(k));
-      main('<div class="fade ar-create"><button class="btn ghost sm" data-go="arena">' + icH('back', 'sm') + ' Back</button><h1 class="mt">Create Competition</h1>' + chSelect() + '<div class="grid g21 mt2"><div class="card"><h3>Subjects · المواضيع</h3><div class="grid g2 mt tpv tpv4">' + tk.map((k: string) => '<button class="check' + (RCFG.topics.has(k) ? ' on' : '') + '" data-act="rtp" data-k="' + k + '"><i>' + icH('check') + '</i><span>' + TOPIC(k).ic + ' ' + TOPIC(k).en + '</span></button>').join('') + '</div><h3 style="margin-top:18px">Question types</h3><div class="row wrap mt">' + ['m', 't'].map((k) => '<button class="chip' + (RCFG.types.has(k) ? ' on' : '') + '" data-act="rty" data-k="' + k + '">' + TYPES[k].en + '</button>').join('') + '</div><h3 style="margin-top:18px">Questions · <span id="rn">' + RCFG.n + '</span></h3><input type="range" id="rnr" min="5" max="30" step="1" value="' + RCFG.n + '" style="margin-top:10px"></div>' +
-        '<div class="card"><h3>Timer per question</h3><div class="seg mt">' + [15, 30, 45, 60].map((s) => '<button class="' + (RCFG.timer === s ? 'on' : '') + '" data-act="rtm" data-k="' + s + '">' + s + 's</button>').join('') + '</div><button class="check' + (RCFG.ar ? ' on' : '') + '" data-act="rar" style="margin-top:16px"><i>' + icH('check') + '</i><span>Show Arabic translation<small class="ar" style="display:block;color:var(--muted)">إظهار الترجمة العربية</small></span></button><div class="note" style="margin-top:8px">⏱ If the timer runs out, the question counts as wrong automatically · لو الوقت خلص السؤال بيتحسب غلط</div><h3 style="margin-top:18px">Players (max)</h3><div class="seg mt">' + [2, 3, 4].map((s) => '<button class="' + (RCFG.cap === s ? 'on' : '') + '" data-act="rcp" data-k="' + s + '">' + s + '</button>').join('') + '</div><div class="li" style="margin-top:16px"><div class="t"><b>' + Math.min(RCFG.n, poolNowR().length) + ' questions</b><span>≈ ' + Math.ceil(Math.min(RCFG.n, poolNowR().length) * RCFG.timer * 0.6 / 60) + ' min</span></div></div><button class="btn big block mt2" data-act="rmake"' + (poolNowR().length ? '' : ' disabled') + '>Create Room</button></div></div></div>');
-      $('#rnr').oninput = (e: any) => { RCFG.n = +e.target.value; $('#rn').textContent = RCFG.n; };
-      $('#rnr').onchange = () => rr(ACTL.rcreate as any);
+      const inRoom = !!(R && R.phase === 'final' && (R as any).newRound);
+      const pool = poolNowR();
+      const nLabel = RCFG.n >= 1000000 ? 'الكل · All' : String(RCFG.n);
+      const nChips = [10, 20, 30, 50, 100].map((n) => '<button class="chip' + (RCFG.n === n ? ' on' : '') + '" data-act="rncount" data-k="' + n + '">' + n + '</button>').join('') + '<button class="chip' + (RCFG.n >= 1000000 ? ' on' : '') + '" data-act="rncount" data-k="all">الكل 🌐</button>';
+      main('<div class="fade ar-create">' + (inRoom ? '<button class="btn ghost sm" data-act="rnewback">' + icH('back', 'sm') + ' Back</button><h1 class="mt">🎲 جولة جديدة · New Round</h1><div class="sub">غيّر المادة والإعدادات وابدأ جولة تانية من غير ما تطلع من الروم · Change the subject and settings, then start another round in this same room</div>' : '<button class="btn ghost sm" data-go="arena">' + icH('back', 'sm') + ' Back</button><h1 class="mt">Create Competition</h1>') + chSelect() + '<div class="grid g21 mt2"><div class="card"><h3>Subjects · المواضيع</h3><div class="grid g2 mt tpv tpv4">' + tk.map((k: string) => '<button class="check' + (RCFG.topics.has(k) ? ' on' : '') + '" data-act="rtp" data-k="' + k + '"><i>' + icH('check') + '</i><span>' + TOPIC(k).ic + ' ' + TOPIC(k).en + '</span></button>').join('') + '</div><h3 style="margin-top:18px">Question types</h3><div class="row wrap mt">' + ['m', 't'].map((k) => '<button class="chip' + (RCFG.types.has(k) ? ' on' : '') + '" data-act="rty" data-k="' + k + '">' + TYPES[k].en + '</button>').join('') + '</div><h3 style="margin-top:18px">Questions · عدد الأسئلة: <span id="rn">' + nLabel + '</span></h3><div class="row wrap mt">' + nChips + '</div><div class="note" style="margin-top:8px">المتاح دلوقتي: ' + pool.length + ' سؤال · لو اخترت عدد أكبر من المتاح هنستخدم كل الأسئلة الموجودة</div></div>' +
+        '<div class="card"><h3>Timer per question</h3><div class="seg mt">' + [15, 30, 45, 60].map((s) => '<button class="' + (RCFG.timer === s ? 'on' : '') + '" data-act="rtm" data-k="' + s + '">' + s + 's</button>').join('') + '</div><button class="check' + (RCFG.ar ? ' on' : '') + '" data-act="rar" style="margin-top:16px"><i>' + icH('check') + '</i><span>Show Arabic translation<small class="ar" style="display:block;color:var(--muted)">إظهار الترجمة العربية</small></span></button><div class="note" style="margin-top:8px">⏱ If the timer runs out, the question counts as wrong automatically · لو الوقت خلص السؤال بيتحسب غلط</div>' + (inRoom ? '' : '<h3 style="margin-top:18px">Players (max)</h3><div class="seg mt">' + [2, 3, 4].map((s) => '<button class="' + (RCFG.cap === s ? 'on' : '') + '" data-act="rcp" data-k="' + s + '">' + s + '</button>').join('') + '</div>') + '<div class="li" style="margin-top:16px"><div class="t"><b>' + Math.min(RCFG.n, pool.length) + ' questions</b><span>≈ ' + Math.ceil(Math.min(RCFG.n, pool.length) * RCFG.timer * 0.6 / 60) + ' min</span></div></div>' + (inRoom ? '<button class="btn big block mt2" data-act="rnewstart"' + (pool.length ? '' : ' disabled') + '>▶ ابدأ الجولة · Start Round</button>' : '<button class="btn big block mt2" data-act="rmake"' + (pool.length ? '' : ' disabled') + '>Create Room</button>') + '</div></div></div>');
     };
+    ACTL.rncount = (el) => { const k = el.dataset.k!; RCFG.n = k === 'all' ? 1000000 : +k; rr(ACTL.rcreate as any); };
     ACTL.rtp = (el) => { const k = el.dataset.k!; RCFG.topics.has(k) ? RCFG.topics.delete(k) : RCFG.topics.add(k); rr(ACTL.rcreate as any); };
     ACTL.rty = (el) => { const k = el.dataset.k!; if (RCFG.types.has(k) && RCFG.types.size === 1) return; RCFG.types.has(k) ? RCFG.types.delete(k) : RCFG.types.add(k); rr(ACTL.rcreate as any); };
     ACTL.rar = () => { RCFG.ar = !RCFG.ar; rr(ACTL.rcreate as any); };
@@ -114,6 +117,28 @@ export default function ArenaView({ ctx, arg }: { ctx: any; arg?: any }) {
         await DB.put('/rooms/' + code, { host: S.uid, status: 'lobby', created: { '.sv': 'timestamp' }, cfg: { timer: RCFG.timer, cap: RCFG.cap, n: qids.length, topics: [...RCFG.topics], types: [...RCFG.types], ar: RCFG.ar }, qids, players: { [S.uid]: { name: S.name || 'Host', seen: { '.sv': 'timestamp' }, j: { '.sv': 'timestamp' }, pts: 0, ans: 0, cor: 0 } } });
         enterRoom(code, true);
       } catch (e) { toast('<div>Could not create room. Check database settings.</div>', 3500); }
+    };
+    /* ---- new round inside the same room (host picks new settings, same code/members) ---- */
+    ACTL.rnewround = function () {
+      if (!R || !R.room || !R.host) return;
+      const cfg = R.room.cfg || {};
+      RCFG.topics = new Set(cfg.topics || []); RCFG.types = new Set(cfg.types || ['m', 't']);
+      RCFG.n = cfg.n || 1000000; RCFG.timer = cfg.timer || 30; RCFG.cap = cfg.cap || 4; RCFG.ar = cfg.ar !== false;
+      R.newRound = true; rr(ACTL.rcreate as any);
+    };
+    ACTL.rnewback = function () { if (!R) return; R.newRound = false; finalView(); };
+    ACTL.rnewstart = async function (el: HTMLElement) {
+      if (!R || !R.host || !R.room) return;
+      const pool = poolNowR(); if (!pool.length) return;
+      (el as HTMLButtonElement).disabled = true;
+      const qids = shuffle(pool).slice(0, Math.min(RCFG.n, pool.length)).map((q: any) => q.id);
+      try {
+        const code = R.code, players = R.room.players || {};
+        await DB.patch('/rooms/' + code, { status: 'live', startAt: { '.sv': 'timestamp' }, rematch: null, cfg: { timer: RCFG.timer, cap: RCFG.cap, n: qids.length, topics: [...RCFG.topics], types: [...RCFG.types], ar: RCFG.ar }, qids });
+        await Promise.all(Object.keys(players).map((uid: string) => DB.patch('/rooms/' + code + '/players/' + uid, { pts: 0, ans: 0, cor: 0, done: false }).catch(() => { })));
+        R.newRound = false; R.fsig = null; R.sig = null;
+        pollRoom();
+      } catch (e) { toast('<div>مشكلة في بدء الجولة الجديدة · Could not start the new round</div>', 3000); (el as HTMLButtonElement).disabled = false; }
     };
     ACTL.rjoin = async function () {
       const code = (($('#jc') && $('#jc').value) || '').trim().toUpperCase(), m = $('#jm'); m.textContent = '';
@@ -153,10 +178,12 @@ export default function ArenaView({ ctx, arg }: { ctx: any; arg?: any }) {
         if (!room) { clearInterval(R.poll); clearInterval(R.hb); R = null; toast('<div>The room was closed by the host · الروم اتقفل</div>', 3500); arenaHome(); return; }
         R.room = room;
         if (!room.players || !room.players[S.uid]) { clearInterval(R.poll); R = null; toast('<div>You are no longer in this room</div>', 3000); arenaHome(); return; }
+        if (R.phase === 'final' && room.status === 'live') { R.fsig = null; beginLive(); return; }
+        if (R.phase === 'final' && room.status === 'lobby') { R.phase = 'lobby'; R.sig = null; R.fsig = null; lobbyView(); return; }
         if (R.phase === 'final' && room.rematch && String(room.rematch) !== code) { await followRematch(String(room.rematch)); return; }
         if (R.phase === 'lobby') { if (room.status === 'live') beginLive(); else lobbyView(); }
         else if (R.phase === 'live') { liveBoard(); }
-        else if (R.phase === 'final') { finalView(); }
+        else if (R.phase === 'final') { if (!R.newRound) finalView(); }
       } catch (e) { } finally { if (R) R.busy = 0; }
     }
     async function followRematch(code: string): Promise<boolean> {
@@ -192,7 +219,7 @@ export default function ArenaView({ ctx, arg }: { ctx: any; arg?: any }) {
     ACTL.rstart = async () => { if (!R || !R.host) return; try { await DB.patch('/rooms/' + R.code, { status: 'live', startAt: { '.sv': 'timestamp' } }); pollRoom(); } catch (e) { } };
 
     function beginLive() {
-      sessMark('room'); R.phase = 'live'; R.qs = R.room.qids.map((id: string) => prepare(byId()[id], true)); R.i = 0; R.me = { done: false, pts: 0, ans: 0, cor: 0 }; R.res = [];
+      sessMark('room'); R.phase = 'live'; R.qs = R.room.qids.map((id: string) => prepare(byId()[id], true)); R.i = 0; R.me = { done: false, pts: 0, ans: 0, cor: 0 }; R.res = []; R.fsig = null; R.newRound = false;
       R.cd = 3;
       main('<div class="fade empty"><h1>Get ready…</h1><div class="code" id="cd">3</div></div>');
       const t = setInterval(() => { if (!R || R.phase !== 'live' || !alive) { clearInterval(t); return; } R.cd--; const e = $('#cd'); if (e) e.textContent = R.cd || 'GO'; if (R.cd < 0) { clearInterval(t); rq(); } }, 800);
@@ -247,7 +274,22 @@ export default function ArenaView({ ctx, arg }: { ctx: any; arg?: any }) {
       const me = pl.findIndex((p: any) => p.uid === S.uid) + 1;
       if (all && !R.saved) { R.saved = true; const x = ((S as any).rooms || []).find((z: any) => z.code === R.code); if (x) { x.rank = me; x.pts = R.me.pts; } save(); }
       const pod = [pl[1], pl[0], pl[2]].map((p: any) => p ? '<div class="pc' + (p === pl[0] ? ' p1' : '') + '">' + (p === pl[0] ? icH('crown', 'crown') : '') + avatar(p.name, 'lg', undefined, p.av, p.avm ? p.uid : null) + '<b>' + esc(p.name) + '</b><span>' + (p.pts || 0) + ' pts</span></div>' : '<div></div>').join('');
-      main('<div class="fade ar-final"><h1>' + (all ? 'Final Results 🏆' : 'Waiting for others…') + '</h1><div class="sub">' + (all ? (me === 1 ? 'You won! · مبروك، انت الأول 🎉' : 'You finished #' + me) : 'Your score is saved · ' + pl.filter((p: any) => !p.done).length + ' still playing') + '</div><div class="podium mt2">' + pod + '</div><div class="card"><h3>Standings</h3><div class="mt">' + pl.map((p: any, i: number) => '<div class="lrow' + (p.uid === S.uid ? ' me' : '') + (i === 0 && all ? ' top' : '') + '"><span class="rank r' + (i < 3 ? i + 1 : '') + '">' + (i + 1) + '</span>' + avatar(p.name, '', !!on[p.uid], p.av, p.avm ? p.uid : null) + '<div class="n">' + esc(p.name) + (i === 0 && all ? icH('crown', 'crown') : '') + (p.uid === r.host ? ' <span class="tag w">Host</span>' : '') + '<small>' + (p.cor || 0) + '/' + r.cfg.n + ' correct · ' + (p.done ? 'Finished' : 'Playing…') + '</small></div><div class="p">' + (p.pts || 0) + '<small>pts</small></div></div>').join('') + '</div></div><div class="row wrap mt2"><button class="btn" data-act="rrematch">🔄 ' + tr('Rematch', 'إعادة المباراة') + '</button><button class="btn" data-act="rfShareRoom">📤 ' + tr('Share result', 'شارك النتيجة') + '</button><button class="btn" data-go="arena">Back to Arena</button><button class="btn ghost" data-go="board">Global Leaderboard</button></div></div>');
+      /* mistakes review: only MY wrong answers, with the correct answer each time */
+      const mistakesHtml = () => {
+        const res = R.res || [], qs = R.qs || [];
+        if (!res.length) return '';
+        const byId: any = {}; qs.forEach((q: any) => { byId[q.id] = q; });
+        const wrong = res.filter((w: any) => !w.ok);
+        if (!wrong.length) return '<div class="card mt2"><h3>❌ أخطائي في الجولة · My mistakes</h3><div class="empty mt">🎉 مفيش أخطاء — كل إجاباتك صح! · Perfect round, no mistakes</div></div>';
+        const items = wrong.map((w: any, i: number) => {
+          const q = byId[w.id]; if (!q) return '';
+          const correct = q.t === 'm' ? esc(q.o[q.c]) + (q.oa && q.oa[q.c] ? ' <span class="ar ar-opt">' + esc(q.oa[q.c]) + '</span>' : '') : (q.v ? 'صح ✓ True' : 'خطأ ✗ False');
+          const yours = w.sel < 0 ? '⏰ انتهى الوقت — مفيش إجابة · No answer' : q.t === 'm' ? esc(q.o[w.sel]) + (q.oa && q.oa[w.sel] ? ' <span class="ar ar-opt">' + esc(q.oa[w.sel]) + '</span>' : '') : (w.sel === 1 ? 'صح ✓ True' : 'خطأ ✗ False');
+          return '<div class="li" style="align-items:flex-start"><div class="t" style="width:100%"><b>' + (i + 1) + '. ' + esc(q.q) + '</b>' + (q.qa ? '<span class="ar ar-opt">' + esc(q.qa) + '</span>' : '') + '<span>❌ إجابتك: ' + yours + '</span><span style="color:var(--good)">✅ الإجابة الصح: ' + correct + '</span>' + (q.e ? '<span class="note">' + esc(q.e) + '</span>' : '') + (q.ea ? '<span class="ar ar-opt">' + esc(q.ea) + '</span>' : '') + '</div></div>';
+        }).join('');
+        return '<div class="card mt2"><h3>❌ أخطائي في الجولة · My mistakes (' + wrong.length + ')</h3><div class="mt">' + items + '</div><div class="note mt">دي أخطائك انت بس — كل لاعب بيشوف أخطاءه هو · Only your own mistakes are shown</div></div>';
+      };
+      main('<div class="fade ar-final"><h1>' + (all ? 'Final Results 🏆' : 'Waiting for others…') + '</h1><div class="sub">' + (all ? (me === 1 ? 'You won! · مبروك، انت الأول 🎉' : 'You finished #' + me) : 'Your score is saved · ' + pl.filter((p: any) => !p.done).length + ' still playing') + '</div><div class="podium mt2">' + pod + '</div><div class="card"><h3>Standings</h3><div class="mt">' + pl.map((p: any, i: number) => '<div class="lrow' + (p.uid === S.uid ? ' me' : '') + (i === 0 && all ? ' top' : '') + '"><span class="rank r' + (i < 3 ? i + 1 : '') + '">' + (i + 1) + '</span>' + avatar(p.name, '', !!on[p.uid], p.av, p.avm ? p.uid : null) + '<div class="n">' + esc(p.name) + (i === 0 && all ? icH('crown', 'crown') : '') + (p.uid === r.host ? ' <span class="tag w">Host</span>' : '') + '<small>' + (p.cor || 0) + '/' + r.cfg.n + ' correct · ' + (p.done ? 'Finished' : 'Playing…') + '</small></div><div class="p">' + (p.pts || 0) + '<small>pts</small></div></div>').join('') + '</div></div>' + mistakesHtml() + '<div class="row wrap mt2">' + (all && R.host ? '<button class="btn" data-act="rnewround">🎲 ' + tr('New round in this room', 'جولة جديدة في نفس الروم') + '</button>' : '') + '<button class="btn" data-act="rrematch">🔄 ' + tr('Rematch', 'إعادة المباراة') + '</button><button class="btn" data-act="rfShareRoom">📤 ' + tr('Share result', 'شارك النتيجة') + '</button><button class="btn" data-go="arena">Back to Arena</button><button class="btn ghost" data-go="board">Global Leaderboard</button></div>' + (all && !R.host ? '<div class="note mt" style="text-align:center">صاحب الروم يقدر يبدأ جولة جديدة من نفس الروم · The host can start a new round in this room</div>' : '') + '</div>');
     }
     ACTL.rrematch = async function (el: HTMLElement) {
       if (!R || !R.room) return;
@@ -395,16 +437,23 @@ async function pollAdmin() {
 export function notesCount() { return NOTES.length + ANNS.length; }
 
 function noteHtml(n: any) {
-  if (n.type === 'challenge') return '<div class="li" style="align-items:flex-start"><div class="t"><b>⚔ ' + esc(n.fromName) + ' challenged you!</b><span>Duel: 10 questions' + (n.lbl ? ' · ' + esc(n.lbl) : '') + ' · whoever scores more takes the higher rank. Declining costs you <b>10 pts</b>.<br><span class="ar">' + esc(n.fromName) + ' بيتحداك! لو رفضت هيتخصم منك 10 نقاط.</span></span><div class="row mt"><button class="btn sm" data-act="chacc" data-id="' + esc(n.id) + '">Accept · قبول</button><button class="btn sm danger" data-act="chdec" data-id="' + esc(n.id) + '">Decline −10 · رفض</button></div></div></div>';
+  if (n.type === 'challenge') return '<div class="li" style="align-items:flex-start"><div class="t"><b>⚔ ' + esc(n.fromName) + ' challenged you!</b><span>Duel' + (n.lbl ? ' · ' + esc(n.lbl) : '') + ' · whoever scores more takes the higher rank. Declining costs you <b>10 pts</b>.<br><span class="ar">' + esc(n.fromName) + ' بيتحداك! لو رفضت هيتخصم منك 10 نقاط.</span></span><div class="row mt"><button class="btn sm" data-act="chacc" data-id="' + esc(n.id) + '">Accept · قبول</button><button class="btn sm danger" data-act="chdec" data-id="' + esc(n.id) + '">Decline −10 · رفض</button></div></div></div>';
   if (n.type === 'declined') return '<div class="li"><div class="t"><b>' + esc(n.fromName) + ' declined your challenge</b><span>They lost 10 pts · اتخصم منه 10 نقاط</span></div></div>';
   if (n.type === 'accepted') return '<div class="li"><div class="t"><b>' + esc(n.fromName) + ' accepted your challenge!</b><span>Check your room lobby · ادخل اللوبي</span></div></div>';
   if (n.type === 'ann') return '<div class="li" style="align-items:flex-start"><div class="t"><b>📢 ' + esc(n.title) + '</b><span>' + esc(n.body) + '</span><span class="sub">' + esc(n.by || '') + '</span></div></div>';
   return '';
 }
+function legendHtml() {
+  const row = (e: string, t: string, s: string) => '<div class="li"><div class="t"><b style="font-size:20px">' + e + '</b><span>' + tr(t, s) + '</span></div></div>';
+  return '<div class="card mt2"><h3>' + tr('Emoji legend', 'فهرس الإيموجي') + '</h3>' +
+    row('🔥', 'Most repeated — this question appears often in banks and exams', 'الأكثر تكراراً — السؤال ده متكرر في البنوك والامتحانات') +
+    row('✏️', 'Book-only — from the ministry book, not in any bank or exam', 'من الكتاب بس — مش موجود في بنك ولا امتحان') +
+    row('❗', 'Sources disagree on its answer — the stored answer follows the book', 'في اختلاف بين المصادر على إجابته — والإجابة المخزنة هي الصح حسب الكتاب') +
+    row('❓', 'Source unknown — we could not tell where this question came from', 'مصدر السؤال مش معروف') + '</div>';
+}
 function openNotes(ctx: any) {
-  const m: any = ctx.meta || {}; const DU: string[] = m.DUAS || []; const DE: string[] = m.DEAD || [];
-  const k = DU.length ? Math.floor(Math.random() * DU.length) : 0; const s: any = S; s.bell = 0; save();
-  ctx.modal(mwrap(ctx, '<div class="row sb"><h2>Notifications</h2><button class="icon-btn" data-act="mclose" aria-label="close">' + icH('x') + '</button></div><div class="mt">' + (NOTES.length + ANNS.length ? ANNS.concat(NOTES).map(noteHtml).join('') : '<div class="empty">No new notifications · مفيش إشعارات</div>') + '</div>' + (DU.length ? '<div class="card mt2" style="border-color:rgba(251,191,36,.35)"><div class="ar" style="font-size:14px">' + DU[k] + '</div><div class="ar" style="font-size:14px;margin-top:6px">' + (DE.length ? DE[k % DE.length] : '') + '</div></div>' : '')));
+  const s: any = S; s.bell = 0; save();
+  ctx.modal(mwrap(ctx, '<div class="row sb"><h2>Notifications</h2><button class="icon-btn" data-act="mclose" aria-label="close">' + icH('x') + '</button></div><div class="mt">' + (NOTES.length + ANNS.length ? ANNS.concat(NOTES).map(noteHtml).join('') : '<div class="empty">No new notifications · مفيش إشعارات</div>') + '</div>' + legendHtml()));
   NOTES.filter(n => n.type !== 'challenge').forEach(n => DB.req('DELETE', '/inbox/' + S.uid + '/' + n.id).catch(() => { }));
   s.annSeen = s.annSeen || {}; ANNS.forEach(n => { s.annSeen[n.aid] = 1; }); ANNS = []; save();
   NOTES = NOTES.filter(n => n.type === 'challenge'); emit();
@@ -423,9 +472,10 @@ export function NotesBell({ ctx }: { ctx: any }) {
 export function installChallengeActs(ctx: any) {
   ACTREG.chal = function (el: HTMLElement, c: any) {
     if (!subjectsFor().length) { toast(tr('No subjects for your year yet · لسه مفيش مواد لسنتك', 'لسه مفيش مواد'), 3000); return; }
-    CHP = { uid: el.getAttribute('data-u'), name: el.getAttribute('data-n'), sub: S.sub, ch: 'all', ar: true };
+    CHP = { uid: el.getAttribute('data-u'), name: el.getAttribute('data-n'), sub: S.sub, ch: 'all', ar: true, n: 1000000 };
     chpModal(c || ctx);
   };
+  ACTREG.chpn = function (el: HTMLElement, c: any) { const k = el.dataset.k!; CHP.n = k === 'all' ? 1000000 : +k; chpModal(c || ctx); };
   ACTREG.chpar = function (_el: HTMLElement, c: any) { CHP.ar = !CHP.ar; chpModal(c || ctx); };
   ACTREG.chpx = function (_el: HTMLElement, c: any) { CHP = null; (c || ctx).modal(null); };
   ACTREG.chpgo = async function (el: HTMLElement, c: any) {
@@ -445,7 +495,7 @@ export function installChallengeActs(ctx: any) {
       if (pool.length < 3) { toast(tr('Not enough questions in this module · الأسئلة مش كفاية', 'الأسئلة مش كفاية'), 3000); (el as HTMLButtonElement).disabled = false; return; }
       const inbox = await DB.get('/inbox/' + uid) || {};
       if (Object.values(inbox).some((n: any) => n.type === 'challenge' && n.from === S.uid)) { toast('<div>' + tr('You already challenged', 'انت متحدي') + ' ' + esc(name) + '. ' + tr('Wait for the answer.', 'استنى الرد.') + '</div>', 3500); (el as HTMLButtonElement).disabled = false; return; }
-      const qids = shuffle(pool).slice(0, 10).map((q: any) => q.id);
+      const qids = shuffle(pool).slice(0, Math.min(CHP.n || 1000000, pool.length)).map((q: any) => q.id);
       const subjMeta: any = (ctx.meta as Meta).SUBJECTS || {};
       const lbl = ((subjMeta as any)[st] ? (subjMeta as any)[st].ar : st) + ' · ' + (chc === 'all' ? tr('كل الشباتر', 'كل الشباتر') : tr('الشابتر ', 'الشابتر ') + (ns.indexOf(String(chc)) + 1));
       let code: any, tries = 0;
@@ -520,6 +570,7 @@ export function installChallengeActs(ctx: any) {
     const html = '<div class="card"><h2>⚔ ' + tr('Challenge', 'تحدي') + ' ' + esc(CHP.name) + '</h2><div class="sub">' + tr('Pick the subject and module · اختار المادة والموديول', 'اختار المادة والموديول') + '</div>' +
       '<div class="mt2"><label class="sub">🎓 ' + tr('Subject · المادة', 'المادة') + '</label><select data-chp="sub">' + list.map((s2: string) => '<option value="' + s2 + '"' + (CHP.sub === s2 ? ' selected' : '') + '>' + ((subjMeta[s2] || {}).en || s2) + ' — ' + ((subjMeta[s2] || {}).ar || '') + '</option>').join('') + '</select></div>' +
       '<div class="mt"><label class="sub">📚 ' + tr('Module · الموديول', 'الموديول') + '</label><select data-chp="ch"><option value="all"' + (CHP.ch === 'all' ? ' selected' : '') + '>' + tr('All chapters · كل الشباتر', 'كل الشباتر') + '</option>' + chNs.map(n => '<option value="' + n + '"' + (String(CHP.ch) === String(n) ? ' selected' : '') + '>' + esc(chLabel(meta, n)) + '</option>').join('') + '</select></div>' +
+      '<div class="mt"><label class="sub">❓ ' + tr('Questions · عدد الأسئلة', 'عدد الأسئلة') + '</label><div class="row wrap mt">' + [10, 20, 30, 50].map((n) => '<button class="chip' + (CHP.n === n ? ' on' : '') + '" data-act="chpn" data-k="' + n + '">' + n + '</button>').join('') + '<button class="chip' + ((CHP.n || 1000000) >= 1000000 ? ' on' : '') + '" data-act="chpn" data-k="all">الكل 🌐</button></div><div class="sub mt">' + Math.min(CHP.n || 1000000, pool) + ' ' + tr('questions in this duel', 'سؤال في التحدي ده') + '</div></div>' +
       '<div class="row sb mt2"><div><b>' + tr('Arabic translation · الترجمة العربية', 'الترجمة العربية') + '</b><div class="sub">' + tr('Show Arabic under each question · إظهار العربي', 'إظهار العربي') + '</div></div><button class="toggle' + (CHP.ar ? ' on' : '') + '" data-act="chpar" aria-label="Arabic"></button></div>' +
       '<div class="sub mt">' + pool + ' ' + tr('questions available · declining costs them 10 pts · لو رفض هيتخصم منه 10 نقاط', 'سؤال متاح · لو رفض هيتخصم منه 10 نقاط') + '</div>' +
       '<div class="row mt2"><button class="btn" data-act="chpgo" data-u="' + CHP.uid + '" data-n="' + esc(CHP.name) + '">' + tr('Send challenge · ابعت التحدي', 'ابعت التحدي') + '</button><button class="btn ghost" data-act="chpx">' + tr('Cancel · إلغاء', 'إلغاء') + '</button></div></div>';
