@@ -831,7 +831,11 @@ function Study({ ctx, arg }: { ctx: any; arg?: any }) {
     '<h3 style="margin-top:18px">Number of questions · <span id="nv">' + nn + '</span></h3><input type="range" id="nr" min="5" max="' + Math.max(5, pool.length) + '" value="' + nn + '" style="margin-top:10px"></div>' +
     '<div class="card"><h3>Mode · الوضع</h3><div class="seg mt"><button class="' + (cfg.mode === 'review' ? 'on' : '') + '" data-act="md" data-k="review">Review</button><button class="' + (cfg.mode === 'exam' ? 'on' : '') + '" data-act="md" data-k="exam">Exam</button></div><div class="note mt">' + (cfg.mode === 'review' ? 'Review: hints, show answer, instant feedback, mistakes repeat. · مراجعة: تلميحات وتصحيح فوري.' : 'Exam: timed, no hints, results at the end. · امتحان: بوقت ومن غير تلميحات.') + '</div>' +
     '<div class="li" style="margin-top:14px"><div class="t"><b>Session summary</b><span>' + pool.length + ' questions available</span></div></div><div class="li"><div class="t"><b>' + nn + ' questions</b><span>≈ ' + Math.round((pool.slice(0, nn).reduce((a, q) => a + (TYPES() as any)[q.t].sec, 0) / 60) * 0.6) + ' min</span></div></div><button class="btn big block mt2" data-act="go"' + (pool.length ? '' : ' disabled') + '>' + icH('play', 'sm') + ' Start Session</button><button class="btn ghost block mt" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div></div></div>';
-  return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
+  /* key={eff}: changing the subject REMOUNTS the Study body from scratch
+     instead of morphing it — the morph keeps the old subject's chapters /
+     most-repeated / passages section when the subject changes (the dropdowns
+     update but the body below stays stuck on the previous subject). */
+  return <HtmlShell key={eff} ctx={ctx} html={html} bump={bump} bind={(root) => {
     const r = root.querySelector('#nr') as HTMLInputElement | null;
     if (r) {
       /* morphKids skips <input> elements, so the range slider keeps its old
@@ -906,8 +910,11 @@ function Subjects({ ctx }: { ctx: any }) {
   const [, bump] = useBump();
   if (sess) return sess;
   if (!all) return <Skel />;
+  const subs = subjectsForL(); const eff = subs.includes(S.sub) ? S.sub : subs[0];
   const html = '<div class="fade"><h1>Subjects</h1><div class="sub">Pick a subject and start<span class="ar ar-opt"> · اختار موضوع وابدأ</span></div>' + subCovers() + chSelect() + '<div class="row wrap mt2"><button class="btn" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div><div class="grid g3 mt2">' + chTopics().map(mastCard).join('') + '</div></div>';
-  return <><SearchCard ctx={ctx} /><HtmlShell ctx={ctx} html={html} bump={bump} /></>;
+  /* key={eff}: same subject-change remount as Study — changing the subject
+     rebuilds the page instead of morphing the old subject's topics in. */
+  return <><SearchCard ctx={ctx} /><HtmlShell key={eff} ctx={ctx} html={html} bump={bump} /></>;
 }
 
 
@@ -930,7 +937,9 @@ function RepeatedView({ ctx }: { ctx: any }) {
     (list.length
       ? '<div class="card mt2"><h3>Number of questions · <span id="rnv">' + rnn + '</span></h3><input type="range" id="rnr" min="1" max="' + Math.max(1, list.length) + '" value="' + rnn + '" style="margin-top:10px"><div class="sub">من ' + nfmt(list.length) + ' سؤال — الأكثر تكراراً أولاً · The most repeated come first.</div></div><div class="row wrap mt2"><button class="btn big" data-act="rpgo">▶ ابدأ جلسة من الأكثر تكراراً (<span id="rpgoN">' + rnn + '</span>)</button></div><div class="card mt2 rf-searchcard"><div class="rf-count">' + nfmt(list.length) + ' سؤال</div>' + rows + '</div>'
       : '<div class="card mt2 empty"><h3>🔥 لسه مفيش بيانات تكرار</h3><p>لسه مفيش أسئلة ببيانات تكرار للمادة دي. الأسئلة الأكثر تكراراً هتظهر هنا لما تتضاف بيانات التكرار من بنوك الأسئلة الجديدة.</p></div>') + '</div>';
-  return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
+  /* key={eff}: same subject-change remount as Study — changing the subject
+     rebuilds the most-repeated list instead of morphing the old subject's. */
+  return <HtmlShell key={eff} ctx={ctx} html={html} bump={bump} bind={(root) => {
     const r = root.querySelector('#rnr') as HTMLInputElement | null;
     if (r) {
       /* Same morphKids <input> skip as the Study slider: sync max/value here
@@ -1914,6 +1923,32 @@ function groupIntoSections(pool: Q[]): { sections: PSection[]; other: Q[] } {
   return { sections, other };
 }
 
+/* Group a passage pool by PASSAGE (not by part): one entry per passage, with
+   its part-sections and questions in order. A multi-passage session pages
+   through these one at a time; unmatched questions land last as "other". */
+type PPassage = { key: string; titleEn: string; titleAr: string; kind: 'book' | 'exam' | 'other'; sections: PSection[]; questions: Q[] };
+function groupIntoPassages(pool: Q[]): { passages: PPassage[] } {
+  const { sections, other } = groupIntoSections(pool);
+  const passages: PPassage[] = [];
+  const byKey = new Map<string, PPassage>();
+  for (const sec of sections) {
+    const pk = sec.kind === 'exam' ? sec.key : sec.key.split('\n')[0];
+    const pg = passageOf(pk);
+    if (!pg) continue;
+    let p = byKey.get(pk);
+    if (!p) {
+      p = { key: pk, titleEn: pg.title_en, titleAr: pg.title_ar, kind: pg.kind, sections: [], questions: [] };
+      byKey.set(pk, p); passages.push(p);
+    }
+    p.sections.push(sec);
+    p.questions.push(...sec.questions);
+  }
+  if (other.length) {
+    passages.push({ key: '__other__', titleEn: 'Other questions', titleAr: 'أسئلة أخرى', kind: 'other', sections: [{ key: '__other__', title: 'أسئلة أخرى', text: '', kind: 'book', questions: other }], questions: other });
+  }
+  return { passages };
+}
+
 /* Page title for a passage session pool: one passage → its title, otherwise
    the generic reading-passages title. */
 function passagePageTitle(pool: Q[]): { title: string; sub: string } {
@@ -2059,27 +2094,55 @@ function PassageQCard({ q, num, pts, ans, setAns, submitted, res, selfVal, onSel
   );
 }
 
-/* The exam-style passage page: passage text (or per-part texts) on top, ALL
-   of that passage's questions inline below on one scrollable page, Submit
-   Answers at the bottom, then inline grading. Stats/points are recorded on
-   the FIRST submit only (retry resets the answers, not the points). */
+/* The exam-style passage page, ONE passage per screen: the passage text (or
+   the "open the book" instruction for book passages) on top, ALL of that
+   passage's questions inline below, Submit Answers at the bottom, then
+   inline grading + the passage score. A multi-passage session pages through
+   its passages one at a time — finish one, see your score, tap next.
+   Answers are kept across passages (keyed by question id). Stats/points are
+   recorded on the FIRST submit of each passage only (retry resets that
+   passage's answers, not the points). */
 function PassageExam({ ctx, pool, mode, title, sub, onExit }: { ctx: any; pool: Q[]; mode: string; title: string; sub: string; onExit: () => void }) {
   const meta = ctx.meta;
   const [ans, setAns] = useState<Record<string, any>>({});
-  const [submitted, setSubmitted] = useState(false);
+  const [subByKey, setSubByKey] = useState<Record<string, boolean>>({});
   const [self, setSelf] = useState<Record<string, boolean>>({});
+  const [pi, setPi] = useState(0);
   const startRef = useRef(Date.now());
   const recRef = useRef<Record<string, boolean>>({});
-  const sumDateRef = useRef(0);
-  const { sections, other } = useMemo(() => groupIntoSections(pool), [pool]);
-  const numOf = useMemo(() => { const m: Record<string, number> = {}; pool.forEach((q, i) => { m[q.id] = i + 1; }); return m; }, [pool]);
-  const totalPts = useMemo(() => pool.reduce((s, q) => s + (meta.TYPES[q.t]?.pts || 0), 0), [pool, meta]);
-  const results = useMemo(() => submitted ? pool.map((q) => ({ q, r: gradePassageQ(meta, q, ans[q.id], self) })) : [], [submitted, pool, ans, self, meta]);
+  const sumDatesRef = useRef<Record<string, number>>({});
+  const { passages } = useMemo(() => groupIntoPassages(pool), [pool]);
+  const cur = passages[Math.min(pi, passages.length - 1)];
+  const curQs = cur.questions;
+  const submitted = !!subByKey[cur.key];
+  const numOf = useMemo(() => { const m: Record<string, number> = {}; curQs.forEach((q, i) => { m[q.id] = i + 1; }); return m; }, [curQs]);
+  const totalPts = useMemo(() => curQs.reduce((s, q) => s + (meta.TYPES[q.t]?.pts || 0), 0), [curQs, meta]);
+  const results = useMemo(() => submitted ? curQs.map((q) => ({ q, r: gradePassageQ(meta, q, ans[q.id], self) })) : [], [submitted, curQs, ans, self, meta]);
   const resById = useMemo(() => { const m: Record<string, any> = {}; results.forEach((x) => { m[x.q.id] = x.r; }); return m; }, [results]);
   const correct = results.filter((x) => x.r.ok === true).length;
   const earnedPts = results.reduce((s, x) => s + (x.r.earned || 0), 0);
   const pending = results.filter((x) => x.r.pending).length;
-  const unanswered = pool.filter((q) => !hasAnswer(q, ans[q.id])).length;
+  const unanswered = curQs.filter((q) => !hasAnswer(q, ans[q.id])).length;
+  const allSubmitted = passages.every((p) => subByKey[p.key]);
+  const overall = useMemo(() => {
+    let n = 0; let c = 0; let pts = 0; let tot = 0;
+    for (const p of passages) {
+      if (!subByKey[p.key]) continue;
+      for (const q of p.questions) {
+        const r = gradePassageQ(meta, q, ans[q.id], self);
+        n++; tot += meta.TYPES[q.t]?.pts || 0;
+        if (r.ok === true) { c++; pts += r.earned; }
+      }
+    }
+    return { n, c, pts, tot };
+  }, [passages, subByKey, ans, self, meta]);
+  const pageTitle = passages.length > 1 ? '📖 ' + cur.titleEn : title;
+  const pageSub = passages.length > 1
+    ? cur.titleAr + ' · ' + (cur.kind === 'book' ? 'قطعة كتاب' : cur.kind === 'exam' ? 'قطعة امتحان' : 'أسئلة أخرى') + ' · ' + nfmt(curQs.length) + ' سؤال · قطعة ' + nfmt(pi + 1) + ' من ' + nfmt(passages.length)
+    : sub;
+  const goPassage = (i: number) => { setPi(Math.max(0, Math.min(passages.length - 1, i))); window.scrollTo({ top: 0 }); };
+  const next = passages[pi + 1];
+  const prev = passages[pi - 1];
 
   const recordOne = (q: Q, r: any) => {
     if (recRef.current[q.id]) return;
@@ -2093,15 +2156,16 @@ function PassageExam({ ctx, pool, mode, title, sub, onExit }: { ctx: any; pool: 
     try { RF.recordAnswer(q, { ratio: r.ratio }, r.ok, r.earned || 0, false, prevOk, prevN); } catch (e) {}
   };
   const refreshSum = (nextSelf: Record<string, boolean>) => {
-    if (!LAST || !sumDateRef.current || LAST.sum?.date !== sumDateRef.current) return;
+    const d = sumDatesRef.current[cur.key];
+    if (!LAST || !d || LAST.sum?.date !== d) return;
     let cc = 0; let pts = 0; const per: any = {};
-    pool.forEach((q) => {
+    curQs.forEach((q) => {
       const r = gradePassageQ(meta, q, ans[q.id], nextSelf);
       per[q.tp] = per[q.tp] || [0, 0]; per[q.tp][1]++;
       if (r.ok === true) { cc++; per[q.tp][0]++; pts += r.earned; }
     });
-    LAST.sum.c = cc; LAST.sum.pts = pts; LAST.sum.acc = pool.length ? Math.round(100 * cc / pool.length) : 0; LAST.sum.per = per;
-    if (S.sess[0] && S.sess[0].date === sumDateRef.current) { S.sess[0].c = cc; S.sess[0].pts = pts; S.sess[0].acc = LAST.sum.acc; S.sess[0].per = per; save(); }
+    LAST.sum.c = cc; LAST.sum.pts = pts; LAST.sum.acc = curQs.length ? Math.round(100 * cc / curQs.length) : 0; LAST.sum.per = per;
+    if (S.sess[0] && S.sess[0].date === d) { S.sess[0].c = cc; S.sess[0].pts = pts; S.sess[0].acc = LAST.sum.acc; S.sess[0].per = per; save(); }
   };
   const onSelf = (q: Q, v: boolean) => {
     const nextSelf = { ...self, [q.id]: v };
@@ -2114,27 +2178,30 @@ function PassageExam({ ctx, pool, mode, title, sub, onExit }: { ctx: any; pool: 
   const submit = () => {
     const secs = Math.round((Date.now() - startRef.current) / 1000);
     let cc = 0; let pts = 0; const per: any = {}; const res: any[] = [];
-    pool.forEach((q) => {
+    curQs.forEach((q) => {
       const r = gradePassageQ(meta, q, ans[q.id], self);
       per[q.tp] = per[q.tp] || [0, 0]; per[q.tp][1]++;
       if (r.ok === true) { cc++; per[q.tp][0]++; pts += r.earned; }
       if (r.ok !== null) recordOne(q, r);
       res.push({ id: q.id, q, ok: r.ok, ratio: r.ratio, pts: r.earned, yours: yoursText(q, ans[q.id]), shown: false, retry: false });
     });
-    const sum = { date: Date.now(), mode, n: pool.length, c: cc, acc: pool.length ? Math.round(100 * cc / pool.length) : 0, pts, secs, per, hints: 0, timeUp: false };
-    sumDateRef.current = sum.date;
+    const sum = { date: Date.now(), mode, n: curQs.length, c: cc, acc: curQs.length ? Math.round(100 * cc / curQs.length) : 0, pts, secs, per, hints: 0, timeUp: false };
+    sumDatesRef.current[cur.key] = sum.date;
     recordPassageFinish(sum, res);
-    setSubmitted(true);
+    setSubByKey((prev) => ({ ...prev, [cur.key]: true }));
   };
   const retry = () => {
-    // A retry replaces the previous attempt: drop its session-history entry
-    // so resubmitting does not record the same passage session twice.
-    if (sumDateRef.current) {
-      try { S.sess = (S.sess || []).filter((s: any) => s.date !== sumDateRef.current); save(); } catch (e) {}
-      sumDateRef.current = 0;
+    // A retry replaces this passage's previous attempt: drop its
+    // session-history entry so resubmitting does not record it twice.
+    // Only this passage's answers reset — other passages keep theirs.
+    const d = sumDatesRef.current[cur.key];
+    if (d) {
+      try { S.sess = (S.sess || []).filter((s: any) => s.date !== d); save(); } catch (e) {}
+      delete sumDatesRef.current[cur.key];
     }
-    setAns({}); setSelf({}); setSubmitted(false);
-    startRef.current = Date.now();
+    setAns((prev) => { const next = { ...prev }; curQs.forEach((q) => delete next[q.id]); return next; });
+    setSelf((prev) => { const next = { ...prev }; curQs.forEach((q) => delete next[q.id]); return next; });
+    setSubByKey((prev) => { const next = { ...prev }; delete next[cur.key]; return next; });
     window.scrollTo({ top: 0 });
   };
   const card = (q: Q) => (
@@ -2145,9 +2212,22 @@ function PassageExam({ ctx, pool, mode, title, sub, onExit }: { ctx: any; pool: 
   );
   return (
     <div className="fade">
-      <h1>{title}</h1>
-      <div className="sub">{sub}</div>
-      {sections.map((sec) => (
+      <h1>{pageTitle}</h1>
+      <div className="sub">{pageSub}</div>
+      {passages.length > 1 && (
+        <div className="row wrap mt" style={{ justifyContent: 'space-between', alignItems: 'center' }}>
+          <button className="btn ghost sm" disabled={!prev} onClick={() => goPassage(pi - 1)}>← القطعة السابقة</button>
+          <span className="tag">{submitted ? '✓ تم تسليمها' : 'قطعة ' + nfmt(pi + 1) + ' من ' + nfmt(passages.length)}</span>
+          <button className="btn ghost sm" disabled={!next} onClick={() => goPassage(pi + 1)}>القطعة التالية →</button>
+        </div>
+      )}
+      {cur.kind === 'other' ? (
+        <div>
+          <h3 style={{ marginTop: 18 }}>أسئلة أخرى · Other questions</h3>
+          <div className="sub">أسئلة من نفس الشابتر مش مربوطة بقطعة معينة.</div>
+          {curQs.map((q) => card(q))}
+        </div>
+      ) : cur.sections.map((sec) => (
         <div key={sec.key}>
           <div className="card mt2" style={{ padding: '14px 16px' }}>
             <div className="lbl">{sec.title}</div>
@@ -2162,25 +2242,27 @@ function PassageExam({ ctx, pool, mode, title, sub, onExit }: { ctx: any; pool: 
           {sec.questions.map((q) => card(q))}
         </div>
       ))}
-      {other.length > 0 && (
-        <div>
-          <h3 style={{ marginTop: 18 }}>أسئلة أخرى · Other questions</h3>
-          <div className="sub">أسئلة من نفس الشابتر مش مربوطة بقطعة معينة.</div>
-          {other.map((q) => card(q))}
-        </div>
-      )}
       {!submitted ? (
         <div>
           <button className="btn big block mt2" onClick={submit}>✓ تسليم الإجابات · Submit Answers{unanswered > 0 ? ' (' + unanswered + ' سؤال بدون إجابة)' : ''}</button>
-          <div className="row wrap mt2"><button className="btn ghost" onClick={onExit}>← رجوع</button></div>
+          <div className="row wrap mt2">
+            {prev && <button className="btn ghost" onClick={() => goPassage(pi - 1)}>← القطعة السابقة</button>}
+            {next && <button className="btn ghost" onClick={() => goPassage(pi + 1)}>القطعة التالية →</button>}
+            <button className="btn ghost" onClick={onExit}>← رجوع</button>
+          </div>
         </div>
       ) : (
         <div className="card mt2" style={{ textAlign: 'center' }}>
           <div className="lbl">النتيجة · Score</div>
           <div style={{ fontSize: 28, fontWeight: 800, marginTop: 6 }}>{nfmt(earnedPts)} / {nfmt(totalPts)} نقطة</div>
-          <div className="sub">{nfmt(correct)} صح من {nfmt(pool.length)} سؤال{pending ? ' · ' + nfmt(pending) + ' بانتظار تقييمك (قيّم إجاباتك تحت)' : ''}</div>
+          <div className="sub">{nfmt(correct)} صح من {nfmt(curQs.length)} سؤال{pending ? ' · ' + nfmt(pending) + ' بانتظار تقييمك (قيّم إجاباتك تحت)' : ''}</div>
+          {allSubmitted && passages.length > 1 && (
+            <div className="sub mt" style={{ fontWeight: 700 }}>النتيجة الكلية: {nfmt(overall.pts)} / {nfmt(overall.tot)} نقطة · {nfmt(overall.c)} صح من {nfmt(overall.n)} سؤال — خلصت كل القطع ✓</div>
+          )}
           <div className="row wrap mt" style={{ justifyContent: 'center' }}>
-            <button className="btn" onClick={retry}>↻ إعادة المحاولة</button>
+            {next && <button className="btn" onClick={() => goPassage(pi + 1)}>القطعة التالية: {next.titleAr} →</button>}
+            {prev && <button className="btn ghost" onClick={() => goPassage(pi - 1)}>← القطعة السابقة</button>}
+            <button className="btn ghost" onClick={retry}>↻ إعادة المحاولة</button>
             <button className="btn ghost" onClick={() => ctx.go('results')}>📊 عرض النتيجة</button>
             <button className="btn ghost" onClick={onExit}>← رجوع</button>
           </div>
