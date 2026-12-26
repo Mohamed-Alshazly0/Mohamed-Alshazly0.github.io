@@ -18,6 +18,8 @@ import { ACTREG, mwrap, setCurrentBump } from './modalx';
 import { injectExtras } from '@/lib/view-extras';
 import { installProfileTools } from '@/lib/profile-tools';
 import { translateHtml } from '@/lib/i18n';
+import { PASSAGES, passageKey, passageOf } from '@/lib/passages';
+import { qSource } from '@/lib/bank';
 import { signInWithGoogle } from '@/lib/fbauth';
 import { celebrate } from '@/lib/celebrate';
 
@@ -114,7 +116,8 @@ function en5ChaptersHtml() {
   const allSel = g.chs.every((n) => cfg.chs.has(n));
   const body = '<div class="row wrap mt"><button class="chip' + (allSel ? ' on' : '') + '" data-act="en5grpall" data-k="' + g.k + '">' + (allSel ? '✕ إلغاء الكل' : '✓ اختار الكل') + ' (' + g.chs.length + ')</button></div><div class="grid g2 mt tpv tpv4">' + g.chs.map(chCheckBtn).join('') + '</div>';
   const repSec = '<div class="card mt" style="padding:10px 12px;border-color:rgba(251,146,60,.45)"><div class="row sb wrap"><b>🔥 الأسئلة الأكثر تكراراً · Most repeated</b><span class="sub">' + nfmt(rep.length) + ' ' + tr('questions', 'سؤال') + '</span></div><div class="sub mt">الأكثر تكراراً في البنوك والامتحانات — مرتبة من الأكثر للأقل.</div><button class="btn ghost block mt" data-go="repeated">▶ ابدأ جلسة من الأكثر تكراراً (' + rep.length + ')</button></div>';
-  return '<div class="row wrap mt">' + tabs + '</div>' + body + repSec;
+  const pgSec = '<div class="card mt" style="padding:10px 12px"><b>📖 قطع القراءة · Reading passages</b><div class="sub mt">القطعة فوق وأسئلتها تحتها زي الامتحان — دوس على قطعة تشوفها وتختبر نفسك فيها.</div><div class="row wrap mt">' + Object.values(PASSAGES).map((p) => '<button class="chip" data-act="passage" data-k="' + p.key + '">' + esc(p.title_ar) + ' · ' + esc(p.title_en) + '</button>').join('') + '</div></div>';
+  return '<div class="row wrap mt">' + tabs + '</div>' + body + repSec + pgSec;
 }
 function chSelect() {
   const y = curYear(), subs = subjectsForL(y);
@@ -491,9 +494,13 @@ const ACT: Record<string, (el: HTMLElement, ctx: any, bump: () => void) => any> 
 ACT.subj = (el, ctx) => { const k = el.dataset.k!; cfg.topics = new Set([k]); const ch = Object.keys(CHAPTERS()).find((n) => CHAPTERS()[n].topics.includes(k)); if (ch) cfg.chs = new Set([ch]); cfg.types = new Set(Object.keys(TYPES())); saveCfg(); ctx.go('study'); };
 ACT.tp = (el, ctx, bump) => { const k = el.dataset.k!; cfg.topics.has(k) ? cfg.topics.delete(k) : cfg.topics.add(k); saveCfg(); bump(); };
 /* Multi-chapter quiz: toggle one chapter in the selection (at least one stays). */
-ACT.ch = (el, ctx, bump) => { const k = el.dataset.k!; if (cfg.chs.has(k)) cfg.chs.delete(k); else cfg.chs.add(k); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
+/* Clamp the requested question count to the current pool, so a stale large
+   cfg.n never carries over when the chapter selection shrinks. Only ever
+   lowers cfg.n (never raises it), so the user's own smaller choice is kept. */
+function clampCount() { const p = poolNow().length; if (p > 0 && cfg.n > p) cfg.n = p; }
+ACT.ch = (el, ctx, bump) => { const k = el.dataset.k!; if (cfg.chs.has(k)) cfg.chs.delete(k); else cfg.chs.add(k); syncTopicsFromChs(METAR!); clampCount(); saveCfg(); bump(); };
 /* Whole subject: select every chapter of the current subject. */
-ACT.chall = (el, ctx, bump) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; cfg.chs = new Set(subChaptersL(s)); syncTopicsFromChs(METAR!); saveCfg(); bump(); };
+ACT.chall = (el, ctx, bump) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; cfg.chs = new Set(subChaptersL(s)); syncTopicsFromChs(METAR!); clampCount(); saveCfg(); bump(); };
 /* Switch the active English tab on the Study page (module state EN5_TAB
    survives re-renders; the selections in cfg.chs are untouched, so picks
    persist across tabs). */
@@ -504,7 +511,7 @@ ACT.en5grpall = (el, ctx, bump) => {
   const g = EN5_GROUPS.find((x) => x.k === k); if (!g) return;
   const all = g.chs.every((n) => cfg.chs.has(n));
   g.chs.forEach((n) => { if (all) cfg.chs.delete(n); else cfg.chs.add(n); });
-  syncTopicsFromChs(METAR!); saveCfg(); bump();
+  syncTopicsFromChs(METAR!); clampCount(); saveCfg(); bump();
 };
 ACT.ty = (el, ctx, bump) => { const k = el.dataset.k!; cfg.types.has(k) ? cfg.types.delete(k) : cfg.types.add(k); saveCfg(); bump(); };
 ACT.md = (el, ctx, bump) => { cfg.mode = el.dataset.k!; saveCfg(); bump(); };
@@ -515,6 +522,10 @@ ACT.qmis = () => { const m = mistakes(); if (!m.length) { toast('<div>مفيش �
    repeated pool, all rp > 0). The top-20 is only a DISPLAY list; the
    session itself is never capped. */
 ACT.rpgo = (el, ctx) => { const subs = subjectsForL(); const s = subs.includes(S.sub) ? S.sub : subs[0]; if (!s) return; const list = subRepeated(s); if (!list.length) { toast('<div>لسه مفيش بيانات تكرار للمادة دي.</div>', 2500); return; } const n = Math.min(RP_N, list.length); startSession(list, 'review', n); };
+/* Open a reading passage (exam-style: passage on top, its questions under it). */
+ACT.passage = (el, ctx) => { ctx.go('passage', el.dataset.k); };
+/* Start a session with one passage's questions (all types, in chapter order). */
+ACT.pggo = (el) => { const qs = ALL.filter((q) => passageKey(q) === el.dataset.k); if (!qs.length) { toast('<div>لسه مفيش أسئلة للقطعة دي.</div>', 2500); return; } startSession(qs, 'review', qs.length); };
 ACT.qexam = () => { cfg.mode = 'exam'; const p = chPool(); startSession(p, 'exam', p.length); };
 ACT.rmis = () => { const m = LAST && LAST.bad.length ? LAST.bad : mistakes(); if (!m.length) { toast('<div>مفيش أخطاء 🎉</div>', 2500); return; } startSession(m, 'review', m.length); };
 ACT.rretry = () => { const p = poolNow(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
@@ -799,7 +810,15 @@ function Study({ ctx, arg }: { ctx: any; arg?: any }) {
     '<div class="li" style="margin-top:14px"><div class="t"><b>Session summary</b><span>' + pool.length + ' questions available</span></div></div><div class="li"><div class="t"><b>' + nn + ' questions</b><span>≈ ' + Math.round((pool.slice(0, nn).reduce((a, q) => a + (TYPES() as any)[q.t].sec, 0) / 60) * 0.6) + ' min</span></div></div><button class="btn big block mt2" data-act="go"' + (pool.length ? '' : ' disabled') + '>' + icH('play', 'sm') + ' Start Session</button>' + (cfg.chs.size ? '' : '<div class="note mt" style="text-align:center">⚠️ اختار شابتر واحد على الأقل عشان تبدأ الجلسة · Pick at least one chapter to start.</div>') + '<button class="btn ghost block mt" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div></div></div>';
   return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
     const r = root.querySelector('#nr') as HTMLInputElement | null;
-    if (r) r.oninput = () => { cfg.n = +r.value; setN(+r.value); saveCfg(); const nv = root.querySelector('#nv'); if (nv) nv.textContent = r.value; };
+    if (r) {
+      /* morphKids skips <input> elements, so the range slider keeps its old
+         max/value when the chapter selection changes — sync them here on every
+         render, or the counter stays stuck on the whole-subject number. */
+      r.max = String(Math.max(5, pool.length));
+      r.value = String(nn);
+      const nv0 = root.querySelector('#nv'); if (nv0) nv0.textContent = String(nn);
+      r.oninput = () => { cfg.n = +r.value; setN(+r.value); saveCfg(); const nv = root.querySelector('#nv'); if (nv) nv.textContent = r.value; };
+    }
   }} />;
 }
 
@@ -882,7 +901,7 @@ function RepeatedView({ ctx }: { ctx: any }) {
   const rnn = Math.min(RP_N, list.length || 1);
   const rows = list.map((q) => {
     const tp = T(q.tp);
-    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + (q.bk ? '✏️ ' : '') + (q.dg ? '❗ ' : '') + (q.uq ? '❓ ' : '') + (q.tr ? '✂️ ' : '') + esc(RF.qText(q)) + '</b><div class="rf-mini">🔥 تكرر ' + nfmt(q.rp || 0) + ' مرات · ' + esc(tp.en) + ' — ' + esc(tp.ar) + '</div></button>';
+    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + (q.bk ? '✏️ ' : '') + (q.dg ? '❗ ' : '') + (q.uq ? '❓ ' : '') + (q.tr ? '✂️ ' : '') + esc(RF.qText(q)) + '</b><div class="rf-mini">🔥 تكرر ' + nfmt(q.rp || 0) + ' مرات · ' + esc(tp.en) + ' — ' + esc(tp.ar) + ' · 📄 ' + esc(qSource(q)) + '</div></button>';
   }).join('');
   const html = '<div class="fade"><h1>🔥 الأسئلة الأكثر تكراراً</h1><div class="sub">' + (sm ? esc(L() === 'ar' ? sm.ar : sm.en) : '') + '<span class="ar ar-opt"> · مرتبة من الأكثر تكراراً للأقل — اضغط على أي سؤال لمراجعته</span></div>' + chSelect() +
     (list.length
@@ -890,7 +909,15 @@ function RepeatedView({ ctx }: { ctx: any }) {
       : '<div class="card mt2 empty"><h3>🔥 لسه مفيش بيانات تكرار</h3><p>لسه مفيش أسئلة ببيانات تكرار للمادة دي. الأسئلة الأكثر تكراراً هتظهر هنا لما تتضاف بيانات التكرار من بنوك الأسئلة الجديدة.</p></div>') + '</div>';
   return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
     const r = root.querySelector('#rnr') as HTMLInputElement | null;
-    if (r) r.oninput = () => { RP_N = +r.value; const nv = root.querySelector('#rnv'); if (nv) nv.textContent = r.value; const bn = root.querySelector('#rpgoN'); if (bn) bn.textContent = r.value; };
+    if (r) {
+      /* Same morphKids <input> skip as the Study slider: sync max/value here
+         on every render, or the counter stays stuck on the old subject's number. */
+      r.max = String(Math.max(1, list.length));
+      r.value = String(rnn);
+      const nv0 = root.querySelector('#rnv'); if (nv0) nv0.textContent = String(rnn);
+      const bn0 = root.querySelector('#rpgoN'); if (bn0) bn0.textContent = String(rnn);
+      r.oninput = () => { RP_N = +r.value; const nv = root.querySelector('#rnv'); if (nv) nv.textContent = r.value; const bn = root.querySelector('#rpgoN'); if (bn) bn.textContent = r.value; };
+    }
   }} />;
 }
 
@@ -906,7 +933,7 @@ function subCovers() {
   return '<div class="covs">' + cards + '</div><div class="covdots">' + subs.map((k) => '<i class="' + (k === eff ? 'on' : '') + '"></i>').join('') + '</div>';
 }
 ACT.subcover = (el, ctx, bump) => {
-  const k = el.dataset.sub!; S.sub = k; S.ch = +subChaptersL(k)[0]; cfg.chs = new Set(subChaptersL(k)); syncTopicsFromChs(METAR!); saveCfg(); save();
+  const k = el.dataset.sub!; S.sub = k; S.ch = +subChaptersL(k)[0]; cfg.chs = new Set([String(S.ch)]); syncTopicsFromChs(METAR!); clampCount(); saveCfg(); save();
   window.dispatchEvent(new CustomEvent('rfq-subctx', { detail: k }));
   ctx.go('study');
 };
@@ -1806,12 +1833,43 @@ function PlanView({ ctx }: { ctx: any }) {
   return <HtmlShell ctx={ctx} html={PL.html()} bump={bump} />;
 }
 
+/* ================= reading passage (exam-style) ================= */
+/* A reading passage the way it appears in the exams: the passage text on top,
+   all of its questions listed underneath. Tapping a question opens it alone;
+   the big button starts a session with the whole passage's questions. */
+function PassageView({ ctx, arg }: { ctx: any; arg?: string }) {
+  const sess = useSession(ctx);
+  const all = useBank(ctx);
+  const [, bump] = useBump();
+  if (sess) return sess;
+  if (!all) return <Skel />;
+  const key = String(arg || '');
+  const pg = passageOf(key);
+  if (!pg) return <HtmlShell ctx={ctx} html={'<div class="fade"><h1>📖 قطعة القراءة</h1><div class="card mt2 empty"><h3>القطعة مش موجودة</h3><p>ارجع لصفحة الإنجليزي واختار قطعة من القائمة.</p></div></div>'} bump={bump} />;
+  const qs = ALL.filter((q) => passageKey(q) === key);
+  const typeAr: Record<string, string> = { m: 'اختياري', t: 'صح وغلط', c: 'أكمل', s: 'إجابة', d: 'عرّف', x: 'توصيل' };
+  const rows = qs.map((q, i) => {
+    const tp = T(q.tp);
+    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + (i + 1) + '. ' + (q.bk ? '✏️ ' : '') + (q.dg ? '❗ ' : '') + (q.uq ? '❓ ' : '') + (q.tr ? '✂️ ' : '') + esc(RF.qText(q)) + '</b><div class="rf-mini">' + esc(typeAr[q.t as string] || tp.en) + ' · ' + esc(tp.en) + (q.rp ? ' · 🔥 تكرر ' + nfmt(q.rp) + ' مرات' : '') + ' · 📄 ' + esc(qSource(q)) + '</div></button>';
+  }).join('');
+  const html = '<div class="fade"><h1>📖 ' + esc(pg.title_en) + '</h1><div class="sub">' + esc(pg.title_ar) + ' · ' + (pg.kind === 'book' ? 'قطعة كتاب' : 'قطعة امتحان') + ' · ' + nfmt(qs.length) + ' سؤال</div>'
+    + '<div class="card mt2" style="padding:14px 16px"><div class="lbl">نص القطعة · Passage</div>'
+    + (pg.text ? '<div dir="ltr" style="whiteSpace:pre-wrap;line-height:1.8;margin-top:8px">' + esc(pg.text) + '</div>' : '<div class="sub mt">نص القطعة لسه بيتجاب من الكتاب والامتحانات — الأسئلة بتاعتها متجمعة هنا تحت.</div>')
+    + (pg.partial && pg.text ? '<div class="sub mt">مقتطفات من القطعة (النص الكامل جاري جلبه).</div>' : '')
+    + '</div>'
+    + '<div class="row wrap mt2"><button class="btn big" data-act="pggo" data-k="' + esc(key) + '">▶ اختبر نفسي في القطعة دي (' + qs.length + ')</button><button class="btn ghost" data-go="study">← رجوع للمذاكرة</button></div>'
+    + '<h3 style="margin-top:18px">الأسئلة · ' + qs.length + '</h3>'
+    + (rows ? '<div class="card mt rf-searchcard">' + rows + '</div>' : '<div class="card mt2 empty"><h3>لسه مفيش أسئلة للقطعة دي</h3></div>')
+    + '</div>';
+  return <HtmlShell ctx={ctx} html={html} bump={bump} />;
+}
+
 const Views: Record<string, any> = {
   dashboard: Dashboard, study: Study, subjects: Subjects, flash: Flash, podcast: PodcastView,
   arena: ArenaView, board: Board, profile: Profile, pview: PView,
   plan: PlanView, settings: Settings, admin: Admin, results: Results, bebo: BeboView, contact: Contact,
   progress: ProgressTab, srs: Srs, stats: Stats, badges: Badges, saved: SavedView, daily: Daily,
-  repeated: RepeatedView,
+  repeated: RepeatedView, passage: PassageView,
 };
 export default Views;
 export { BYID as _BYID, ensureAll, startSession, chSelect, chTopics, loadAvm };

@@ -4,6 +4,8 @@ import { S, save, toast, tr, fmt, lvlOf, addPoints, qstat, shuffle, weekKey } fr
 import type { Q, Meta } from '@/lib/data';
 import { AR, ARQ, LT, norm, altHit, grade, prepare, pick, segs, toks, chunks, wbPool, wbNz } from '@/lib/quiz';
 import { RF, maybeToast } from '@/lib/features';
+import { passageKey, groupPassages, passageOf } from '@/lib/passages';
+import { qSource } from '@/lib/bank';
 import { AppCtx } from './App';
 import { ic } from './Icon';
 
@@ -54,7 +56,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
     // highest rp first, then the rest shuffled as before (weighted pick when sampling).
     const rep = shuffle(pool.filter((q) => (q.rp || 0) > 0)).sort((a, b) => (b.rp || 0) - (a.rp || 0));
     const rest = pool.filter((q) => !(q.rp || 0));
-    const picks = n >= pool.length ? [...rep, ...shuffle(rest)] : [...rep.slice(0, n), ...pick(rest, Math.max(0, n - rep.length))];
+    const picks = groupPassages(n >= pool.length ? [...rep, ...shuffle(rest)] : [...rep.slice(0, n), ...pick(rest, Math.max(0, n - rep.length))], passageKey);
     picks.forEach((q) => { origMap.current[q.id] = q; });
     const queue = picks.map((q) => prepare(q));
     let secs = 0; queue.forEach((q) => (secs += meta.TYPES[q.t].sec));
@@ -440,6 +442,13 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
             onClick={() => { RF.toggleSave(RF.qid(q)); rerender(); }}>{saved ? '★' : '☆'}</button>
           {g.retried[q.id] ? <span className="tag r">↻ retry · إعادة</span> : null}
         </div>
+        {(() => { const pg = passageOf(passageKey(q)); if (!pg) return null; return (
+          <details className="card" open style={{ marginTop: 10, padding: '10px 12px', background: 'var(--surface2, rgba(59,130,246,.08))' }}>
+            <summary style={{ cursor: 'pointer', fontWeight: 800 }}>📖 {pg.title_en} · <span className="ar">{pg.title_ar}</span></summary>
+            {pg.text ? <div className="mt" dir="ltr" style={{ whiteSpace: 'pre-wrap', lineHeight: 1.7 }}>{pg.text}</div> : <div className="sub mt">نص القطعة لسه بيتجاب من الكتاب والامتحانات — الأسئلة بتاعتها متجمعة هنا.</div>}
+            {pg.partial && pg.text ? <div className="sub mt">مقتطفات من القطعة (النص الكامل جاري جلبه).</div> : null}
+          </details>
+        ); })()}
         {wbGrp ? (
           <div className="qen">{ARQ(q) ? 'أكمل الفراغات في الجمل التالية' : 'Fill in the blanks in the sentences below'}</div>
         ) : (
@@ -448,6 +457,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
             <div className="qar ar ar-opt" lang="ar">{q.qa}</div>
           </>
         )}
+        <div className="qsrc"><span className="qsrc-ic">📄</span> المصدر: {qSource(q)}{q.rp ? ` · متكرر ×${q.rp}` : ''}</div>
 
         <div id="body">
           {isFC && !c.done && (
