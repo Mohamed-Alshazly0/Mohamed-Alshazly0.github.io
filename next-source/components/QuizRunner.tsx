@@ -52,11 +52,9 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
 
   if (!inited.current) {
     inited.current = true;
-    // Most-repeated first: questions with repeat data (rp > 0) come first,
-    // highest rp first, then the rest shuffled as before (weighted pick when sampling).
-    const rep = shuffle(pool.filter((q) => (q.rp || 0) > 0)).sort((a, b) => (b.rp || 0) - (a.rp || 0));
-    const rest = pool.filter((q) => !(q.rp || 0));
-    const picks = groupPassages(n >= pool.length ? [...rep, ...shuffle(rest)] : [...rep.slice(0, n), ...pick(rest, Math.max(0, n - rep.length))], passageKey);
+    // Session order is a plain shuffle (or weighted pick when sampling);
+    // passage questions are then grouped so each passage stays together.
+    const picks = groupPassages(n >= pool.length ? shuffle(pool) : pick(pool, n), passageKey);
     picks.forEach((q) => { origMap.current[q.id] = q; });
     const queue = picks.map((q) => prepare(q));
     let secs = 0; queue.forEach((q) => (secs += meta.TYPES[q.t].sec));
@@ -445,8 +443,14 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
         {(() => { const pg = passageOf(passageKey(q)); if (!pg) return null; return (
           <details className="card" open style={{ marginTop: 10, padding: '10px 12px', background: 'var(--surface2, rgba(59,130,246,.08))' }}>
             <summary style={{ cursor: 'pointer', fontWeight: 800 }}>📖 {pg.title_en} · <span className="ar">{pg.title_ar}</span></summary>
-            {pg.text ? <div className="mt" dir="ltr" style={{ whiteSpace: 'pre-wrap', lineHeight: 1.7 }}>{pg.text}</div> : <div className="sub mt">نص القطعة لسه بيتجاب من الكتاب والامتحانات — الأسئلة بتاعتها متجمعة هنا.</div>}
-            {pg.partial && pg.text ? <div className="sub mt">مقتطفات من القطعة (النص الكامل جاري جلبه).</div> : null}
+            {pg.kind === 'book' ? (
+              <div className="sub mt">📖 افتح الكتاب واقرا القطعة وجاوب.</div>
+            ) : pg.text ? (
+              <div className="mt" dir="ltr" style={{ whiteSpace: 'pre-wrap', lineHeight: 1.7 }}>{pg.text}</div>
+            ) : (
+              <div className="sub mt">نص القطعة لسه مش موجود.</div>
+            )}
+            {pg.kind === 'exam' && pg.partial && pg.text ? <div className="sub mt">مقتطفات من القطعة (النص الكامل جاري جلبه).</div> : null}
           </details>
         ); })()}
         {wbGrp ? (
@@ -588,7 +592,7 @@ export default function QuizRunner({ meta, pool, all, mode, n, onFinish, onExit 
                   <div className="head"><span>{c.grpSkipped ? <>⏭ Skipped <span className="ar" style={{ fontSize: 14, fontWeight: 600 }}>· متخطي</span></> : !c.grpShown ? <>✅ Excellent! <span className="ar" style={{ fontSize: 14, fontWeight: 600 }}>· ممتاز! إجابة كاملة</span></> : <>Answer shown <span className="ar" style={{ fontSize: 14, fontWeight: 600 }}>· تم عرض الإجابة</span></>}</span><span style={{ fontSize: 14 }}>+{c.grpEarned} pts</span></div>
                   <div className="model"><div className="lbl">Model answer · الإجابة النموذجية</div>
                     {wbGrp.mem.map((m: any, i: number) => (
-                      <div key={i}><p dir="auto">{qMarks(m.q)}{m.q.q}</p><p dir="auto"><b>{m.q.a}</b></p></div>
+                      <div key={i}><p dir="auto">{qMarks(m.q)}{m.q.q}</p><p dir="auto"><b>{m.q.a}</b></p><p className="qsrc"><span className="qsrc-ic">📄</span> المصدر: {qSource(m.q)}</p></div>
                     ))}
                   </div>
                 </div>

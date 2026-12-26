@@ -2,8 +2,8 @@
 // Port of the original Rafiq view layer (index.html lines 3711-4814, 4896-4960, 5593-5861).
 // Views render the original HTML templates via dangerouslySetInnerHTML; a delegated
 // click handler maps data-act / data-go / data-rf-save exactly like the original ACT map.
-import React, { useEffect, useRef, useState } from 'react';
-import { S, save, toast, tr, esc, L, nfmt, lvlOf, dkey, weekKey, fmt, ago, mastered, cleanName, DB, syncNow, pushNow, defState, replaceS, passwordDigest, accountKeyOf } from '@/lib/store';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { S, save, toast, tr, esc, L, nfmt, lvlOf, dkey, weekKey, fmt, ago, mastered, cleanName, DB, syncNow, pushNow, defState, replaceS, passwordDigest, accountKeyOf, qstat, addPoints } from '@/lib/store';
 import { findQuestionById } from '@/lib/data';
 import type { Q, Meta } from '@/lib/data';
 import { loadAllQuestionsP } from '@/lib/datax';
@@ -19,6 +19,7 @@ import { injectExtras } from '@/lib/view-extras';
 import { installProfileTools } from '@/lib/profile-tools';
 import { translateHtml } from '@/lib/i18n';
 import { PASSAGES, passageKey, passageOf } from '@/lib/passages';
+import { norm, grade, LT } from '@/lib/quiz';
 import { qSource } from '@/lib/bank';
 import { signInWithGoogle } from '@/lib/fbauth';
 import { celebrate } from '@/lib/celebrate';
@@ -116,7 +117,7 @@ function en5ChaptersHtml() {
   const allSel = g.chs.every((n) => cfg.chs.has(n));
   const body = '<div class="row wrap mt"><button class="chip' + (allSel ? ' on' : '') + '" data-act="en5grpall" data-k="' + g.k + '">' + (allSel ? '✕ إلغاء الكل' : '✓ اختار الكل') + ' (' + g.chs.length + ')</button></div><div class="grid g2 mt tpv tpv4">' + g.chs.map(chCheckBtn).join('') + '</div>';
   const repSec = '<div class="card mt" style="padding:10px 12px;border-color:rgba(251,146,60,.45)"><div class="row sb wrap"><b>🔥 الأسئلة الأكثر تكراراً · Most repeated</b><span class="sub">' + nfmt(rep.length) + ' ' + tr('questions', 'سؤال') + '</span></div><div class="sub mt">الأكثر تكراراً في البنوك والامتحانات — مرتبة من الأكثر للأقل.</div><button class="btn ghost block mt" data-go="repeated">▶ ابدأ جلسة من الأكثر تكراراً (' + rep.length + ')</button></div>';
-  const pgSec = '<div class="card mt" style="padding:10px 12px"><b>📖 قطع القراءة · Reading passages</b><div class="sub mt">القطعة فوق وأسئلتها تحتها زي الامتحان — دوس على قطعة تشوفها وتختبر نفسك فيها.</div><div class="row wrap mt">' + Object.values(PASSAGES).map((p) => '<button class="chip" data-act="passage" data-k="' + p.key + '">' + esc(p.title_ar) + ' · ' + esc(p.title_en) + '</button>').join('') + '</div></div>';
+  const pgSec = '<div class="card mt" style="padding:10px 12px"><b>📖 قطع القراءة · Reading passages</b><div class="sub mt">القطعة فوق وأسئلتها تحتها زي الامتحان — دوس على قطعة تشوفها وتختبر نفسك فيها.</div><div class="row wrap mt">' + Object.values(PASSAGES).filter((p) => !ALL.length || ALL.some((q) => passageKey(q) === p.key)).map((p) => '<button class="chip" data-act="passage" data-k="' + p.key + '">' + esc(p.title_ar) + ' · ' + esc(p.title_en) + '</button>').join('') + '</div></div>';
   return '<div class="row wrap mt">' + tabs + '</div>' + body + repSec + pgSec;
 }
 function chSelect() {
@@ -168,11 +169,28 @@ function loadAvm(uid: string) {
 /* ---------- session infra (solo quiz) ---------- */
 let LAST: any = null;
 let setSessionFn: ((x: any) => void) | null = null;
-function startSession(pool: Q[], mode: string, n: number, daily?: { date: string; ids: string[] }) {
+/* Chapters whose sessions open the exam-style passage page (710-718). */
+const PASSAGE_CHS = new Set(['710', '711', '712', '713', '714', '715', '716', '717', '718']);
+/* Start a passage session when the current chapter selection is passage-only. */
+function startMaybePassage(pool: Q[], mode: string) {
+  const chs = [...cfg.chs];
+  if (chs.length > 0 && chs.every((c) => PASSAGE_CHS.has(String(c))) && pool.length) {
+    startSession(pool, mode, pool.length, undefined, { passage: true });
+    return true;
+  }
+  return false;
+}
+function startSession(pool: Q[], mode: string, n: number, daily?: { date: string; ids: string[] }, opts?: { passage?: boolean }) {
   if (!pool.length) { toast('<div>مفيش أسئلة بالاختيارات دي. جرّب تغيّر الفلاتر.</div>', 3500); return; }
   try { RF.sessionSnaps = []; } catch (e) {}
   R2.run = daily || null;
-  if (setSessionFn) setSessionFn({ pool, mode, n });
+  if (setSessionFn) setSessionFn({ pool, mode, n, passage: !!opts?.passage });
+}
+/* Record a finished passage-exam page (inline grading) so the Results view
+   can show it. Unlike sessionFinish, no navigation — grading stays inline. */
+function recordPassageFinish(sum: any, results: any[]) {
+  LAST = { sum, results, bad: results.filter((r) => !r.ok && !r.retry).map((r) => BYID[r.q.id] || r.q) };
+  try { S.sess.unshift(sum); S.sess = S.sess.slice(0, 20); S.secs = (S.secs || 0) + (sum.secs || 0); save(); } catch (e) {}
 }
 function sessionFinish(sum: any, results: any[], ctx: any) {
   LAST = { sum, results, bad: results.filter((r) => !r.ok && !r.retry).map((r) => BYID[r.q.id] || r.q) };
@@ -197,6 +215,11 @@ function useSession(ctx: any) {
   const [sess, setSess] = useState<any>(null);
   useEffect(() => { setSessionFn = setSess; return () => { if ((setSessionFn as any) === setSess) setSessionFn = null; }; }, []);
   if (!sess) return null;
+  if (sess.passage) {
+    const pool: Q[] = (sess.pool as Q[]).slice(0, sess.n);
+    const t = passagePageTitle(pool);
+    return <PassageExam ctx={ctx} pool={pool} mode={sess.mode} title={t.title} sub={t.sub} onExit={() => setSess(null)} />;
+  }
   return (
     <React.Suspense fallback={<div className="sk" style={{ height: 220, margin: 20 }} />}>
       <QuizRunner meta={ctx.meta} pool={sess.pool} all={ALL} mode={sess.mode} n={sess.n}
@@ -515,7 +538,7 @@ ACT.en5grpall = (el, ctx, bump) => {
 };
 ACT.ty = (el, ctx, bump) => { const k = el.dataset.k!; cfg.types.has(k) ? cfg.types.delete(k) : cfg.types.add(k); saveCfg(); bump(); };
 ACT.md = (el, ctx, bump) => { cfg.mode = el.dataset.k!; saveCfg(); bump(); };
-ACT.go = () => { const p = poolNow(); saveCfg(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
+ACT.go = () => { const p = poolNow(); saveCfg(); if (!startMaybePassage(p, cfg.mode)) startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
 ACT.qmis = () => { const m = mistakes(); if (!m.length) { toast('<div>مفيش أخطاء محفوظة 🎉</div>', 2500); return; } startSession(m, 'review', m.length); };
 /* Start a session from the subject's most-repeated questions — the count comes
    from the Repeated page slider (RP_N), which defaults to ALL_N (the full
@@ -525,10 +548,10 @@ ACT.rpgo = (el, ctx) => { const subs = subjectsForL(); const s = subs.includes(S
 /* Open a reading passage (exam-style: passage on top, its questions under it). */
 ACT.passage = (el, ctx) => { ctx.go('passage', el.dataset.k); };
 /* Start a session with one passage's questions (all types, in chapter order). */
-ACT.pggo = (el) => { const qs = ALL.filter((q) => passageKey(q) === el.dataset.k); if (!qs.length) { toast('<div>لسه مفيش أسئلة للقطعة دي.</div>', 2500); return; } startSession(qs, 'review', qs.length); };
+ACT.pggo = (el) => { const qs = ALL.filter((q) => passageKey(q) === el.dataset.k); if (!qs.length) { toast('<div>لسه مفيش أسئلة للقطعة دي.</div>', 2500); return; } startSession(qs, 'review', qs.length, undefined, { passage: true }); };
 ACT.qexam = () => { cfg.mode = 'exam'; const p = chPool(); startSession(p, 'exam', p.length); };
 ACT.rmis = () => { const m = LAST && LAST.bad.length ? LAST.bad : mistakes(); if (!m.length) { toast('<div>مفيش أخطاء 🎉</div>', 2500); return; } startSession(m, 'review', m.length); };
-ACT.rretry = () => { const p = poolNow(); startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
+ACT.rretry = () => { const p = poolNow(); if (!startMaybePassage(p, cfg.mode)) startSession(p, cfg.mode, Math.min(cfg.n, p.length)); };
 ACT.yearchg = (el, ctx) => { if (!yearLocked()) ctx.modal(mwrap(ctx, yearModalHtml())); };
 ACT.ypick = (el, ctx) => { if (yearLocked()) return; ctx.modal(''); setYear(el.dataset.k!); toast('Saved. Welcome! · تم الحفظ، أهلاً بيك', 2500); };
 function yearModalHtml() {
@@ -807,7 +830,7 @@ function Study({ ctx, arg }: { ctx: any; arg?: any }) {
     '<h3 style="margin-top:18px">Question types · نوع الأسئلة</h3><div class="row wrap mt">' + yk.map((k) => '<button class="chip' + (cfg.types.has(k) ? ' on' : '') + '" data-act="ty" data-k="' + k + '">' + (TYPES() as any)[k].en + '</button>').join('') + '</div>' +
     '<h3 style="margin-top:18px">Number of questions · <span id="nv">' + nn + '</span></h3><input type="range" id="nr" min="5" max="' + Math.max(5, pool.length) + '" value="' + nn + '" style="margin-top:10px"></div>' +
     '<div class="card"><h3>Mode · الوضع</h3><div class="seg mt"><button class="' + (cfg.mode === 'review' ? 'on' : '') + '" data-act="md" data-k="review">Review</button><button class="' + (cfg.mode === 'exam' ? 'on' : '') + '" data-act="md" data-k="exam">Exam</button></div><div class="note mt">' + (cfg.mode === 'review' ? 'Review: hints, show answer, instant feedback, mistakes repeat. · مراجعة: تلميحات وتصحيح فوري.' : 'Exam: timed, no hints, results at the end. · امتحان: بوقت ومن غير تلميحات.') + '</div>' +
-    '<div class="li" style="margin-top:14px"><div class="t"><b>Session summary</b><span>' + pool.length + ' questions available</span></div></div><div class="li"><div class="t"><b>' + nn + ' questions</b><span>≈ ' + Math.round((pool.slice(0, nn).reduce((a, q) => a + (TYPES() as any)[q.t].sec, 0) / 60) * 0.6) + ' min</span></div></div><button class="btn big block mt2" data-act="go"' + (pool.length ? '' : ' disabled') + '>' + icH('play', 'sm') + ' Start Session</button>' + (cfg.chs.size ? '' : '<div class="note mt" style="text-align:center">⚠️ اختار شابتر واحد على الأقل عشان تبدأ الجلسة · Pick at least one chapter to start.</div>') + '<button class="btn ghost block mt" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div></div></div>';
+    '<div class="li" style="margin-top:14px"><div class="t"><b>Session summary</b><span>' + pool.length + ' questions available</span></div></div><div class="li"><div class="t"><b>' + nn + ' questions</b><span>≈ ' + Math.round((pool.slice(0, nn).reduce((a, q) => a + (TYPES() as any)[q.t].sec, 0) / 60) * 0.6) + ' min</span></div></div><button class="btn big block mt2" data-act="go"' + (pool.length ? '' : ' disabled') + '>' + icH('play', 'sm') + ' Start Session</button><button class="btn ghost block mt" data-go="repeated">🔥 الأسئلة الأكثر تكراراً · Most repeated</button></div></div></div>';
   return <HtmlShell ctx={ctx} html={html} bump={bump} bind={(root) => {
     const r = root.querySelector('#nr') as HTMLInputElement | null;
     if (r) {
@@ -867,8 +890,8 @@ function SearchCard({ ctx }: { ctx: any }) {
                 <div className="rf-count">{nfmt(list.length)} {tr('results', 'نتيجة')}</div>
                 {rows.map(({ q }) => (
                   <button key={q.id} className="rf-res" onClick={() => { const f = BYID[q.id] || FOUND[q.id] || q; startSession([f], 'review', 1); }}>
-                    <b>{RF.qText(q)}</b>
-                    <div className="rf-mini">{RF.chName(ctx.meta, q.tp)}</div>
+                    <b>{pMarks(q)}{RF.qText(q)}</b>
+                    <div className="rf-mini">{RF.chName(ctx.meta, q.tp)} · 📄 {qSource(q)}</div>
                   </button>
                 ))}
                 {list.length > shown ? <button className="btn ghost mt" onClick={() => setShown(shown + 50)}>{tr('Show more', 'عرض المزيد')}</button> : null}
@@ -955,7 +978,7 @@ function Results({ ctx }: { ctx: any }) {
     '<div class="grid g21 mt2"><div class="card"><div class="row wrap" style="gap:24px"><div class="ring"><svg width="132" height="132" viewBox="0 0 132 132"><circle cx="66" cy="66" r="54" fill="none" stroke="var(--surface-3)" stroke-width="12"/><circle cx="66" cy="66" r="54" fill="none" stroke="var(--primary)" stroke-width="12" stroke-linecap="round" stroke-dasharray="' + C + '" stroke-dashoffset="' + off + '"/></svg><div class="c">' + sum.acc + '%</div></div><div class="grid g3 grow"><div><div class="note">Correct</div><b style="font-size:24px;color:var(--ok)">' + okN + '/' + tot + '</b></div><div><div class="note">Points</div><b style="font-size:24px">+' + sum.pts + '</b></div><div><div class="note">Time</div><b style="font-size:24px">' + fmt(sum.secs) + '</b></div></div></div>' +
     '<h3 style="margin-top:20px">Performance by subject</h3><div class="mt">' + Object.keys(sum.per).map((k) => { const p = sum.per[k], pc = Math.round((100 * p[0]) / p[1]); return '<div style="margin-bottom:12px"><div class="sm-row"><span>' + T(k).ic + ' ' + T(k).en + '</span><span>' + p[0] + '/' + p[1] + '</span></div><div class="bar' + (pc >= 60 ? ' ok' : '') + '"><i style="width:' + pc + '%"></i></div></div>'; }).join('') + '</div>' +
     '<div class="row wrap mt2"><button class="btn" data-act="rfShareResult">📤 ' + tr('Share result', 'شارك النتيجة') + '</button><button class="btn ghost" data-act="rfExportErr">🖨️ ' + tr('Export mistakes', 'تصدير الأخطاء') + '</button><button class="btn" data-act="rmis">🔁 Review Mistakes</button><button class="btn ghost" data-act="rretry">' + icH('refresh', 'sm') + ' Try Again</button><button class="btn ghost" data-go="dashboard">Back to Dashboard</button></div></div>' +
-    '<div class="card"><h3>Questions for review</h3><div class="mt">' + (res.filter((r: any) => !r.ok && !r.retry).length ? res.filter((r: any) => !r.ok && !r.retry).slice(0, 8).map((r: any) => '<div class="li"><div class="t"><b style="font-weight:600">' + esc(r.q.t === 'x' ? r.q.tbl.title : r.q.q).slice(0, 90) + '</b><span>' + T(r.q.tp).en + '</span></div>' + RF.starBtn(r.q.id) + '</div>').join('') : '<div class="empty">No mistakes 🎉</div>') + '</div></div></div></div>';
+    '<div class="card"><h3>Questions for review</h3><div class="mt">' + (res.filter((r: any) => !r.ok && !r.retry).length ? res.filter((r: any) => !r.ok && !r.retry).slice(0, 8).map((r: any) => '<div class="li"><div class="t"><b style="font-weight:600">' + pMarks(r.q) + esc(r.q.t === 'x' ? r.q.tbl.title : r.q.q).slice(0, 90) + '</b><span>' + T(r.q.tp).en + ' · 📄 ' + esc(qSource(r.q)) + '</span></div>' + RF.starBtn(r.q.id) + '</div>').join('') : '<div class="empty">No mistakes 🎉</div>') + '</div></div></div></div>';
   return <HtmlShell ctx={ctx} html={html} bump={bump} />;
 }
 
@@ -1189,7 +1212,7 @@ function SavedView({ ctx }: { ctx: any }) {
   const item = (x: any) => {
     if (!x.q) return '<div class="li"><div class="t"><b>' + tr('Not loaded yet', 'لسه مش متحمّل') + '</b><span>' + tr('Tap Open to load it. If it was removed from the bank you will see a note.', 'اضغط فتح عشان يتحمّل. لو كان اتشال من البنك هتظهرلك ملاحظة.') + '</span></div><div class="row"><button class="btn sm" data-act="rfSavedOpen" data-q="' + esc(x.qid) + '">' + tr('Open', 'فتح') + '</button><button class="btn ghost sm" data-rf-save="' + esc(x.qid) + '">' + tr('Delete', 'حذف') + '</button></div></div>';
     const q = x.q;
-    return '<div class="li"><div class="t"><b style="font-weight:600">' + esc(RF.qText(q)).slice(0, 110) + '</b><span>' + esc(RF.subName(METAR, (RF.chapterOf(METAR, q.tp) || {}).sub)) + ' · ' + esc(RF.chName(METAR, q.tp)) + ' · ' + esc((TYPES() as any)[q.t] ? (TYPES() as any)[q.t].en : q.t) + ' · ' + new Date(x.at).toLocaleDateString(L() === 'ar' ? 'ar-EG' : 'en-GB') + '</span></div><div class="row"><button class="btn sm" data-act="rfSavedOpen" data-q="' + esc(x.qid) + '">' + tr('Open', 'فتح') + '</button>' + RF.starBtn(x.qid) + '</div></div>';
+    return '<div class="li"><div class="t"><b style="font-weight:600">' + pMarks(q) + esc(RF.qText(q)).slice(0, 110) + '</b><span>' + esc(RF.subName(METAR, (RF.chapterOf(METAR, q.tp) || {}).sub)) + ' · ' + esc(RF.chName(METAR, q.tp)) + ' · ' + esc((TYPES() as any)[q.t] ? (TYPES() as any)[q.t].en : q.t) + ' · 📄 ' + esc(qSource(q)) + ' · ' + new Date(x.at).toLocaleDateString(L() === 'ar' ? 'ar-EG' : 'en-GB') + '</span></div><div class="row"><button class="btn sm" data-act="rfSavedOpen" data-q="' + esc(x.qid) + '">' + tr('Open', 'فتح') + '</button>' + RF.starBtn(x.qid) + '</div></div>';
   };
   const body =
     '<div class="row wrap"><label class="rf-mini">' + tr('Subject', 'المادة') + '</label><select id="rfSvSub"><option value="all">' + tr('All subjects', 'كل المواد') + '</option>' + subs.map((s) => '<option value="' + s + '"' + (filt.sub === s ? ' selected' : '') + '>' + esc(RF.subName(METAR, s)) + '</option>').join('') + '</select>' +
@@ -1834,9 +1857,341 @@ function PlanView({ ctx }: { ctx: any }) {
 }
 
 /* ================= reading passage (exam-style) ================= */
+/* Exam-style reading page: passage text on top, ALL of its questions inline
+   below on one scrollable page, Submit Answers at the bottom, then grading
+   (score + per-question correct/wrong + model answers). Book passages render
+   as a sequence of (part text → that part's questions), grouped by q.h in
+   first-appearance order; exam passages render as (full text → all
+   questions). Questions with no matched passage land in "أسئلة أخرى". */
+
+type PSection = { key: string; title: string; text: string; kind: 'book' | 'exam'; questions: Q[] };
+
+/* Short display title for a book part header (the header itself is long for
+   'Full sentence' / 'The passage' groups — the sentence/fragment IS the text). */
+function partTitle(h: string, pg: any): string {
+  if (!h) return pg.title_en;
+  if (h === 'Translation') return 'Translation · الترجمة';
+  if (h.startsWith('Full sentence:')) return 'Complete the sentence · أكمل الجملة';
+  if (h.startsWith('The passage:')) return 'From the passage · من القطعة';
+  if (h.startsWith('Vocabulary matching')) return 'Vocabulary matching · مطابقة المفردات';
+  return h;
+}
+
+/* Group a pool of passage questions into render sections, in first-appearance
+   order. Book: one section per h-header; the section shows "افتح الكتاب واقرا
+   القطعة وجاوب" and the questions right below — the book passage text is NOT
+   embedded in the app. Exam: one section with the full text and all its
+   questions. `other` = questions with no matched passage (ch718 leftovers). */
+function groupIntoSections(pool: Q[]): { sections: PSection[]; other: Q[] } {
+  const sections: PSection[] = [];
+  const bookParts = new Map<string, PSection>();
+  const examSecs = new Map<string, PSection>();
+  const other: Q[] = [];
+  for (const q of pool) {
+    const pk = passageKey(q);
+    if (!pk) { other.push(q); continue; }
+    const pg = passageOf(pk)!;
+    if (pg.kind === 'exam') {
+      let s = examSecs.get(pk);
+      if (!s) {
+        s = { key: pk, title: pg.title_en, text: pg.text, kind: 'exam', questions: [] };
+        examSecs.set(pk, s); sections.push(s);
+      }
+      s.questions.push(q);
+    } else {
+      const h = q.h || '';
+      const mk = pk + '\n' + h;
+      let s = bookParts.get(mk);
+      if (!s) {
+        // Book passage text is NOT shown in the app (user decision 2026-12-26):
+        // the section renders "افتح الكتاب واقرا القطعة وجاوب" instead.
+        s = { key: mk, title: partTitle(h, pg), text: '', kind: 'book', questions: [] };
+        bookParts.set(mk, s); sections.push(s);
+      }
+      s.questions.push(q);
+    }
+  }
+  return { sections, other };
+}
+
+/* Page title for a passage session pool: one passage → its title, otherwise
+   the generic reading-passages title. */
+function passagePageTitle(pool: Q[]): { title: string; sub: string } {
+  const keys = [...new Set(pool.map((q) => passageKey(q)).filter(Boolean))];
+  if (keys.length === 1) {
+    const pg = passageOf(keys[0]!);
+    if (pg) return { title: '📖 ' + pg.title_en, sub: pg.title_ar + ' · ' + (pg.kind === 'book' ? 'قطعة كتاب' : 'قطعة امتحان') + ' · ' + nfmt(pool.length) + ' سؤال' };
+  }
+  return { title: '📖 قطع القراءة', sub: 'Reading passages · ' + nfmt(pool.length) + ' سؤال' };
+}
+
+const PASSAGE_TYPE_AR: Record<string, string> = { m: 'اختياري', t: 'صح وغلط', c: 'أكمل', s: 'إجابة', d: 'عرّف', x: 'توصيل' };
+function pMarks(q: Q) {
+  return (q.rp ? '🔥' : '') + (q.bk ? '✏️' : '') + (q.dg ? '❗' : '') + (q.uq ? '❓' : '') + (q.tr ? '✂️' : '');
+}
+function hasAnswer(q: Q, a: any) {
+  if (q.t === 'm' || q.t === 't') return a?.sel !== undefined;
+  return String(a?.val || '').trim().length > 0;
+}
+function yoursText(q: Q, a: any): string {
+  if (q.t === 'm') return a?.sel != null ? String(q.o?.[a.sel] ?? '') : '';
+  if (q.t === 't') return a?.sel === undefined ? '' : (a.sel ? 'True' : 'False');
+  return String(a?.val || '');
+}
+
+/* Grade one passage question. m/t: auto. c: normalized exact match against
+   the stored answer (part before '=' — e.g. "overcome = defeat" accepts
+   "overcome"). s: keyword-check via grade() (ok at ratio ≥ 0.6, same
+   threshold as the session grader) when kw exists, otherwise self-grade
+   (ok === null / pending until the user taps صح/خطأ). */
+function gradePassageQ(meta: any, q: Q, a: any, selfMap: Record<string, boolean>): { ok: boolean | null; earned: number; ratio: number; found?: string[]; missing?: string[]; pending?: boolean } {
+  const base = meta.TYPES[q.t]?.pts || 0;
+  // Unanswered is always wrong — never grade an empty answer correct
+  // (e.g. if a stored correct option were ever missing).
+  if (!hasAnswer(q, a)) return { ok: false, earned: 0, ratio: 0 };
+  if (q.t === 'm') { const ok = a?.sel === q.c; return { ok, earned: ok ? base : 0, ratio: ok ? 1 : 0 }; }
+  if (q.t === 't') { const ok = a?.sel === q.v; return { ok, earned: ok ? base : 0, ratio: ok ? 1 : 0 }; }
+  if (q.t === 'c') {
+    const want = norm(String(q.a || '').split('=')[0]);
+    const gotRaw = String(a?.val || '').trim();
+    const ok = gotRaw.length > 0 && norm(gotRaw) === want;
+    return { ok, earned: ok ? base : 0, ratio: ok ? 1 : 0 };
+  }
+  if (q.kw && (q.kw as any).length) {
+    const g = grade(a?.val || '', q.kw as any);
+    const ok = g.ratio >= 0.6;
+    return { ok, earned: ok ? base : 0, ratio: g.ratio, found: g.found, missing: g.missing };
+  }
+  const s = selfMap[q.id];
+  if (s === undefined) return { ok: null, earned: 0, ratio: 0, pending: true };
+  return { ok: s, earned: s ? base : 0, ratio: s ? 1 : 0 };
+}
+
+/* One question inside a passage page. Before submit: normal answering (tap
+   options / type the answer, stored option order — no shuffle, exam
+   fidelity). After submit: correct/wrong marking with the model answer +
+   explanation; 's' without keywords gets self-grade صح/خطأ buttons that
+   count toward the score. */
+function PassageQCard({ q, num, pts, ans, setAns, submitted, res, selfVal, onSelf }: {
+  q: Q; num: number; pts: number; ans: any; setAns: (v: any) => void;
+  submitted: boolean; res: any; selfVal: boolean | undefined; onSelf: (v: boolean) => void;
+}) {
+  const tp = T(q.tp);
+  const typeAr = PASSAGE_TYPE_AR[q.t as string] || tp.en;
+  const a = ans || {};
+  const model = q.t === 'm' ? String(q.o?.[q.c] ?? '') : q.t === 't' ? (q.v ? 'True' : 'False') : String(q.a || '');
+  const hasKw = !!(q.kw && (q.kw as any).length);
+  return (
+    <div className="qcard mt">
+      <div className="row" style={{ justifyContent: 'space-between' }}>
+        <span className="tag">{num} · {typeAr} · {pts} pts</span>
+        <span className="tag">{pMarks(q)}{q.rp ? '×' + nfmt(q.rp) : ''}</span>
+      </div>
+      <div className="qen">{RF.qText(q)}</div>
+      {q.qa ? <div className="qar ar">{q.qa}</div> : null}
+      <div className="qsrc"><span className="qsrc-ic">📄</span> المصدر: {qSource(q)}{q.rp ? ` · متكرر ×${q.rp}` : ''}</div>
+      {q.t === 'm' && (q.o || []).map((o: string, i: number) => (
+        <button key={i} className={'opt' + (a.sel === i ? ' sel' : '') + (submitted ? (i === q.c ? ' good' : a.sel === i ? ' badc' : '') : '')}
+          disabled={submitted} onClick={() => setAns({ sel: i })}>
+          <span className="rd"></span>
+          <span className="tx"><b>{LT(i, q)}) {o}</b><span className="ar ar-opt">{q.oa?.[i]}</span></span>
+        </button>
+      ))}
+      {q.t === 't' && (
+        <div className="tfgrid">
+          <button className={'opt' + (a.sel === true ? ' sel' : '') + (submitted ? (q.v ? ' good' : a.sel === true ? ' badc' : '') : '')}
+            disabled={submitted} onClick={() => setAns({ sel: true })}>
+            ✓ True<span className="ar ar-opt" style={{ color: 'var(--muted)', fontSize: 14, fontWeight: 600 }}> صح</span>
+          </button>
+          <button className={'opt' + (a.sel === false ? ' sel' : '') + (submitted ? (!q.v ? ' good' : a.sel === false ? ' badc' : '') : '')}
+            disabled={submitted} onClick={() => setAns({ sel: false })}>
+            ✗ False<span className="ar ar-opt" style={{ color: 'var(--muted)', fontSize: 14, fontWeight: 600 }}> خطأ</span>
+          </button>
+        </div>
+      )}
+      {q.t === 'c' && (
+        <input type="text" dir="auto" value={a.val || ''} disabled={submitted}
+          placeholder="اكتب الكلمة الناقصة هنا…" onChange={(e) => setAns({ val: (e.target as HTMLInputElement).value })} />
+      )}
+      {q.t === 's' && (
+        <textarea dir="auto" rows={3} value={a.val || ''} disabled={submitted}
+          placeholder="اكتب إجابتك هنا…" onChange={(e) => setAns({ val: (e.target as HTMLTextAreaElement).value })} />
+      )}
+      {submitted && res && (
+        <div>
+          <div className={'fb ' + (res.ok === true ? 'ok' : res.ok === false ? 'no' : 'part')}>
+            {res.ok === true ? '✓ صح! +' + pts + ' نقطة' : res.ok === false ? '✗ غلط' : '⏳ قيّم إجابتك تحت'}
+          </div>
+          {res.ok === false && q.t !== 's' && (
+            <div className="model"><span className="lbl">الإجابة الصحيحة</span>
+              <div className="qen">{model}</div>
+              {q.aa ? <div className="qar ar">{q.aa}</div> : null}
+            </div>
+          )}
+          {q.t === 's' && hasKw && (
+            <div className="model"><span className="lbl">الكلمات المفتاحية</span>
+              <div className="kwl">
+                {(res.found || []).map((k: string) => <span key={k} className="kw f">✓ {k}</span>)}
+                {(res.missing || []).map((k: string) => <span key={k} className="kw m">✗ {k}</span>)}
+              </div>
+              <div className="qen mt">{model}</div>
+              {q.aa ? <div className="qar ar">{q.aa}</div> : null}
+            </div>
+          )}
+          {q.t === 's' && !hasKw && (
+            <div className="model"><span className="lbl">الإجابة النموذجية</span>
+              <div className="qen">{model}</div>
+              {q.aa ? <div className="qar ar">{q.aa}</div> : null}
+              {selfVal === undefined ? (
+                <div className="row wrap mt"><span className="lbl">إجابتك صح؟</span>
+                  <button className="btn" onClick={() => onSelf(true)}>✓ صح</button>
+                  <button className="btn ghost" onClick={() => onSelf(false)}>✗ غلط</button>
+                </div>
+              ) : (
+                <div className={'fb ' + (selfVal ? 'ok' : 'no')}>{selfVal ? '✓ قيّمتها صح' : '✗ قيّمتها غلط'}</div>
+              )}
+            </div>
+          )}
+          {q.e && <div className="model"><span className="lbl">التوضيح</span><div>{q.e}</div>{q.ea ? <div className="ar">{q.ea}</div> : null}</div>}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/* The exam-style passage page: passage text (or per-part texts) on top, ALL
+   of that passage's questions inline below on one scrollable page, Submit
+   Answers at the bottom, then inline grading. Stats/points are recorded on
+   the FIRST submit only (retry resets the answers, not the points). */
+function PassageExam({ ctx, pool, mode, title, sub, onExit }: { ctx: any; pool: Q[]; mode: string; title: string; sub: string; onExit: () => void }) {
+  const meta = ctx.meta;
+  const [ans, setAns] = useState<Record<string, any>>({});
+  const [submitted, setSubmitted] = useState(false);
+  const [self, setSelf] = useState<Record<string, boolean>>({});
+  const startRef = useRef(Date.now());
+  const recRef = useRef<Record<string, boolean>>({});
+  const sumDateRef = useRef(0);
+  const { sections, other } = useMemo(() => groupIntoSections(pool), [pool]);
+  const numOf = useMemo(() => { const m: Record<string, number> = {}; pool.forEach((q, i) => { m[q.id] = i + 1; }); return m; }, [pool]);
+  const totalPts = useMemo(() => pool.reduce((s, q) => s + (meta.TYPES[q.t]?.pts || 0), 0), [pool, meta]);
+  const results = useMemo(() => submitted ? pool.map((q) => ({ q, r: gradePassageQ(meta, q, ans[q.id], self) })) : [], [submitted, pool, ans, self, meta]);
+  const resById = useMemo(() => { const m: Record<string, any> = {}; results.forEach((x) => { m[x.q.id] = x.r; }); return m; }, [results]);
+  const correct = results.filter((x) => x.r.ok === true).length;
+  const earnedPts = results.reduce((s, x) => s + (x.r.earned || 0), 0);
+  const pending = results.filter((x) => x.r.pending).length;
+  const unanswered = pool.filter((q) => !hasAnswer(q, ans[q.id])).length;
+
+  const recordOne = (q: Q, r: any) => {
+    if (recRef.current[q.id]) return;
+    recRef.current[q.id] = true;
+    const prevOk = S.q[q.id] ? S.q[q.id].ok : null;
+    const prevN = S.q[q.id] ? S.q[q.id].n : 0;
+    const st = qstat(q.id); st.n++;
+    if (r.ok) { st.c++; st.streak++; } else { st.w++; st.streak = 0; }
+    st.ok = r.ok;
+    addPoints(r.earned || 0, r.ok);
+    try { RF.recordAnswer(q, { ratio: r.ratio }, r.ok, r.earned || 0, false, prevOk, prevN); } catch (e) {}
+  };
+  const refreshSum = (nextSelf: Record<string, boolean>) => {
+    if (!LAST || !sumDateRef.current || LAST.sum?.date !== sumDateRef.current) return;
+    let cc = 0; let pts = 0; const per: any = {};
+    pool.forEach((q) => {
+      const r = gradePassageQ(meta, q, ans[q.id], nextSelf);
+      per[q.tp] = per[q.tp] || [0, 0]; per[q.tp][1]++;
+      if (r.ok === true) { cc++; per[q.tp][0]++; pts += r.earned; }
+    });
+    LAST.sum.c = cc; LAST.sum.pts = pts; LAST.sum.acc = pool.length ? Math.round(100 * cc / pool.length) : 0; LAST.sum.per = per;
+    if (S.sess[0] && S.sess[0].date === sumDateRef.current) { S.sess[0].c = cc; S.sess[0].pts = pts; S.sess[0].acc = LAST.sum.acc; S.sess[0].per = per; save(); }
+  };
+  const onSelf = (q: Q, v: boolean) => {
+    const nextSelf = { ...self, [q.id]: v };
+    setSelf(nextSelf);
+    const base = meta.TYPES[q.t]?.pts || 0;
+    recordOne(q, { ok: v, earned: v ? base : 0, ratio: v ? 1 : 0 });
+    refreshSum(nextSelf);
+  };
+  const setA = (q: Q, v: any) => setAns((prev) => ({ ...prev, [q.id]: v }));
+  const submit = () => {
+    const secs = Math.round((Date.now() - startRef.current) / 1000);
+    let cc = 0; let pts = 0; const per: any = {}; const res: any[] = [];
+    pool.forEach((q) => {
+      const r = gradePassageQ(meta, q, ans[q.id], self);
+      per[q.tp] = per[q.tp] || [0, 0]; per[q.tp][1]++;
+      if (r.ok === true) { cc++; per[q.tp][0]++; pts += r.earned; }
+      if (r.ok !== null) recordOne(q, r);
+      res.push({ id: q.id, q, ok: r.ok, ratio: r.ratio, pts: r.earned, yours: yoursText(q, ans[q.id]), shown: false, retry: false });
+    });
+    const sum = { date: Date.now(), mode, n: pool.length, c: cc, acc: pool.length ? Math.round(100 * cc / pool.length) : 0, pts, secs, per, hints: 0, timeUp: false };
+    sumDateRef.current = sum.date;
+    recordPassageFinish(sum, res);
+    setSubmitted(true);
+  };
+  const retry = () => {
+    // A retry replaces the previous attempt: drop its session-history entry
+    // so resubmitting does not record the same passage session twice.
+    if (sumDateRef.current) {
+      try { S.sess = (S.sess || []).filter((s: any) => s.date !== sumDateRef.current); save(); } catch (e) {}
+      sumDateRef.current = 0;
+    }
+    setAns({}); setSelf({}); setSubmitted(false);
+    startRef.current = Date.now();
+    window.scrollTo({ top: 0 });
+  };
+  const card = (q: Q) => (
+    <PassageQCard key={q.id} q={q} num={numOf[q.id]} pts={meta.TYPES[q.t]?.pts || 0}
+      ans={ans[q.id]} setAns={(v) => setA(q, v)} submitted={submitted}
+      res={submitted ? resById[q.id] : null}
+      selfVal={self[q.id]} onSelf={(v) => onSelf(q, v)} />
+  );
+  return (
+    <div className="fade">
+      <h1>{title}</h1>
+      <div className="sub">{sub}</div>
+      {sections.map((sec) => (
+        <div key={sec.key}>
+          <div className="card mt2" style={{ padding: '14px 16px' }}>
+            <div className="lbl">{sec.title}</div>
+            {sec.kind === 'book' ? (
+              <div className="sub mt">📖 افتح الكتاب واقرا القطعة وجاوب — الأسئلة بتاعتها تحت.</div>
+            ) : sec.text ? (
+              <div dir="ltr" style={{ whiteSpace: 'pre-wrap', lineHeight: 1.8, marginTop: 8 }}>{sec.text}</div>
+            ) : (
+              <div className="sub mt">نص القطعة لسه مش موجود — الأسئلة بتاعتها تحت.</div>
+            )}
+          </div>
+          {sec.questions.map((q) => card(q))}
+        </div>
+      ))}
+      {other.length > 0 && (
+        <div>
+          <h3 style={{ marginTop: 18 }}>أسئلة أخرى · Other questions</h3>
+          <div className="sub">أسئلة من نفس الشابتر مش مربوطة بقطعة معينة.</div>
+          {other.map((q) => card(q))}
+        </div>
+      )}
+      {!submitted ? (
+        <div>
+          <button className="btn big block mt2" onClick={submit}>✓ تسليم الإجابات · Submit Answers{unanswered > 0 ? ' (' + unanswered + ' سؤال بدون إجابة)' : ''}</button>
+          <div className="row wrap mt2"><button className="btn ghost" onClick={onExit}>← رجوع</button></div>
+        </div>
+      ) : (
+        <div className="card mt2" style={{ textAlign: 'center' }}>
+          <div className="lbl">النتيجة · Score</div>
+          <div style={{ fontSize: 28, fontWeight: 800, marginTop: 6 }}>{nfmt(earnedPts)} / {nfmt(totalPts)} نقطة</div>
+          <div className="sub">{nfmt(correct)} صح من {nfmt(pool.length)} سؤال{pending ? ' · ' + nfmt(pending) + ' بانتظار تقييمك (قيّم إجاباتك تحت)' : ''}</div>
+          <div className="row wrap mt" style={{ justifyContent: 'center' }}>
+            <button className="btn" onClick={retry}>↻ إعادة المحاولة</button>
+            <button className="btn ghost" onClick={() => ctx.go('results')}>📊 عرض النتيجة</button>
+            <button className="btn ghost" onClick={onExit}>← رجوع</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 /* A reading passage the way it appears in the exams: the passage text on top,
-   all of its questions listed underneath. Tapping a question opens it alone;
-   the big button starts a session with the whole passage's questions. */
+   all of its questions inline underneath on one scrollable page. */
 function PassageView({ ctx, arg }: { ctx: any; arg?: string }) {
   const sess = useSession(ctx);
   const all = useBank(ctx);
@@ -1847,21 +2202,9 @@ function PassageView({ ctx, arg }: { ctx: any; arg?: string }) {
   const pg = passageOf(key);
   if (!pg) return <HtmlShell ctx={ctx} html={'<div class="fade"><h1>📖 قطعة القراءة</h1><div class="card mt2 empty"><h3>القطعة مش موجودة</h3><p>ارجع لصفحة الإنجليزي واختار قطعة من القائمة.</p></div></div>'} bump={bump} />;
   const qs = ALL.filter((q) => passageKey(q) === key);
-  const typeAr: Record<string, string> = { m: 'اختياري', t: 'صح وغلط', c: 'أكمل', s: 'إجابة', d: 'عرّف', x: 'توصيل' };
-  const rows = qs.map((q, i) => {
-    const tp = T(q.tp);
-    return '<button class="rf-res" data-rf-open="' + esc(q.id) + '"><b>' + (i + 1) + '. ' + (q.bk ? '✏️ ' : '') + (q.dg ? '❗ ' : '') + (q.uq ? '❓ ' : '') + (q.tr ? '✂️ ' : '') + esc(RF.qText(q)) + '</b><div class="rf-mini">' + esc(typeAr[q.t as string] || tp.en) + ' · ' + esc(tp.en) + (q.rp ? ' · 🔥 تكرر ' + nfmt(q.rp) + ' مرات' : '') + ' · 📄 ' + esc(qSource(q)) + '</div></button>';
-  }).join('');
-  const html = '<div class="fade"><h1>📖 ' + esc(pg.title_en) + '</h1><div class="sub">' + esc(pg.title_ar) + ' · ' + (pg.kind === 'book' ? 'قطعة كتاب' : 'قطعة امتحان') + ' · ' + nfmt(qs.length) + ' سؤال</div>'
-    + '<div class="card mt2" style="padding:14px 16px"><div class="lbl">نص القطعة · Passage</div>'
-    + (pg.text ? '<div dir="ltr" style="whiteSpace:pre-wrap;line-height:1.8;margin-top:8px">' + esc(pg.text) + '</div>' : '<div class="sub mt">نص القطعة لسه بيتجاب من الكتاب والامتحانات — الأسئلة بتاعتها متجمعة هنا تحت.</div>')
-    + (pg.partial && pg.text ? '<div class="sub mt">مقتطفات من القطعة (النص الكامل جاري جلبه).</div>' : '')
-    + '</div>'
-    + '<div class="row wrap mt2"><button class="btn big" data-act="pggo" data-k="' + esc(key) + '">▶ اختبر نفسي في القطعة دي (' + qs.length + ')</button><button class="btn ghost" data-go="study">← رجوع للمذاكرة</button></div>'
-    + '<h3 style="margin-top:18px">الأسئلة · ' + qs.length + '</h3>'
-    + (rows ? '<div class="card mt rf-searchcard">' + rows + '</div>' : '<div class="card mt2 empty"><h3>لسه مفيش أسئلة للقطعة دي</h3></div>')
-    + '</div>';
-  return <HtmlShell ctx={ctx} html={html} bump={bump} />;
+  if (!qs.length) return <HtmlShell ctx={ctx} html={'<div class="fade"><h1>📖 ' + esc(pg.title_en) + '</h1><div class="card mt2 empty"><h3>لسه مفيش أسئلة للقطعة دي</h3></div></div>'} bump={bump} />;
+  const t = passagePageTitle(qs);
+  return <PassageExam ctx={ctx} pool={qs} mode="review" title={t.title} sub={t.sub} onExit={() => ctx.go('study')} />;
 }
 
 const Views: Record<string, any> = {
