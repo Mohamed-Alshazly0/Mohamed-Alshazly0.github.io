@@ -59,12 +59,18 @@ export function pick<T extends { id: string }>(pool: T[], n: number): T[] {
 export function prepare(q: Q, fixed?: boolean): Q {
   const o: Q = Object.assign({}, q);
   if (q.t === 'm') {
-    const keep = fixed || q.o!.some((x) => /^(A and B|All of the above|None of the above|All the above)/i.test(x));
-    let idx = q.o!.map((_, i) => i); if (!keep) idx = shuffle(idx);
-    o.o = idx.map((i) => q.o![i]); o.oa = idx.map((i) => q.oa![i]); o.c = idx.indexOf(q.c!);
+    // Some MCQs have English options but no Arabic options (oa) in the data
+    // (32 in y5, e.g. pd2n97/pd2n98/pd4n34). Missing oa must never crash the
+    // session: fall back to the English options for the Arabic line.
+    const opts = q.o || [];
+    const optsAr = q.oa || opts;
+    const keep = fixed || opts.some((x) => /^(A and B|All of the above|None of the above|All the above)/i.test(x));
+    let idx = opts.map((_, i) => i); if (!keep) idx = shuffle(idx);
+    o.o = idx.map((i) => opts[i]); o.oa = idx.map((i) => optsAr[i]); o.c = idx.indexOf(q.c!);
   }
   if (q.t === 'x') {
     const t = q.tbl;
+    if (!t || !t.rows || !t.rows.length) return o;
     const rows = shuffle(t.rows).slice(0, Math.min(4, t.rows.length)).map((r: any) => {
       const sides: number[] = []; if (r.a) sides.push(0); if (r.b) sides.push(1);
       const s = sides[Math.floor(Math.random() * sides.length)];
